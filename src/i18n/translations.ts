@@ -129,6 +129,11 @@ export const translations = {
       subtitle: 'Language, offline storage, dataset integrity, and device permissions.',
       languageTitle: 'Language / भाषा',
       languageDesc: 'Choose interface language. Original Marathi timetable names are always preserved.',
+      themeTitle: 'Appearance',
+      themeDesc: 'Choose light, dark, or match your device system setting.',
+      themeLight: 'Light',
+      themeDark: 'Dark',
+      themeSystem: 'System',
       performanceTitle: 'Display & Performance',
       reducedBlurLabel: 'Reduced glass blur mode',
       reducedBlurDesc:
@@ -293,6 +298,11 @@ export const translations = {
       subtitle: 'भाषा, ऑफलाइन डेटा साठवणूक, नोंदींची अचूकता आणि परवानग्या.',
       languageTitle: 'भाषा / Language',
       languageDesc: 'अ‍ॅपची भाषा निवडा. मूळ मराठी वेळापत्रक नावे नेहमी जतन राहतात.',
+      themeTitle: 'थीम (Theme)',
+      themeDesc: 'लाइट, डार्क किंवा तुमच्या डिव्हाइसच्या सिस्टमनुसार थीम निवडा.',
+      themeLight: 'लाइट',
+      themeDark: 'डार्क',
+      themeSystem: 'सिस्टम',
       performanceTitle: 'प्रदर्शन आणि वेग',
       reducedBlurLabel: 'कमी ब्लर मोड (Reduced Blur)',
       reducedBlurDesc:

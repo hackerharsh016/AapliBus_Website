@@ -30,7 +30,7 @@ export function GlassModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#0F172A]/25 backdrop-blur-[4px] p-0 sm:p-4"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[#0F172A]/25 dark:bg-black/55 backdrop-blur-[4px] p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label={title}
@@ -43,10 +43,10 @@ export function GlassModal({
         )}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[#64748B]/25 sm:hidden" />
+        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-[var(--color-text-muted)]/30 sm:hidden" />
         <div className="flex items-center justify-between gap-3 mb-4">
           {title ? (
-            <h2 className="text-lg font-semibold text-[#0F172A]">{title}</h2>
+            <h2 className="text-lg font-semibold text-[var(--color-text-main)]">{title}</h2>
           ) : (
             <span />
           )}
@@ -54,7 +54,7 @@ export function GlassModal({
             type="button"
             onClick={onClose}
             aria-label="Close"
-            className="h-9 w-9 inline-flex items-center justify-center rounded-full bg-white/70 hover:bg-white text-[#64748B] hover:text-[#0F172A] border border-[#E2E8F0]/80 transition-colors cursor-pointer"
+            className="h-9 w-9 inline-flex items-center justify-center rounded-full bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] border border-[var(--color-border)] transition-colors cursor-pointer"
           >
             <X className="h-4 w-4" />
           </button>

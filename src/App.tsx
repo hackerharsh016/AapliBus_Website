@@ -42,12 +42,23 @@ export function App() {
     dbError,
     initializeApp,
     setOnlineStatus,
+    syncSystemTheme,
   } = useAppStore();
   const t = getTranslations(language);
 
   React.useEffect(() => {
     void initializeApp();
   }, [initializeApp]);
+
+  React.useEffect(() => {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
+      return;
+    }
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = () => syncSystemTheme();
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [syncSystemTheme]);
 
   React.useEffect(() => {
     const onOnline = () => setOnlineStatus(true);
@@ -65,10 +76,10 @@ export function App() {
       <AppShell>
         {dbError ? (
           <GlassCard padding="lg" className="text-center py-10 space-y-4">
-            <h1 className="text-lg font-semibold text-[#0F172A]">
+            <h1 className="text-lg font-semibold text-[var(--color-text-main)]">
               {t.common.errorTitle}
             </h1>
-            <p className="text-sm text-[#64748B]">{dbError}</p>
+            <p className="text-sm text-[var(--color-text-muted)]">{dbError}</p>
             <GlassButton
               variant="primary"
               onClick={() => void initializeApp()}
@@ -78,7 +89,7 @@ export function App() {
           </GlassCard>
         ) : dbLoading && !dbReady ? (
           <div className="space-y-4">
-            <p className="text-sm text-[#64748B] px-1">{t.common.loading}</p>
+            <p className="text-sm text-[var(--color-text-muted)] px-1">{t.common.loading}</p>
             <CardSkeleton />
             <CardSkeleton />
           </div>

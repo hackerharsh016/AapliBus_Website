@@ -46,13 +46,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <img
                 src="/icons/favicon.svg"
                 alt="AapliBus logo"
-                className="h-9 w-9 rounded-xl object-cover shadow-[0_4px_12px_rgba(78,63,224,0.12)] border border-[#E2E8F0] bg-white"
+                className="h-9 w-9 rounded-xl object-cover shadow-[0_4px_12px_rgba(78,63,224,0.12)] border border-[var(--color-border)] bg-white"
               />
               <div className="leading-tight">
-                <span className="font-semibold text-base tracking-tight text-[#0F172A] block">
+                <span className="font-semibold text-base tracking-tight text-[var(--color-text-main)] block">
                   {t.appName}
                 </span>
-                <span className="text-[11px] text-[#64748B] flex items-center gap-1">
+                <span className="text-[11px] text-[var(--color-text-muted)] flex items-center gap-1">
                   <MapPin className="h-2.5 w-2.5 text-[#0CB8F2]" />
                   {t.cityTag}
                 </span>
@@ -63,7 +63,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           {/* Desktop 4-Item Top Navigation */}
           <nav
             aria-label="Primary"
-            className="hidden md:flex items-center gap-1 bg-white/55 border border-[#E2E8F0]/80 rounded-full p-1"
+            className="hidden md:flex items-center gap-1 bg-[var(--color-surface-subtle)] border border-[var(--color-border)] rounded-full p-1"
           >
             {navItems.map((item) => {
               const Icon = item.icon;
@@ -76,8 +76,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     cn(
                       'flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-sm font-medium transition-all duration-150',
                       isActive
-                        ? 'bg-[#EEECFF] text-[#4E3FE0] shadow-[0_2px_10px_rgba(78,63,224,0.12)]'
-                        : 'text-[#64748B] hover:text-[#0F172A] hover:bg-white/70',
+                        ? 'bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] shadow-[0_2px_10px_rgba(78,63,224,0.12)]'
+                        : 'text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-surface-hover)]',
                     )
                   }
                 >
@@ -95,14 +95,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               className={cn(
                 'hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-[11px] font-medium border',
                 isOnline
-                  ? 'bg-white/70 border-[#E2E8F0] text-[#64748B]'
-                  : 'bg-[#E5F8FF] border-[#0CB8F2]/35 text-[#0F172A]',
+                  ? 'bg-[var(--color-surface-subtle)] border-[var(--color-border)] text-[var(--color-text-muted)]'
+                  : 'bg-[var(--color-cyan-soft)] border-[#0CB8F2]/35 text-[var(--color-text-main)]',
               )}
             >
               {isOnline ? (
-                <Wifi className="h-3 w-3 text-emerald-600" />
+                <Wifi className="h-3 w-3 text-emerald-500" />
               ) : (
-                <WifiOff className="h-3 w-3 text-[#4E3FE0]" />
+                <WifiOff className="h-3 w-3 text-[var(--color-primary-text)]" />
               )}
               <span>{t.status.offline}</span>
             </div>
@@ -111,7 +111,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               type="button"
               onClick={toggleLanguage}
               aria-label="Toggle language between English and Marathi"
-              className="h-9 px-3 rounded-full bg-white/75 hover:bg-white border border-[#E2E8F0] text-xs font-medium text-[#0F172A] transition-colors cursor-pointer"
+              className="h-9 px-3 rounded-full bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-border)] text-xs font-medium text-[var(--color-text-main)] transition-colors cursor-pointer"
             >
               {language === 'en' ? 'मराठी' : 'English'}
             </button>
@@ -123,7 +123,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 'h-9 w-9 rounded-full inline-flex items-center justify-center border transition-colors',
                 location.pathname === '/settings'
                   ? 'bg-[#4E3FE0] border-[#4E3FE0] text-white shadow-[0_4px_12px_rgba(78,63,224,0.22)]'
-                  : 'bg-white/75 hover:bg-white border-[#E2E8F0] text-[#64748B] hover:text-[#0F172A]',
+                  : 'bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border-[var(--color-border)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)]',
               )}
             >
               <Settings className="h-4 w-4" />
@@ -135,8 +135,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Main Content Area */}
       <main className="flex-1 w-full mx-auto max-w-5xl px-4 sm:px-6 pt-5 pb-safe-nav md:pb-12">
         {!isOnline && (
-          <div className="mb-4 flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-[#E5F8FF] border border-[#0CB8F2]/30 text-xs font-medium text-[#0F172A] sm:hidden">
-            <WifiOff className="h-3.5 w-3.5 text-[#4E3FE0] shrink-0" />
+          <div className="mb-4 flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/30 text-xs font-medium text-[var(--color-text-main)] sm:hidden">
+            <WifiOff className="h-3.5 w-3.5 text-[var(--color-primary-text)] shrink-0" />
             <span>{t.status.offlineNotice}</span>
           </div>
         )}
@@ -160,8 +160,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   cn(
                     'flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-[18px] text-[11px] font-medium transition-all duration-150 min-h-13',
                     isActive
-                      ? 'bg-[#EEECFF] text-[#4E3FE0]'
-                      : 'text-[#64748B] hover:text-[#0F172A]',
+                      ? 'bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)]'
+                      : 'text-[var(--color-text-muted)] hover:text-[var(--color-text-main)]',
                   )
                 }
               >
@@ -170,7 +170,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <Icon
                       className={cn(
                         'h-4.5 w-4.5 transition-transform duration-150',
-                        isActive && 'scale-105 text-[#4E3FE0]',
+                        isActive && 'scale-105 text-[var(--color-primary-text)]',
                       )}
                     />
                     <span className="truncate max-w-full leading-none">

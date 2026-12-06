@@ -69,7 +69,7 @@ export function StopDetailPage() {
   if (!detail) {
     return (
       <GlassCard padding="lg" className="text-center py-10 space-y-4">
-        <p className="text-base font-medium text-[#0F172A]">
+        <p className="text-base font-medium text-[var(--color-text-main)]">
           {t.stops.emptySearch}
         </p>
         <Link to="/stops">
@@ -93,7 +93,7 @@ export function StopDetailPage() {
       <div>
         <Link
           to="/stops"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-[#64748B] hover:text-[#4E3FE0] transition-colors"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--color-text-muted)] hover:text-[var(--color-primary-text)] transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />
           <span>{t.stops.backToStops}</span>
@@ -103,17 +103,17 @@ export function StopDetailPage() {
       {/* Stop Hero Header */}
       <GlassCard variant="elevated" padding="lg" className="space-y-3">
         <div className="flex items-start gap-3.5">
-          <div className="h-11 w-11 rounded-2xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center shrink-0">
+          <div className="h-11 w-11 rounded-2xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
             <MapPin className="h-5 w-5" />
           </div>
           <div className="min-w-0 flex-1">
-            <h1 className="text-xl sm:text-2xl font-semibold text-[#0F172A]">
+            <h1 className="text-xl sm:text-2xl font-semibold text-[var(--color-text-main)]">
               {stopLoc.primary}
             </h1>
-            <p className="text-sm sm:text-base text-[#64748B] marathi-text mt-0.5">
+            <p className="text-sm sm:text-base text-[var(--color-text-muted)] marathi-text mt-0.5">
               {stopLoc.secondary}
             </p>
-            <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xs text-[#64748B]">
+            <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xs text-[var(--color-text-muted)]">
               <StatusBadge tone="indigo">
                 {detail.routes.length} {t.stops.destinationsLabel}
               </StatusBadge>
@@ -124,19 +124,19 @@ export function StopDetailPage() {
         {/* Search within stop + Sort order toggle */}
         <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
           <div className="glass-input flex-1 flex items-center gap-2.5 rounded-2xl px-3.5 min-h-11">
-            <Search className="h-4 w-4 text-[#64748B] shrink-0" />
+            <Search className="h-4 w-4 text-[var(--color-text-muted)] shrink-0" />
             <input
               type="search"
               value={destFilter}
               onChange={(e) => setDestFilter(e.target.value)}
               placeholder={t.stops.searchDestinationsPlaceholder}
-              className="w-full bg-transparent text-sm text-[#0F172A] placeholder:text-[#64748B]/80 focus:outline-none py-2"
+              className="w-full bg-transparent text-sm text-[var(--color-text-main)] placeholder:text-[var(--color-text-muted)]/80 focus:outline-none py-2"
             />
             {destFilter && (
               <button
                 type="button"
                 onClick={() => setDestFilter('')}
-                className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[#64748B] hover:text-[#0F172A] cursor-pointer"
+                className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] cursor-pointer"
               >
                 <X className="h-3.5 w-3.5" />
               </button>
@@ -146,9 +146,9 @@ export function StopDetailPage() {
           <button
             type="button"
             onClick={() => setSortChronological((prev) => !prev)}
-            className="inline-flex items-center justify-center gap-1.5 px-3.5 min-h-11 rounded-2xl bg-white/75 hover:bg-white border border-[#E2E8F0] text-xs font-medium text-[#0F172A] cursor-pointer transition-colors shrink-0"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 min-h-11 rounded-2xl bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-border)] text-xs font-medium text-[var(--color-text-main)] cursor-pointer transition-colors shrink-0"
           >
-            <ArrowUpDown className="h-3.5 w-3.5 text-[#4E3FE0]" />
+            <ArrowUpDown className="h-3.5 w-3.5 text-[var(--color-primary-text)]" />
             <span>
               {sortChronological
                 ? t.stops.showChronological
@@ -190,10 +190,10 @@ export function StopDetailPage() {
             <GlassCard key={route.route_id} padding="md" className="space-y-3.5">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <div>
-                  <h2 className="text-base sm:text-lg font-semibold text-[#0F172A]">
+                  <h2 className="text-base sm:text-lg font-semibold text-[var(--color-text-main)]">
                     {destLoc.primary}
                   </h2>
-                  <p className="text-xs sm:text-sm text-[#64748B] marathi-text">
+                  <p className="text-xs sm:text-sm text-[var(--color-text-muted)] marathi-text">
                     {destLoc.secondary}
                   </p>
                 </div>
@@ -216,8 +216,8 @@ export function StopDetailPage() {
                       className={cn(
                         'px-2.5 py-1.5 rounded-xl text-xs font-medium tabular-nums border flex items-center gap-1.5',
                         hasNote
-                          ? 'bg-[#EEECFF]/80 border-[#4E3FE0]/25 text-[#0F172A]'
-                          : 'bg-white/75 border-[#E2E8F0] text-[#0F172A]',
+                          ? 'bg-[var(--color-indigo-soft)] border-[#4E3FE0]/25 text-[var(--color-text-main)]'
+                          : 'bg-[var(--color-surface-subtle)] border-[var(--color-border)] text-[var(--color-text-main)]',
                       )}
                     >
                       <span>{formatTime12h(dep.time_hhmm)}</span>
@@ -234,16 +234,16 @@ export function StopDetailPage() {
 
               {/* Notes Section */}
               {route.notes.length > 0 && (
-                <div className="pt-2 border-t border-[#E2E8F0]/80 space-y-2">
+                <div className="pt-2 border-t border-[var(--color-border)] space-y-2">
                   {generalNotes.length > 0 && (
                     <div className="space-y-1">
-                      <div className="text-[11px] font-medium uppercase tracking-wider text-[#64748B]">
+                      <div className="text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
                         {t.stops.generalNotes}
                       </div>
                       {generalNotes.map((n) => (
                         <div
                           key={n.note_id}
-                          className="text-xs px-3 py-2 rounded-xl bg-[#E5F8FF]/70 border border-[#0CB8F2]/25 text-[#0F172A]"
+                          className="text-xs px-3 py-2 rounded-xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/25 text-[var(--color-text-main)]"
                         >
                           <span>
                             {language === 'mr'
@@ -251,7 +251,7 @@ export function StopDetailPage() {
                               : n.note_english || n.note_marathi}
                           </span>
                           {n.note_english && n.note_marathi && (
-                            <span className="text-[#64748B] ml-1.5 marathi-text">
+                            <span className="text-[var(--color-text-muted)] ml-1.5 marathi-text">
                               ({language === 'mr' ? n.note_english : n.note_marathi})
                             </span>
                           )}
@@ -262,7 +262,7 @@ export function StopDetailPage() {
 
                   {timedNoteMap.size > 0 && (
                     <div className="space-y-1">
-                      <div className="text-[11px] font-medium uppercase tracking-wider text-[#64748B]">
+                      <div className="text-[11px] font-medium uppercase tracking-wider text-[var(--color-text-muted)]">
                         {t.stops.timedNotes}
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
@@ -271,9 +271,9 @@ export function StopDetailPage() {
                           .map((n) => (
                             <div
                               key={n.note_id}
-                              className="text-xs px-3 py-1.5 rounded-xl bg-[#EEECFF]/75 border border-[#4E3FE0]/20 text-[#0F172A]"
+                              className="text-xs px-3 py-1.5 rounded-xl bg-[var(--color-indigo-soft)] border border-[#4E3FE0]/20 text-[var(--color-text-main)]"
                             >
-                              <span className="font-semibold text-[#4E3FE0] mr-1.5 tabular-nums">
+                              <span className="font-semibold text-[var(--color-primary-text)] mr-1.5 tabular-nums">
                                 {n.time_hhmm ? formatTime12h(n.time_hhmm) : ''}
                               </span>
                               <span>

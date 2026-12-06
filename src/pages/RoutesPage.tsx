@@ -75,10 +75,10 @@ export function RoutesPage() {
     <div className="space-y-5">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0F172A]">
+          <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--color-text-main)]">
             {t.routes.title}
           </h1>
-          <p className="mt-1 text-sm text-[#64748B]">{t.routes.subtitle}</p>
+          <p className="mt-1 text-sm text-[var(--color-text-muted)]">{t.routes.subtitle}</p>
         </div>
 
         <StatusBadge tone="neutral">
@@ -89,21 +89,21 @@ export function RoutesPage() {
       {/* Search Bar */}
       <GlassCard variant="elevated" padding="sm">
         <div className="glass-input flex items-center gap-2.5 rounded-2xl px-3.5 min-h-12">
-          <Search className="h-4 w-4 text-[#64748B] shrink-0" />
+          <Search className="h-4 w-4 text-[var(--color-text-muted)] shrink-0" />
           <input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t.routes.searchPlaceholder}
             aria-label={t.routes.searchPlaceholder}
-            className="w-full bg-transparent text-sm sm:text-[15px] text-[#0F172A] placeholder:text-[#64748B]/80 focus:outline-none py-2"
+            className="w-full bg-transparent text-sm sm:text-[15px] text-[var(--color-text-main)] placeholder:text-[var(--color-text-muted)]/80 focus:outline-none py-2"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery('')}
               aria-label={t.common.clear}
-              className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[#64748B] hover:text-[#0F172A] cursor-pointer"
+              className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] cursor-pointer"
             >
               <X className="h-3.5 w-3.5" />
             </button>
@@ -114,22 +114,22 @@ export function RoutesPage() {
       {/* Reconstructed Route Sequences Section */}
       <GlassCard padding="md" className="space-y-3">
         <div className="flex items-center gap-2.5">
-          <div className="h-8 w-8 rounded-xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center shrink-0">
+          <div className="h-8 w-8 rounded-xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
             <GitBranch className="h-4 w-4" />
           </div>
-          <h2 className="text-sm sm:text-base font-medium text-[#0F172A]">
+          <h2 className="text-sm sm:text-base font-medium text-[var(--color-text-main)]">
             {t.routes.reconstructedTitle}
           </h2>
         </div>
 
         {reconstructedRoutes.length === 0 ? (
-          <div className="rounded-2xl bg-white/55 border border-[#E2E8F0] p-3.5 flex items-start gap-3">
+          <div className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-3.5 flex items-start gap-3">
             <Info className="h-4 w-4 text-[#0CB8F2] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <p className="text-sm font-medium text-[#0F172A]">
+              <p className="text-sm font-medium text-[var(--color-text-main)]">
                 {t.routes.reconstructedUnavailableTitle}
               </p>
-              <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
+              <p className="text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed">
                 {t.routes.reconstructedUnavailableDesc}
               </p>
             </div>
@@ -146,13 +146,13 @@ export function RoutesPage() {
               return (
                 <div
                   key={rec.id}
-                  className="rounded-2xl bg-white/65 border border-[#E2E8F0] p-4 space-y-2.5"
+                  className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-4 space-y-2.5"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="font-medium text-[#0F172A]">
+                    <div className="font-medium text-[var(--color-text-main)]">
                       {rec.destination}
                       {rec.destination_marathi && (
-                        <span className="ml-2 text-xs text-[#64748B] marathi-text">
+                        <span className="ml-2 text-xs text-[var(--color-text-muted)] marathi-text">
                           {rec.destination_marathi}
                         </span>
                       )}
@@ -167,13 +167,13 @@ export function RoutesPage() {
                       </StatusBadge>
                     </div>
                   </div>
-                  <div className="flex flex-wrap items-center gap-1.5 text-xs text-[#64748B]">
+                  <div className="flex flex-wrap items-center gap-1.5 text-xs text-[var(--color-text-muted)]">
                     {rec.stop_sequence.map((stopItem, idx) => (
                       <React.Fragment key={`${rec.id}-${stopItem.stop_order}`}>
-                        <span className="px-2 py-1 rounded-lg bg-white/80 border border-[#E2E8F0] text-[#0F172A]">
+                        <span className="px-2 py-1 rounded-lg bg-[var(--color-surface-subtle)] border border-[var(--color-border)] text-[var(--color-text-main)]">
                           {stopItem.stop_name_english}
                           {stopItem.departure_time && (
-                            <span className="ml-1 text-[#4E3FE0] font-medium">
+                            <span className="ml-1 text-[var(--color-primary-text)] font-medium">
                               ({formatTime12h(stopItem.departure_time)})
                             </span>
                           )}
@@ -201,7 +201,7 @@ export function RoutesPage() {
         </div>
       ) : filteredDestinations.length === 0 ? (
         <GlassCard padding="lg" className="text-center py-10 space-y-3">
-          <p className="text-sm text-[#64748B]">{t.routes.emptyDestinations}</p>
+          <p className="text-sm text-[var(--color-text-muted)]">{t.routes.emptyDestinations}</p>
           <GlassButton variant="secondary" size="sm" onClick={() => setQuery('')}>
             {t.common.clear}
           </GlassButton>
@@ -224,14 +224,14 @@ export function RoutesPage() {
                 <div className="space-y-2">
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-start gap-2.5 min-w-0">
-                      <div className="h-9 w-9 rounded-xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center shrink-0 mt-0.5">
+                      <div className="h-9 w-9 rounded-xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0 mt-0.5">
                         <Compass className="h-4 w-4" />
                       </div>
                       <div className="min-w-0">
-                        <h3 className="font-semibold text-base text-[#0F172A] leading-snug">
+                        <h3 className="font-semibold text-base text-[var(--color-text-main)] leading-snug">
                           {destLoc.primary}
                         </h3>
-                        <p className="text-xs sm:text-sm text-[#64748B] marathi-text">
+                        <p className="text-xs sm:text-sm text-[var(--color-text-muted)] marathi-text">
                           {destLoc.secondary}
                         </p>
                       </div>
@@ -241,9 +241,9 @@ export function RoutesPage() {
                     </StatusBadge>
                   </div>
 
-                  <div className="text-xs text-[#64748B] pt-1">
+                  <div className="text-xs text-[var(--color-text-muted)] pt-1">
                     {t.routes.listedAtStops}:{' '}
-                    <span className="font-medium text-[#0F172A]">
+                    <span className="font-medium text-[var(--color-text-main)]">
                       {group.stops.length}
                     </span>
                   </div>
@@ -259,7 +259,7 @@ export function RoutesPage() {
                         <Link
                           key={`${group.key}-${entry.stop.stop_id}-${entry.route.route_id}`}
                           to={`/stops/${entry.stop.stop_id}`}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/75 hover:bg-white border border-[#E2E8F0] text-xs text-[#0F172A] transition-colors"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-border)] text-xs text-[var(--color-text-main)] transition-colors"
                         >
                           <MapPin className="h-3 w-3 text-[#0CB8F2]" />
                           <span className="truncate max-w-36">{stopLoc.primary}</span>
@@ -270,7 +270,7 @@ export function RoutesPage() {
                       <button
                         type="button"
                         onClick={() => setSelectedGroup(group)}
-                        className="px-2.5 py-1 rounded-full bg-[#EEECFF] text-[#4E3FE0] text-xs font-medium cursor-pointer"
+                        className="px-2.5 py-1 rounded-full bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] text-xs font-medium cursor-pointer"
                       >
                         +{group.stops.length - 3} more
                       </button>
@@ -278,10 +278,10 @@ export function RoutesPage() {
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between gap-2 pt-2 border-t border-[#E2E8F0]/80">
+                <div className="flex items-center justify-between gap-2 pt-2 border-t border-[var(--color-border)]">
                   <Link
                     to={`/find?dest=${encodeURIComponent(group.destination_english)}`}
-                    className="text-xs font-medium text-[#4E3FE0] hover:text-[#3B2BB5] hover:underline"
+                    className="text-xs font-medium text-[var(--color-primary-text)] hover:underline"
                   >
                     {t.nav.find} →
                   </Link>
@@ -316,7 +316,7 @@ export function RoutesPage() {
       >
         {selectedGroup && (
           <div className="space-y-3">
-            <p className="text-xs text-[#64748B] marathi-text">
+            <p className="text-xs text-[var(--color-text-muted)] marathi-text">
               {
                 pickLocalized(
                   language,
@@ -335,16 +335,16 @@ export function RoutesPage() {
                 return (
                   <div
                     key={`${entry.stop.stop_id}-${entry.route.route_id}`}
-                    className="rounded-2xl bg-white/75 border border-[#E2E8F0] p-3.5 flex items-center justify-between gap-3"
+                    className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-3.5 flex items-center justify-between gap-3"
                   >
                     <div className="min-w-0">
-                      <div className="text-sm font-medium text-[#0F172A] truncate">
+                      <div className="text-sm font-medium text-[var(--color-text-main)] truncate">
                         {stopLoc.primary}
                       </div>
-                      <div className="text-xs text-[#64748B] marathi-text truncate">
+                      <div className="text-xs text-[var(--color-text-muted)] marathi-text truncate">
                         {stopLoc.secondary}
                       </div>
-                      <div className="mt-1 text-[11px] text-[#64748B] flex flex-wrap gap-x-2">
+                      <div className="mt-1 text-[11px] text-[var(--color-text-muted)] flex flex-wrap gap-x-2">
                         <span>
                           {entry.departure_count} {t.stops.timingsCount}
                         </span>

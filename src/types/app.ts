@@ -1,5 +1,9 @@
 export type Language = 'en' | 'mr';
 
+export type ThemeMode = 'light' | 'dark' | 'system';
+
+export type ResolvedTheme = 'light' | 'dark';
+
 export type LocationPermissionState =
   | 'prompt'
   | 'granted'

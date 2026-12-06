@@ -11,9 +11,9 @@ const glassButtonVariants = cva(
           'bg-[#4E3FE0] text-white shadow-[0_8px_20px_rgba(78,63,224,0.26)] hover:bg-[#3B2BB5] active:bg-[#2F2196] active:scale-[0.98]',
         secondary: 'glass-button-secondary',
         ghost:
-          'bg-transparent text-[#0F172A] hover:bg-white/60 active:bg-white/80',
+          'bg-transparent text-[var(--color-text-main)] hover:bg-[var(--color-surface-subtle)] active:bg-[var(--color-surface-hover)]',
         pill:
-          'bg-[#EEECFF] text-[#4E3FE0] hover:bg-[#E1DEFF] active:bg-[#D5D0FF]',
+          'bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] hover:brightness-95 dark:hover:brightness-110',
       },
       size: {
         sm: 'min-h-9 px-3.5 text-xs',

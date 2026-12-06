@@ -157,7 +157,7 @@ export function GlassAutocomplete({
         className="glass-dropdown z-[70] overflow-y-auto overscroll-contain rounded-2xl p-1.5"
       >
         {filtered.length === 0 ? (
-          <div className="px-3.5 py-4 text-center text-sm text-[#64748B]">
+          <div className="px-3.5 py-4 text-center text-sm text-[var(--color-text-muted)]">
             {emptyText}
           </div>
         ) : (
@@ -178,29 +178,29 @@ export function GlassAutocomplete({
                 className={cn(
                   'w-full text-left px-3 py-2.5 rounded-xl flex items-center justify-between gap-3 transition-colors cursor-pointer',
                   isHighlighted
-                    ? 'bg-[#EEECFF]'
-                    : 'hover:bg-white/75',
-                  isSelected && 'ring-1 ring-[#4E3FE0]/35',
+                    ? 'bg-[var(--color-indigo-soft)]'
+                    : 'hover:bg-[var(--color-surface-subtle)]',
+                  isSelected && 'ring-1 ring-[#4E3FE0]/40',
                 )}
               >
                 <div className="min-w-0">
-                  <div className="text-sm font-medium text-[#0F172A] truncate">
+                  <div className="text-sm font-medium text-[var(--color-text-main)] truncate">
                     {opt.labelPrimary}
                   </div>
                   {opt.labelSecondary && (
-                    <div className="text-xs text-[#64748B] marathi-text truncate">
+                    <div className="text-xs text-[var(--color-text-muted)] marathi-text truncate">
                       {opt.labelSecondary}
                     </div>
                   )}
                 </div>
                 <div className="flex items-center gap-1.5 shrink-0">
                   {opt.badge && (
-                    <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-[#E5F8FF] border border-[#0CB8F2]/25 text-[#0F172A]">
+                    <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/25 text-[var(--color-text-main)]">
                       {opt.badge}
                     </span>
                   )}
                   {opt.meta && (
-                    <span className="text-[11px] font-medium text-[#4E3FE0]">
+                    <span className="text-[11px] font-medium text-[var(--color-primary-text)]">
                       {opt.meta}
                     </span>
                   )}
@@ -217,7 +217,7 @@ export function GlassAutocomplete({
       {label && (
         <label
           htmlFor={id}
-          className="block text-xs font-medium uppercase tracking-wider text-[#64748B] mb-1.5"
+          className="block text-xs font-medium uppercase tracking-wider text-[var(--color-text-muted)] mb-1.5"
         >
           {label}
         </label>
@@ -226,7 +226,7 @@ export function GlassAutocomplete({
         ref={inputBoxRef}
         className="glass-input flex items-center gap-2.5 rounded-2xl px-3.5 min-h-12"
       >
-        <span className="text-[#64748B] shrink-0">
+        <span className="text-[var(--color-text-muted)] shrink-0">
           {icon ?? <Search className="h-4 w-4" />}
         </span>
         <input
@@ -243,7 +243,7 @@ export function GlassAutocomplete({
             setOpen(true);
           }}
           onKeyDown={handleKeyDown}
-          className="w-full bg-transparent text-sm sm:text-[15px] text-[#0F172A] placeholder:text-[#64748B]/80 focus:outline-none py-2.5"
+          className="w-full bg-transparent text-sm sm:text-[15px] text-[var(--color-text-main)] placeholder:text-[var(--color-text-muted)]/80 focus:outline-none py-2.5"
         />
         {value && (
           <button
@@ -254,7 +254,7 @@ export function GlassAutocomplete({
               onClear?.();
               setOpen(true);
             }}
-            className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[#64748B] hover:text-[#0F172A] hover:bg-black/5 transition-colors cursor-pointer shrink-0"
+            className="h-7 w-7 inline-flex items-center justify-center rounded-full text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-black/5 dark:hover:bg-white/10 transition-colors cursor-pointer shrink-0"
           >
             <X className="h-3.5 w-3.5" />
           </button>

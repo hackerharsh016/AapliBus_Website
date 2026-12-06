@@ -158,10 +158,10 @@ export function FindBusPage() {
     <div className="space-y-5">
       {/* Page Header */}
       <div>
-        <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0F172A]">
+        <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--color-text-main)]">
           {t.find.title}
         </h1>
-        <p className="mt-1 text-sm text-[#64748B]">{t.find.subtitle}</p>
+        <p className="mt-1 text-sm text-[var(--color-text-muted)]">{t.find.subtitle}</p>
       </div>
 
       {/* Search Controls Card */}
@@ -237,7 +237,7 @@ export function FindBusPage() {
                   'px-3 py-1.5 rounded-full text-xs font-medium transition-colors cursor-pointer border',
                   periodFilter === key
                     ? 'bg-[#4E3FE0] border-[#4E3FE0] text-white shadow-[0_3px_10px_rgba(78,63,224,0.20)]'
-                    : 'bg-white/70 border-[#E2E8F0] text-[#64748B] hover:text-[#0F172A] hover:bg-white',
+                    : 'bg-[var(--color-surface-subtle)] border-[var(--color-border)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-surface-hover)]',
                 )}
               >
                 {label}
@@ -246,20 +246,20 @@ export function FindBusPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <label className="flex items-center gap-2 glass-input rounded-full px-3 py-1.5 text-xs text-[#64748B]">
+            <label className="flex items-center gap-2 glass-input rounded-full px-3 py-1.5 text-xs text-[var(--color-text-muted)]">
               <Clock className="h-3.5 w-3.5 text-[#0CB8F2]" />
               <span>{t.find.afterTimeLabel}</span>
               <input
                 type="time"
                 value={afterTime}
                 onChange={(e) => setAfterTime(e.target.value)}
-                className="bg-transparent text-[#0F172A] font-medium focus:outline-none"
+                className="bg-transparent text-[var(--color-text-main)] font-medium focus:outline-none"
               />
               {afterTime && (
                 <button
                   type="button"
                   onClick={() => setAfterTime('')}
-                  className="text-[#4E3FE0] font-medium cursor-pointer"
+                  className="text-[var(--color-primary-text)] font-medium cursor-pointer"
                 >
                   {t.common.clear}
                 </button>
@@ -273,9 +273,9 @@ export function FindBusPage() {
                   prev === 'chronological' ? 'source' : 'chronological',
                 )
               }
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/75 hover:bg-white border border-[#E2E8F0] text-xs font-medium text-[#0F172A] cursor-pointer transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-border)] text-xs font-medium text-[var(--color-text-main)] cursor-pointer transition-colors"
             >
-              <ArrowUpDown className="h-3.5 w-3.5 text-[#4E3FE0]" />
+              <ArrowUpDown className="h-3.5 w-3.5 text-[var(--color-primary-text)]" />
               <span>
                 {sortMode === 'chronological'
                   ? t.find.sortChronological
@@ -289,13 +289,13 @@ export function FindBusPage() {
       {/* Results Area */}
       {!hasSelection ? (
         <GlassCard padding="lg" className="text-center space-y-2 py-10">
-          <div className="mx-auto h-12 w-12 rounded-2xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center">
+          <div className="mx-auto h-12 w-12 rounded-2xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center">
             <Sparkles className="h-5 w-5" />
           </div>
-          <h2 className="text-base font-medium text-[#0F172A]">
+          <h2 className="text-base font-medium text-[var(--color-text-main)]">
             {t.find.promptSelectTitle}
           </h2>
-          <p className="text-sm text-[#64748B] max-w-md mx-auto">
+          <p className="text-sm text-[var(--color-text-muted)] max-w-md mx-auto">
             {t.find.promptSelectDesc}
           </p>
         </GlassCard>
@@ -307,10 +307,10 @@ export function FindBusPage() {
         </div>
       ) : filteredResults.length === 0 ? (
         <GlassCard padding="lg" className="text-center space-y-4 py-10">
-          <h2 className="text-base font-medium text-[#0F172A]">
+          <h2 className="text-base font-medium text-[var(--color-text-main)]">
             {t.find.noResultsTitle}
           </h2>
-          <p className="text-sm text-[#64748B] max-w-md mx-auto">
+          <p className="text-sm text-[var(--color-text-muted)] max-w-md mx-auto">
             {t.find.noResultsDesc}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
@@ -356,7 +356,7 @@ export function FindBusPage() {
       ) : (
         <div className="space-y-3">
           <div className="flex items-center justify-between px-1">
-            <span className="text-xs font-medium text-[#64748B]">
+            <span className="text-xs font-medium text-[var(--color-text-muted)]">
               {filteredResults.length} {t.find.resultsCount}
             </span>
             <StatusBadge tone="cyan">{t.status.scheduledOnly}</StatusBadge>
@@ -382,10 +382,10 @@ export function FindBusPage() {
                   className="flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div className="space-y-1.5 min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2 text-[#0F172A]">
+                    <div className="flex flex-wrap items-center gap-2 text-[var(--color-text-main)]">
                       <Link
                         to={`/stops/${item.stop.stop_id}`}
-                        className="font-medium text-sm sm:text-base hover:text-[#4E3FE0] transition-colors"
+                        className="font-medium text-sm sm:text-base hover:text-[var(--color-primary-text)] transition-colors"
                       >
                         {stopLoc.primary}
                       </Link>
@@ -395,7 +395,7 @@ export function FindBusPage() {
                       </span>
                     </div>
 
-                    <div className="text-xs text-[#64748B] marathi-text flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                    <div className="text-xs text-[var(--color-text-muted)] marathi-text flex flex-wrap items-center gap-x-2 gap-y-0.5">
                       <span>{stopLoc.secondary}</span>
                       <span>→</span>
                       <span>{destLoc.secondary}</span>
@@ -408,9 +408,9 @@ export function FindBusPage() {
                         {item.matching_notes.map((n) => (
                           <div
                             key={n.note_id}
-                            className="text-xs px-2.5 py-1.5 rounded-xl bg-[#EEECFF]/75 border border-[#4E3FE0]/20 text-[#0F172A]"
+                            className="text-xs px-2.5 py-1.5 rounded-xl bg-[var(--color-indigo-soft)] border border-[#4E3FE0]/20 text-[var(--color-text-main)]"
                           >
-                            <span className="font-medium text-[#4E3FE0] mr-1.5">
+                            <span className="font-medium text-[var(--color-primary-text)] mr-1.5">
                               {t.find.notesLabel}:
                             </span>
                             <span>
@@ -419,7 +419,7 @@ export function FindBusPage() {
                                 : n.note_english || n.note_marathi}
                             </span>
                             {n.note_marathi && n.note_english && (
-                              <span className="text-[#64748B] ml-1.5 marathi-text">
+                              <span className="text-[var(--color-text-muted)] ml-1.5 marathi-text">
                                 ({language === 'mr' ? n.note_english : n.note_marathi})
                               </span>
                             )}
@@ -428,9 +428,9 @@ export function FindBusPage() {
                         {item.route_notes.map((n) => (
                           <div
                             key={n.note_id}
-                            className="text-xs px-2.5 py-1.5 rounded-xl bg-[#E5F8FF]/70 border border-[#0CB8F2]/25 text-[#0F172A]"
+                            className="text-xs px-2.5 py-1.5 rounded-xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/25 text-[var(--color-text-main)]"
                           >
-                            <span className="font-medium text-[#4E3FE0] mr-1.5">
+                            <span className="font-medium text-[var(--color-primary-text)] mr-1.5">
                               {t.find.routeNoteLabel}:
                             </span>
                             <span>
@@ -445,11 +445,11 @@ export function FindBusPage() {
                   </div>
 
                   {/* Departure Time Emphasis */}
-                  <div className="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center gap-1 shrink-0 border-t sm:border-t-0 sm:border-l border-[#E2E8F0] pt-3 sm:pt-0 sm:pl-5">
-                    <div className="text-xl sm:text-2xl font-semibold tracking-tight text-[#4E3FE0] tabular-nums">
+                  <div className="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-center gap-1 shrink-0 border-t sm:border-t-0 sm:border-l border-[var(--color-border)] pt-3 sm:pt-0 sm:pl-5">
+                    <div className="text-xl sm:text-2xl font-semibold tracking-tight text-[var(--color-primary-text)] tabular-nums">
                       {formatTime12h(item.departure.time_hhmm)}
                     </div>
-                    <div className="text-[11px] text-[#64748B] tabular-nums">
+                    <div className="text-[11px] text-[var(--color-text-muted)] tabular-nums">
                       24h: {item.departure.time_hhmm}
                     </div>
                   </div>

@@ -12,12 +12,15 @@ import {
 import type {
   Language,
   LocationPermissionState,
+  ResolvedTheme,
   StorageEngineType,
+  ThemeMode,
   UserCoordinates,
 } from '@/types/app';
 
 const LANGUAGE_STORAGE_KEY = 'aaplibus_language';
 const REDUCED_BLUR_KEY = 'aaplibus_reduced_blur';
+const THEME_STORAGE_KEY = 'aaplibus_theme';
 
 function loadSavedLanguage(): Language {
   try {
@@ -36,8 +39,54 @@ function loadSavedReducedBlur(): boolean {
   }
 }
 
+function loadSavedThemeMode(): ThemeMode {
+  try {
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    if (saved === 'light' || saved === 'dark' || saved === 'system') {
+      return saved;
+    }
+    return 'system';
+  } catch {
+    return 'system';
+  }
+}
+
+function getSystemTheme(): ResolvedTheme {
+  if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
+    return 'light';
+  }
+  return window.matchMedia('(prefers-color-scheme: dark)').matches
+    ? 'dark'
+    : 'light';
+}
+
+function resolveTheme(mode: ThemeMode): ResolvedTheme {
+  return mode === 'system' ? getSystemTheme() : mode;
+}
+
+function applyResolvedTheme(resolved: ResolvedTheme): void {
+  if (typeof document === 'undefined') return;
+  const root = document.documentElement;
+  root.dataset.theme = resolved;
+  root.classList.toggle('dark', resolved === 'dark');
+
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) {
+    metaTheme.setAttribute(
+      'content',
+      resolved === 'dark' ? '#0B1120' : '#F8FAFC',
+    );
+  }
+}
+
+const initialThemeMode = loadSavedThemeMode();
+const initialResolvedTheme = resolveTheme(initialThemeMode);
+applyResolvedTheme(initialResolvedTheme);
+
 interface AppState {
   language: Language;
+  themeMode: ThemeMode;
+  resolvedTheme: ResolvedTheme;
   reducedBlur: boolean;
   isOnline: boolean;
   dbReady: boolean;
@@ -52,6 +101,8 @@ interface AppState {
 
   setLanguage: (lang: Language) => void;
   toggleLanguage: () => void;
+  setThemeMode: (mode: ThemeMode) => void;
+  syncSystemTheme: () => void;
   setReducedBlur: (enabled: boolean) => void;
   setOnlineStatus: (online: boolean) => void;
   initializeApp: () => Promise<void>;
@@ -62,6 +113,8 @@ interface AppState {
 
 export const useAppStore = create<AppState>((set, get) => ({
   language: loadSavedLanguage(),
+  themeMode: initialThemeMode,
+  resolvedTheme: initialResolvedTheme,
   reducedBlur: loadSavedReducedBlur(),
   isOnline: typeof navigator !== 'undefined' ? navigator.onLine : true,
   dbReady: false,
@@ -88,6 +141,25 @@ export const useAppStore = create<AppState>((set, get) => ({
     get().setLanguage(next);
   },
 
+  setThemeMode: (themeMode) => {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, themeMode);
+    } catch {
+      // Ignore storage failures in restricted contexts
+    }
+    const resolvedTheme = resolveTheme(themeMode);
+    applyResolvedTheme(resolvedTheme);
+    set({ themeMode, resolvedTheme });
+  },
+
+  syncSystemTheme: () => {
+    const { themeMode } = get();
+    if (themeMode !== 'system') return;
+    const resolvedTheme = getSystemTheme();
+    applyResolvedTheme(resolvedTheme);
+    set({ resolvedTheme });
+  },
+
   setReducedBlur: (reducedBlur) => {
     try {
       localStorage.setItem(REDUCED_BLUR_KEY, String(reducedBlur));
@@ -103,11 +175,12 @@ export const useAppStore = create<AppState>((set, get) => ({
   setOnlineStatus: (isOnline) => set({ isOnline }),
 
   initializeApp: async () => {
-    if (get().dbLoading || get().dbReady) return;
-
     if (typeof document !== 'undefined') {
       document.documentElement.dataset.reducedBlur = String(get().reducedBlur);
+      applyResolvedTheme(resolveTheme(get().themeMode));
     }
+
+    if (get().dbLoading || get().dbReady) return;
 
     set({ dbLoading: true, dbError: null });
     try {

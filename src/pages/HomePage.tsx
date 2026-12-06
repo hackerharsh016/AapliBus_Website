@@ -109,10 +109,10 @@ export function HomePage() {
     <div className="space-y-6">
       {/* Welcome Hero */}
       <section className="pt-1 sm:pt-3">
-        <h1 className="text-2xl sm:text-4xl font-semibold tracking-tight text-[#0F172A]">
+        <h1 className="text-2xl sm:text-4xl font-semibold tracking-tight text-[var(--color-text-main)]">
           {t.home.heading}
         </h1>
-        <p className="mt-1.5 text-sm sm:text-base text-[#64748B] max-w-2xl">
+        <p className="mt-1.5 text-sm sm:text-base text-[var(--color-text-muted)] max-w-2xl">
           {t.home.subtitle}
         </p>
       </section>
@@ -182,15 +182,15 @@ export function HomePage() {
           <Link to="/find" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
-                <div className="h-11 w-11 rounded-2xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center shrink-0">
+                <div className="h-11 w-11 rounded-2xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
                   <Bus className="h-5 w-5" />
                 </div>
                 <div className="min-w-0 flex-1">
-                  <div className="font-medium text-sm text-[#0F172A] flex items-center justify-between gap-2">
+                  <div className="font-medium text-sm text-[var(--color-text-main)] flex items-center justify-between gap-2">
                     <span className="truncate">{t.home.quickFind}</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#64748B] group-hover:text-[#4E3FE0] group-hover:translate-x-0.5 transition-all shrink-0" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[var(--color-text-muted)] group-hover:text-[var(--color-primary-text)] group-hover:translate-x-0.5 transition-all shrink-0" />
                   </div>
-                  <p className="text-xs text-[#64748B] truncate mt-0.5">
+                  <p className="text-xs text-[var(--color-text-muted)] truncate mt-0.5">
                     {t.home.quickFindDesc}
                   </p>
                 </div>
@@ -201,15 +201,15 @@ export function HomePage() {
           <Link to="/stops" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
-                <div className="h-11 w-11 rounded-2xl bg-[#E5F8FF] border border-[#0CB8F2]/25 text-[#0F172A] flex items-center justify-center shrink-0">
+                <div className="h-11 w-11 rounded-2xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/25 text-[var(--color-text-main)] flex items-center justify-center shrink-0">
                   <MapPin className="h-5 w-5 text-[#0CB8F2]" />
                 </div>
                 <div className="min-w-0 flex-1">
-                  <div className="font-medium text-sm text-[#0F172A] flex items-center justify-between gap-2">
+                  <div className="font-medium text-sm text-[var(--color-text-main)] flex items-center justify-between gap-2">
                     <span className="truncate">{t.home.quickStops}</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#64748B] group-hover:text-[#4E3FE0] group-hover:translate-x-0.5 transition-all shrink-0" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[var(--color-text-muted)] group-hover:text-[var(--color-primary-text)] group-hover:translate-x-0.5 transition-all shrink-0" />
                   </div>
-                  <p className="text-xs text-[#64748B] truncate mt-0.5">
+                  <p className="text-xs text-[var(--color-text-muted)] truncate mt-0.5">
                     {t.home.quickStopsDesc}
                   </p>
                 </div>
@@ -220,15 +220,15 @@ export function HomePage() {
           <Link to="/routes" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
-                <div className="h-11 w-11 rounded-2xl bg-white/85 border border-[#E2E8F0] text-[#4E3FE0] flex items-center justify-center shrink-0">
+                <div className="h-11 w-11 rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
                   <Compass className="h-5 w-5" />
                 </div>
                 <div className="min-w-0 flex-1">
-                  <div className="font-medium text-sm text-[#0F172A] flex items-center justify-between gap-2">
+                  <div className="font-medium text-sm text-[var(--color-text-main)] flex items-center justify-between gap-2">
                     <span className="truncate">{t.home.quickRoutes}</span>
-                    <ArrowRight className="h-3.5 w-3.5 text-[#64748B] group-hover:text-[#4E3FE0] group-hover:translate-x-0.5 transition-all shrink-0" />
+                    <ArrowRight className="h-3.5 w-3.5 text-[var(--color-text-muted)] group-hover:text-[var(--color-primary-text)] group-hover:translate-x-0.5 transition-all shrink-0" />
                   </div>
-                  <p className="text-xs text-[#64748B] truncate mt-0.5">
+                  <p className="text-xs text-[var(--color-text-muted)] truncate mt-0.5">
                     {t.home.quickRoutesDesc}
                   </p>
                 </div>
@@ -243,10 +243,10 @@ export function HomePage() {
         <GlassCard padding="md" className="space-y-3.5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="h-9 w-9 rounded-xl bg-[#EEECFF] text-[#4E3FE0] flex items-center justify-center shrink-0">
+              <div className="h-9 w-9 rounded-xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
                 <LocateFixed className="h-4.5 w-4.5" />
               </div>
-              <h2 className="text-base font-medium text-[#0F172A]">
+              <h2 className="text-base font-medium text-[var(--color-text-main)]">
                 {t.home.nearbyTitle}
               </h2>
             </div>
@@ -269,12 +269,12 @@ export function HomePage() {
           </div>
 
           {!hasAnyCoordinates ? (
-            <div className="rounded-2xl bg-white/55 border border-[#E2E8F0] p-4 space-y-3">
+            <div className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-4 space-y-3">
               <div className="space-y-1">
-                <p className="text-sm font-medium text-[#0F172A]">
+                <p className="text-sm font-medium text-[var(--color-text-main)]">
                   {t.home.nearbyNoCoordsTitle}
                 </p>
-                <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed">
                   {t.home.nearbyNoCoordsDesc}
                 </p>
               </div>
@@ -286,8 +286,8 @@ export function HomePage() {
               </Link>
             </div>
           ) : locationPermission === 'denied' ? (
-            <div className="rounded-2xl bg-white/55 border border-[#E2E8F0] p-4 space-y-3">
-              <p className="text-sm text-[#64748B]">
+            <div className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-4 space-y-3">
+              <p className="text-sm text-[var(--color-text-muted)]">
                 {t.home.nearbyPermissionDenied}
               </p>
               <Link to="/stops" className="inline-block">
@@ -298,8 +298,8 @@ export function HomePage() {
               </Link>
             </div>
           ) : locationPermission === 'unavailable' ? (
-            <div className="rounded-2xl bg-white/55 border border-[#E2E8F0] p-4 space-y-3">
-              <p className="text-sm text-[#64748B]">{t.home.nearbyUnavailable}</p>
+            <div className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-4 space-y-3">
+              <p className="text-sm text-[var(--color-text-muted)]">{t.home.nearbyUnavailable}</p>
               <Link to="/stops" className="inline-block">
                 <GlassButton variant="secondary" size="sm">
                   <Search className="h-3.5 w-3.5" />
@@ -312,19 +312,19 @@ export function HomePage() {
               {nearbyResult.nearby.map(({ stop, distance_km }) => (
                 <div
                   key={stop.stop_id}
-                  className="rounded-2xl bg-white/65 border border-[#E2E8F0] p-3.5 flex items-center justify-between gap-3"
+                  className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-3.5 flex items-center justify-between gap-3"
                 >
                   <div className="min-w-0">
-                    <div className="text-sm font-medium text-[#0F172A] truncate">
+                    <div className="text-sm font-medium text-[var(--color-text-main)] truncate">
                       {stop.stop_name_english}
                     </div>
-                    <div className="text-xs text-[#64748B] marathi-text truncate">
+                    <div className="text-xs text-[var(--color-text-muted)] marathi-text truncate">
                       {stop.stop_name_marathi}
                     </div>
-                    <div className="mt-1.5 flex items-center gap-2 text-xs text-[#4E3FE0] font-medium">
+                    <div className="mt-1.5 flex items-center gap-2 text-xs text-[var(--color-primary-text)] font-medium">
                       <span>{formatDistance(distance_km)}</span>
-                      <span className="text-[#64748B]">•</span>
-                      <span className="text-[#64748B]">
+                      <span className="text-[var(--color-text-muted)]">•</span>
+                      <span className="text-[var(--color-text-muted)]">
                         {stop.route_count} {t.home.destinationsCount}
                       </span>
                     </div>
@@ -338,7 +338,7 @@ export function HomePage() {
               ))}
             </div>
           ) : nearbyChecked ? (
-            <p className="text-sm text-[#64748B]">{t.home.nearbyChecking}</p>
+            <p className="text-sm text-[var(--color-text-muted)]">{t.home.nearbyChecking}</p>
           ) : null}
         </GlassCard>
       </section>
@@ -348,7 +348,7 @@ export function HomePage() {
         <GlassCard variant="muted" padding="sm">
           <div className="flex items-start gap-3">
             <Info className="h-4 w-4 text-[#0CB8F2] shrink-0 mt-0.5" />
-            <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">
+            <p className="text-xs sm:text-sm text-[var(--color-text-muted)] leading-relaxed">
               {t.status.noLiveTracking}
             </p>
           </div>

@@ -4,11 +4,16 @@ import { cn } from '@/lib/utils';
 type BadgeTone = 'neutral' | 'indigo' | 'cyan' | 'emerald' | 'amber';
 
 const toneClasses: Record<BadgeTone, string> = {
-  neutral: 'bg-white/70 border-[#E2E8F0] text-[#64748B]',
-  indigo: 'bg-[#EEECFF] border-[#4E3FE0]/20 text-[#4E3FE0]',
-  cyan: 'bg-[#E5F8FF] border-[#0CB8F2]/30 text-[#0F172A]',
-  emerald: 'bg-emerald-500/10 border-emerald-500/20 text-emerald-700',
-  amber: 'bg-amber-500/10 border-amber-500/20 text-amber-800',
+  neutral:
+    'bg-[var(--color-surface-subtle)] border-[var(--color-border)] text-[var(--color-text-muted)]',
+  indigo:
+    'bg-[var(--color-indigo-soft)] border-[#4E3FE0]/25 text-[var(--color-primary-text)]',
+  cyan:
+    'bg-[var(--color-cyan-soft)] border-[#0CB8F2]/30 text-[var(--color-text-main)]',
+  emerald:
+    'bg-emerald-500/10 border-emerald-500/20 text-emerald-700 dark:text-emerald-300',
+  amber:
+    'bg-amber-500/10 border-amber-500/20 text-amber-800 dark:text-amber-300',
 };
 
 export function StatusBadge({

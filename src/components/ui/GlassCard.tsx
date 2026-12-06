@@ -8,9 +8,9 @@ const glassCardVariants = cva('transition-all duration-200', {
       default: 'glass-card',
       elevated: 'glass-card-elevated',
       interactive:
-        'glass-card hover:bg-white/80 hover:shadow-[0_14px_36px_rgba(78,63,224,0.10)] active:scale-[0.99]',
+        'glass-card hover:bg-[var(--color-surface-hover)] hover:shadow-[0_14px_36px_rgba(78,63,224,0.12)] active:scale-[0.99]',
       muted:
-        'bg-white/55 border border-[#E2E8F0] rounded-[20px]',
+        'bg-[var(--color-surface-subtle)] border border-[var(--color-border)] rounded-[20px]',
     },
     padding: {
       none: 'p-0',
