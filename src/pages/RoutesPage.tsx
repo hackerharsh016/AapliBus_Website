@@ -15,6 +15,7 @@ import { GlassCard } from '@/components/ui/GlassCard';
 import { GlassModal } from '@/components/ui/GlassModal';
 import { CardSkeleton } from '@/components/ui/Skeleton';
 import { StatusBadge } from '@/components/ui/StatusBadge';
+import { useSsgData } from '@/context/SsgDataContext';
 import { getTimetableRepository } from '@/db/repository';
 import type { DestinationGroup, ReconstructedRouteRecord } from '@/db/types';
 import { getTranslations } from '@/i18n/translations';
@@ -23,19 +24,23 @@ import { useAppStore } from '@/store/useAppStore';
 
 export function RoutesPage() {
   const { language, dbReady } = useAppStore();
+  const ssgData = useSsgData();
   const t = getTranslations(language);
 
   const [query, setQuery] = React.useState('');
-  const [destinations, setDestinations] = React.useState<DestinationGroup[]>([]);
+  const [destinations, setDestinations] = React.useState<DestinationGroup[]>(
+    ssgData?.destinations ?? [],
+  );
   const [reconstructedRoutes, setReconstructedRoutes] = React.useState<
     ReconstructedRouteRecord[]
   >([]);
-  const [loading, setLoading] = React.useState(true);
+  const [loading, setLoading] = React.useState(!ssgData);
   const [selectedGroup, setSelectedGroup] = React.useState<DestinationGroup | null>(
     null,
   );
 
   React.useEffect(() => {
+    if (ssgData) return;
     if (!dbReady) return;
     let active = true;
     setLoading(true);
@@ -54,7 +59,7 @@ export function RoutesPage() {
     return () => {
       active = false;
     };
-  }, [dbReady]);
+  }, [dbReady, ssgData]);
 
   const filteredDestinations = React.useMemo(() => {
     const q = query.trim().toLowerCase();

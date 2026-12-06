@@ -15,6 +15,7 @@ import { GlassButton } from '@/components/ui/GlassButton';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { StatusBadge } from '@/components/ui/StatusBadge';
 import { getTranslations } from '@/i18n/translations';
+import { getRuntimeAppVersion } from '@/lib/version';
 import { cn } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
 import type { ThemeMode } from '@/types/app';
@@ -36,6 +37,7 @@ export function SettingsPage() {
     checkLocationStatus,
   } = useAppStore();
   const t = getTranslations(language);
+  const appVersion = React.useMemo(() => getRuntimeAppVersion(), []);
 
   const [verifying, setVerifying] = React.useState(false);
   const [verifiedNotice, setVerifiedNotice] = React.useState(false);
@@ -342,14 +344,22 @@ export function SettingsPage() {
       </GlassCard>
 
       {/* About Application */}
-      <GlassCard variant="muted" padding="md" className="space-y-1.5">
-        <div className="flex items-center gap-2 text-sm font-medium text-[var(--color-text-main)]">
-          <Info className="h-4 w-4 text-[#0CB8F2]" />
-          <span>{t.settings.appInfoTitle}</span>
+      <GlassCard variant="muted" padding="md" className="space-y-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 text-sm font-medium text-[var(--color-text-main)]">
+            <Info className="h-4 w-4 text-[#0CB8F2]" />
+            <span>{t.settings.appInfoTitle}</span>
+          </div>
+          <StatusBadge tone="indigo">
+            {t.settings.appVersionLabel} {appVersion.version}
+          </StatusBadge>
         </div>
         <p className="text-xs text-[var(--color-text-muted)] leading-relaxed">
           {t.settings.appInfoDesc}
         </p>
+        <div className="text-[11px] text-[var(--color-text-muted)] font-mono">
+          {t.settings.pwaBuildLabel}: {appVersion.buildId}
+        </div>
       </GlassCard>
     </div>
   );

@@ -5,6 +5,7 @@ import { GlassButton } from '@/components/ui/GlassButton';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { CardSkeleton } from '@/components/ui/Skeleton';
 import { StatusBadge } from '@/components/ui/StatusBadge';
+import { useSsgData } from '@/context/SsgDataContext';
 import { getTranslations } from '@/i18n/translations';
 import { calculateDistanceKm, formatDistance, pickLocalized } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
@@ -22,24 +23,28 @@ export function BusStopsPage() {
 
   const [query, setQuery] = React.useState('');
 
+  const ssgData = useSsgData();
+  const effectiveStops = ssgData ? ssgData.stops : stops;
+  const effectiveDbReady = ssgData ? true : dbReady;
+
   const hasAnyCoords = React.useMemo(
     () =>
-      stops.some(
+      effectiveStops.some(
         (s) => typeof s.latitude === 'number' && typeof s.longitude === 'number',
       ),
-    [stops],
+    [effectiveStops],
   );
 
   const filteredStops = React.useMemo(() => {
     const q = query.trim().toLowerCase();
     const matched = q
-      ? stops.filter(
+      ? effectiveStops.filter(
           (s) =>
             s.stop_name_english.toLowerCase().includes(q) ||
             s.stop_name_marathi.toLowerCase().includes(q) ||
             s.stop_id.toLowerCase().includes(q),
         )
-      : stops;
+      : effectiveStops;
 
     if (userCoords && hasAnyCoords) {
       return [...matched].sort((a, b) => {
@@ -66,7 +71,7 @@ export function BusStopsPage() {
     }
 
     return matched;
-  }, [stops, query, userCoords, hasAnyCoords]);
+  }, [effectiveStops, query, userCoords, hasAnyCoords]);
 
   return (
     <div className="space-y-5">
@@ -122,7 +127,7 @@ export function BusStopsPage() {
         </div>
       </GlassCard>
 
-      {!dbReady ? (
+      {!effectiveDbReady ? (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
           <CardSkeleton />
           <CardSkeleton />

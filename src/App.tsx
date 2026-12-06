@@ -1,14 +1,15 @@
 import * as React from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { AppShell } from '@/components/layout/AppShell';
 import { GlassButton } from '@/components/ui/GlassButton';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { CardSkeleton } from '@/components/ui/Skeleton';
 import { getTranslations } from '@/i18n/translations';
+import { usePageSeo } from '@/lib/seo';
 import { HomePage } from '@/pages/HomePage';
 import { useAppStore } from '@/store/useAppStore';
 
-// Lazy-load secondary screens for fast initial loading
+// Lazy-load secondary screens for fast initial client loading
 const FindBusPage = React.lazy(() =>
   import('@/pages/FindBusPage').then((m) => ({ default: m.FindBusPage })),
 );
@@ -21,13 +22,22 @@ const StopDetailPage = React.lazy(() =>
 const RoutesPage = React.lazy(() =>
   import('@/pages/RoutesPage').then((m) => ({ default: m.RoutesPage })),
 );
-const SettingsPage = React.lazy(() =>
-  import('@/pages/SettingsPage').then((m) => ({ default: m.SettingsPage })),
-);
 const DownloadAppPage = React.lazy(() =>
   import('@/pages/DownloadAppPage').then((m) => ({
     default: m.DownloadAppPage,
   })),
+);
+const SettingsPage = React.lazy(() =>
+  import('@/pages/SettingsPage').then((m) => ({ default: m.SettingsPage })),
+);
+const PrivacyPage = React.lazy(() =>
+  import('@/pages/PrivacyPage').then((m) => ({ default: m.PrivacyPage })),
+);
+const TermsPage = React.lazy(() =>
+  import('@/pages/TermsPage').then((m) => ({ default: m.TermsPage })),
+);
+const NotFoundPage = React.lazy(() =>
+  import('@/pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })),
 );
 
 function RouteFallback() {
@@ -37,6 +47,14 @@ function RouteFallback() {
       <CardSkeleton />
     </div>
   );
+}
+
+function RouteSeoController() {
+  const location = useLocation();
+  const isStopDetail = /^\/stops\/.+/.test(location.pathname);
+  // StopDetailPage supplies stop-specific SEO once stop metadata is loaded
+  usePageSeo(isStopDetail ? '/stops' : location.pathname);
+  return null;
 }
 
 export function App() {
@@ -78,6 +96,7 @@ export function App() {
 
   return (
     <BrowserRouter>
+      <RouteSeoController />
       <AppShell>
         {dbError ? (
           <GlassCard padding="lg" className="text-center py-10 space-y-4">
@@ -108,7 +127,9 @@ export function App() {
               <Route path="/routes" element={<RoutesPage />} />
               <Route path="/download" element={<DownloadAppPage />} />
               <Route path="/settings" element={<SettingsPage />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
+              <Route path="/privacy" element={<PrivacyPage />} />
+              <Route path="/terms" element={<TermsPage />} />
+              <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </React.Suspense>
         )}

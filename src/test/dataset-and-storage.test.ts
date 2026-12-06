@@ -6,6 +6,7 @@ import { IndexedDBAdapter } from '@/db/indexeddb-adapter';
 import { normalizeTimetableJson } from '@/db/normalizer';
 import type { RawTimetableJson } from '@/db/types';
 import { calculateDistanceKm, formatTime12h } from '@/lib/utils';
+import { getRouteSeoMetadata } from '@/lib/seo';
 import { findNearbyStopsWithCoordinates } from '@/services/location-service';
 
 const datasetPath = path.resolve(
@@ -132,5 +133,47 @@ describe('IndexedDB Offline Storage Adapter', () => {
     );
 
     adapter.close();
+  });
+});
+
+describe('SEO Metadata & Routing Rules', () => {
+  it('generates canonical metadata, stop-specific titles, and noindex rules cleanly', () => {
+    const home = getRouteSeoMetadata('/');
+    expect(home.robots).toBe('index, follow');
+    expect(home.canonicalPath).toBe('/');
+    expect(home.structuredData?.['@type']).toBe('WebApplication');
+
+    const privacy = getRouteSeoMetadata('/privacy');
+    expect(privacy.robots).toBe('index, follow');
+    expect(privacy.title).toContain('Privacy Policy');
+
+    const terms = getRouteSeoMetadata('/terms');
+    expect(terms.robots).toBe('index, follow');
+    expect(terms.title).toContain('Terms');
+
+    const settings = getRouteSeoMetadata('/settings');
+    expect(settings.robots).toBe('noindex, follow');
+
+    const notFound = getRouteSeoMetadata('/some-unknown-route');
+    expect(notFound.robots).toBe('noindex, nofollow');
+    expect(notFound.title).toContain('404');
+
+    const stopSeo = getRouteSeoMetadata('/stops/KMT-S0001', {
+      stop: {
+        stop_id: 'KMT-S0001',
+        stop_name_english: 'Bindu Chowk Bus Stop',
+        stop_name_marathi: 'बिंदू चौक बस थांबा',
+        latitude: null,
+        longitude: null,
+        source_file_id: 1,
+        source_file: 'timetable_data (1).json',
+        source_record_index: 1,
+      },
+      routeCount: 20,
+      departureCount: 412,
+    });
+    expect(stopSeo.title).toContain('Bindu Chowk Bus Stop');
+    expect(stopSeo.title).toContain('बिंदू चौक बस थांबा');
+    expect(stopSeo.structuredData?.['@type']).toBe('BusStop');
   });
 });

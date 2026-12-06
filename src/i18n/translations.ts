@@ -158,8 +158,10 @@ export const translations = {
       locationStatusLabel: 'Current permission status',
       checkPermissionBtn: 'Check Location Status',
       appInfoTitle: 'About AapliBus',
+      appVersionLabel: 'Version',
+      pwaBuildLabel: 'PWA Build',
       appInfoDesc:
-        'Version 1.0 • Offline-first Kolhapur Municipal Transport (KMT) timetable companion built for Web, PWA, and Capacitor Android.',
+        'Offline-first Kolhapur Municipal Transport (KMT) timetable companion built for Web, PWA, and Capacitor Android.',
       coordsReadyNote:
         'Stop coordinates are currently null in the source archive. Future verified coordinate imports will automatically enable distance sorting.',
     },
@@ -209,6 +211,68 @@ export const translations = {
         'Works offline after installation — all 58 stop records and 6,285 KMT timings are stored locally on your phone.',
         'If Google Play Protect asks to scan or confirm an app from outside the Play Store, choose "Install anyway".',
         'You can also keep using AapliBus directly in your browser or install it as a web app from your browser menu.',
+      ],
+    },
+    footer: {
+      tagline: 'Kolhapur Municipal Transport (KMT) Scheduled Timetable',
+      privacy: 'Privacy Policy',
+      terms: 'Terms & Conditions',
+      getApp: 'Android APK',
+    },
+    notFound: {
+      badge: '404 • Route Not Found',
+      title: 'This stop or page does not exist',
+      desc: 'The link you opened may be outdated or misspelled. Return home or browse Kolhapur KMT bus stops and routes below.',
+      homeBtn: 'Go to Home',
+      findBtn: 'Find a Bus',
+      stopsBtn: 'Browse Bus Stops',
+    },
+    privacy: {
+      title: 'Privacy Policy',
+      updated: 'Effective Date: December 6, 2026',
+      intro:
+        'AapliBus is built as an offline-first public transit timetable companion for Kolhapur. We respect your privacy and do not collect personal profiles, require accounts, or sell user data.',
+      sections: [
+        {
+          heading: '1. No Account, Login, or Tracking',
+          body: 'AapliBus does not ask for your name, phone number, email address, or account registration. Core bus stop, route, and timetable searches run entirely on your device without server tracking.',
+        },
+        {
+          heading: '2. Local Offline Data Storage',
+          body: 'KMT timetable records are stored locally on your device using IndexedDB (in web browsers and PWA mode) or SQLite (in the Android app). Your selected UI language, theme preference (System, Light, or Dark), and display settings are saved locally in browser storage.',
+        },
+        {
+          heading: '3. Device Location Permission',
+          body: 'Location permission is requested only if you tap to discover nearby bus stops. Your coordinates are processed strictly on-device to calculate distances against local stop coordinates and are never uploaded or shared with third parties.',
+        },
+        {
+          heading: '4. External Links & APK Downloads',
+          body: 'Downloading the Android APK from AapliBus transfers only the static application package from our static hosting provider. Standard web server access logs (such as IP address and user agent) may be temporarily processed by hosting infrastructure for security and delivery.',
+        },
+      ],
+    },
+    terms: {
+      title: 'Terms & Conditions',
+      updated: 'Effective Date: December 6, 2026',
+      intro:
+        'By accessing or using the AapliBus web application or Android APK, you agree to the following terms regarding timetable information and usage.',
+      sections: [
+        {
+          heading: '1. Scheduled Timetable Information Only',
+          body: 'AapliBus presents scheduled Kolhapur Municipal Transport (KMT) stop-to-destination timetable records compiled from published source schedules. It does not currently provide live GPS bus tracking, real-time arrival predictions, or guaranteed seat availability.',
+        },
+        {
+          heading: '2. Accuracy & Operational Changes',
+          body: 'Actual bus departures and routes may vary due to traffic, weather, road diversions, public holidays, or KMT schedule revisions. Commuters should verify time-critical journeys at their local KMT bus stand.',
+        },
+        {
+          heading: '3. Independent Commuter Utility',
+          body: 'AapliBus does not process ticket bookings, online payments, or financial transactions. All schedule data is provided "as is" without warranties of uninterrupted availability or real-time accuracy.',
+        },
+        {
+          heading: '4. Acceptable Use',
+          body: 'You may use AapliBus freely for personal commuting and informational lookup. Automated scraping that disrupts hosting availability or redistribution claiming official KMT endorsement is prohibited.',
+        },
       ],
     },
   },
@@ -368,8 +432,10 @@ export const translations = {
       locationStatusLabel: 'सध्याची परवानगी स्थिती',
       checkPermissionBtn: 'परवानगी स्थिती तपासा',
       appInfoTitle: 'आपलीबस बद्दल',
+      appVersionLabel: 'आवृत्ती',
+      pwaBuildLabel: 'PWA बिल्ड',
       appInfoDesc:
-        'आवृत्ती १.० • Web, PWA आणि Capacitor Android साठी ऑफलाइन-प्रथम कोल्हापूर KMT वेळापत्रक अ‍ॅप.',
+        'Web, PWA आणि Capacitor Android साठी ऑफलाइन-प्रथम कोल्हापूर महानगर परिवहन (KMT) वेळापत्रक अ‍ॅप.',
       coordsReadyNote:
         'सध्याच्या मूळ संचात थांब्यांचे GPS निर्देशांक नाहीत. भविष्यात प्रमाणित निर्देशांक जोडल्यास अंतर गणनेची सुविधा आपोआप सुरू होईल.',
     },
@@ -419,6 +485,68 @@ export const translations = {
         'इन्स्टॉल केल्यानंतर संपूर्ण अ‍ॅप ऑफलाइन चालते — सर्व ५८ बस थांबे आणि ६,२८५ वेळा फोनवर सुरक्षित राहतात.',
         'Google Play Protect ने बाहेरच्या अ‍ॅपबद्दल विचारल्यास "Install anyway" पर्याय निवडा.',
         'तुम्ही आपलीबस ब्राउझरमध्येही वापरू शकता किंवा ब्राउझर मेनूमधून वेब अ‍ॅप म्हणून जोडू शकता.',
+      ],
+    },
+    footer: {
+      tagline: 'कोल्हापूर महानगर परिवहन (KMT) नियोजित वेळापत्रक',
+      privacy: 'गोपनीयता धोरण',
+      terms: 'अटी व शर्ती',
+      getApp: 'Android APK',
+    },
+    notFound: {
+      badge: '४०४ • पृष्ठ आढळले नाही',
+      title: 'हा बस थांबा किंवा पृष्ठ उपलब्ध नाही',
+      desc: 'तुम्ही उघडलेली लिंक चुकीची किंवा जुनी असू शकते. कृपया मुख्यपृष्ठावर जा किंवा KMT बस थांबे आणि मार्ग पहा.',
+      homeBtn: 'मुख्यपृष्ठावर जा',
+      findBtn: 'बस शोधा',
+      stopsBtn: 'बस थांबे पहा',
+    },
+    privacy: {
+      title: 'गोपनीयता धोरण (Privacy Policy)',
+      updated: 'लागू तारीख: ६ डिसेंबर २०२६',
+      intro:
+        'आपलीबस हे कोल्हापूरसाठी ऑफलाइन-प्रथम सार्वजनिक वाहतूक वेळापत्रक अ‍ॅप आहे. आम्ही तुमच्या गोपनीयतेचा आदर करतो आणि कोणतीही वैयक्तिक माहिती गोळा करत नाही.',
+      sections: [
+        {
+          heading: '१. खाते, लॉगिन किंवा ट्रॅकिंग नाही',
+          body: 'आपलीबस वापरण्यासाठी तुमचे नाव, फोन नंबर, ईमेल किंवा लॉगिनची आवश्यकता नाही. सर्व बस थांबे, मार्ग आणि वेळापत्रक शोध तुमच्या डिव्हाइसवरच चालतात.',
+        },
+        {
+          heading: '२. स्थानिक ऑफलाइन डेटा साठवणूक',
+          body: 'KMT वेळापत्रक तुमच्या डिव्हाइसवर IndexedDB (ब्राउझर/PWA) किंवा SQLite (Android अ‍ॅप) मध्ये साठवले जाते. तुमची भाषा, थीम (System, Light, Dark) आणि प्रदर्शन सेटिंग्ज स्थानिक ब्राउझर स्टोरेजमध्ये जतन राहतात.',
+        },
+        {
+          heading: '३. डिव्हाइस लोकेशन परवानगी',
+          body: 'जवळचे बस थांबे शोधण्याचा पर्याय निवडल्यावरच लोकेशन परवानगी मागितली जाते. तुमचे निर्देशांक फक्त डिव्हाइसवर अंतर मोजण्यासाठी वापरले जातात आणि कधीही सर्व्हरवर पाठवले जात नाहीत.',
+        },
+        {
+          heading: '४. APK डाउनलोड व होस्टिंग',
+          body: 'Android APK डाउनलोड करताना केवळ अ‍ॅप फाइल पाठवली जाते. होस्टिंग सर्व्हर सुरक्षिततेसाठी तात्पुरते मानक लॉग (जसे की IP किंवा ब्राउझर माहिती) हाताळू शकतो.',
+        },
+      ],
+    },
+    terms: {
+      title: 'अटी व शर्ती (Terms & Conditions)',
+      updated: 'लागू तारीख: ६ डिसेंबर २०२६',
+      intro:
+        'आपलीबस वेब अ‍ॅप किंवा Android APK वापरून तुम्ही खालील वेळापत्रक आणि वापर अटींना संमती देता.',
+      sections: [
+        {
+          heading: '१. फक्त नियोजित वेळापत्रक माहिती',
+          body: 'आपलीबस प्रकाशित KMT थांबा-ते-गंतव्य वेळापत्रक नोंदी दाखवते. सध्या थेट GPS बस ट्रॅकिंग, रिअल-टाइम आगमन अंदाज किंवा आसन उपलब्धता दाखवली जात नाही.',
+        },
+        {
+          heading: '२. अचूकता आणि वेळेतील बदल',
+          body: 'वाहतूक, हवामान, रस्ते बदल, सुट्ट्या किंवा KMT च्या बदलानुसार प्रत्यक्ष बस सुटण्याच्या वेळा बदलू शकतात. अत्यंत महत्त्वाच्या प्रवासासाठी स्थानिक KMT स्थानकावर खात्री करावी.',
+        },
+        {
+          heading: '३. तिकीट किंवा पेमेंट सेवा नाही',
+          body: 'आपलीबस तिकीट बुकिंग किंवा ऑनलाइन पेमेंट सेवा देत नाही. सर्व वेळापत्रक माहिती केवळ प्रवाशांच्या सोयीसाठी जशी आहे तशी दिली जाते.',
+        },
+        {
+          heading: '४. योग्य वापर',
+          body: 'तुम्ही वैयक्तिक प्रवासासाठी आपलीबस विनामूल्य वापरू शकता. होस्टिंगवर ताण आणणारे स्वयंचलित स्क्रॅपिंग किंवा अधिकृत KMT अ‍ॅप असल्याचा चुकीचा दावा करणे प्रतिबंधित आहे.',
+        },
       ],
     },
   },

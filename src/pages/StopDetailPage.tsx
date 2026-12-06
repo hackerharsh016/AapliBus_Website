@@ -12,23 +12,49 @@ import { GlassButton } from '@/components/ui/GlassButton';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { CardSkeleton } from '@/components/ui/Skeleton';
 import { StatusBadge } from '@/components/ui/StatusBadge';
+import { useSsgData } from '@/context/SsgDataContext';
 import { getTimetableRepository } from '@/db/repository';
 import type { StopDetail } from '@/db/types';
 import { getTranslations } from '@/i18n/translations';
+import { usePageSeo } from '@/lib/seo';
 import { cn, formatTime12h, pickLocalized } from '@/lib/utils';
 import { useAppStore } from '@/store/useAppStore';
 
 export function StopDetailPage() {
   const { stopId } = useParams<{ stopId: string }>();
   const { language, dbReady } = useAppStore();
+  const ssgData = useSsgData();
   const t = getTranslations(language);
 
-  const [detail, setDetail] = React.useState<StopDetail | null>(null);
-  const [loading, setLoading] = React.useState(true);
+  const preloadedDetail =
+    stopId && ssgData ? (ssgData.stopDetailsById[stopId] ?? null) : null;
+
+  const [detail, setDetail] = React.useState<StopDetail | null>(preloadedDetail);
+  const [loading, setLoading] = React.useState(!preloadedDetail);
   const [destFilter, setDestFilter] = React.useState('');
   const [sortChronological, setSortChronological] = React.useState(true);
 
+  const stopSeoContext = React.useMemo(() => {
+    if (!detail) return null;
+    const departureCount = detail.routes.reduce(
+      (sum, r) => sum + r.departures.length,
+      0,
+    );
+    return {
+      stop: detail.stop,
+      routeCount: detail.routes.length,
+      departureCount,
+    };
+  }, [detail]);
+
+  usePageSeo(stopId ? `/stops/${stopId}` : '/stops', stopSeoContext);
+
   React.useEffect(() => {
+    if (preloadedDetail) {
+      setDetail(preloadedDetail);
+      setLoading(false);
+      return;
+    }
     if (!dbReady || !stopId) return;
     let active = true;
     setLoading(true);
@@ -43,7 +69,7 @@ export function StopDetailPage() {
     return () => {
       active = false;
     };
-  }, [dbReady, stopId]);
+  }, [dbReady, stopId, preloadedDetail]);
 
   const filteredRoutes = React.useMemo(() => {
     if (!detail) return [];

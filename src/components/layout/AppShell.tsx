@@ -135,7 +135,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
 
       {/* Main Content Area */}
-      <main className="flex-1 w-full mx-auto max-w-5xl px-4 sm:px-6 pt-5 pb-safe-nav md:pb-12">
+      <main className="flex-1 w-full mx-auto max-w-5xl px-4 sm:px-6 pt-5 pb-8">
         {!isOnline && (
           <div className="mb-4 flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/30 text-xs font-medium text-[var(--color-text-main)] sm:hidden">
             <WifiOff className="h-3.5 w-3.5 text-[var(--color-primary-text)] shrink-0" />
@@ -144,6 +144,33 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         )}
         {children}
       </main>
+
+      {/* Minimal Glass Footer with Legal & App Links */}
+      <footer className="w-full mx-auto max-w-5xl px-4 sm:px-6 pb-safe-nav md:pb-8">
+        <div className="border-t border-[var(--color-border)] pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[var(--color-text-muted)]">
+          <span>{t.footer.tagline}</span>
+          <div className="flex items-center gap-4">
+            <Link
+              to="/privacy"
+              className="hover:text-[var(--color-primary-text)] transition-colors"
+            >
+              {t.footer.privacy}
+            </Link>
+            <Link
+              to="/terms"
+              className="hover:text-[var(--color-primary-text)] transition-colors"
+            >
+              {t.footer.terms}
+            </Link>
+            <Link
+              to="/download"
+              className="hover:text-[var(--color-primary-text)] transition-colors"
+            >
+              {t.footer.getApp}
+            </Link>
+          </div>
+        </div>
+      </footer>
 
       {/* Mobile Floating Glass Bottom Navigation */}
       <nav
