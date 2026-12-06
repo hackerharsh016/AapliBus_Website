@@ -108,9 +108,12 @@ export function FindBusPage() {
 
   // Debounced search against local offline repository
   React.useEffect(() => {
-    if (!dbReady) return;
     if (!hasSelection) {
       setResults([]);
+      return;
+    }
+    if (!dbReady) {
+      setSearching(true);
       return;
     }
 

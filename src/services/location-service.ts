@@ -1,5 +1,4 @@
 import { Capacitor } from '@capacitor/core';
-import { Geolocation } from '@capacitor/geolocation';
 import { calculateDistanceKm } from '@/lib/utils';
 import type { NearbyStopResult, StopSummary } from '@/db/types';
 import type { LocationPermissionState, UserCoordinates } from '@/types/app';
@@ -7,6 +6,7 @@ import type { LocationPermissionState, UserCoordinates } from '@/types/app';
 export async function checkLocationPermission(): Promise<LocationPermissionState> {
   try {
     if (Capacitor.isNativePlatform()) {
+      const { Geolocation } = await import('@capacitor/geolocation');
       const status = await Geolocation.checkPermissions();
       if (status.location === 'granted' || status.coarseLocation === 'granted') {
         return 'granted';
@@ -36,6 +36,7 @@ export async function getCurrentUserPosition(): Promise<{
 }> {
   try {
     if (Capacitor.isNativePlatform()) {
+      const { Geolocation } = await import('@capacitor/geolocation');
       const perm = await Geolocation.requestPermissions();
       if (perm.location !== 'granted' && perm.coarseLocation !== 'granted') {
         return { permission: 'denied' };

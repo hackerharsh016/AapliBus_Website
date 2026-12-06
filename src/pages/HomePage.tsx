@@ -30,6 +30,7 @@ export function HomePage() {
     language,
     stops,
     dbReady,
+    initializeApp,
     locationPermission,
     userCoords,
     requestUserLocation,
@@ -120,7 +121,11 @@ export function HomePage() {
       {/* Primary Glass Search Card */}
       <section aria-label="Search buses">
         <GlassCard variant="elevated" padding="lg" className="relative">
-          <form onSubmit={handleFindBuses} className="space-y-4">
+          <form
+            onSubmit={handleFindBuses}
+            onFocusCapture={() => void initializeApp()}
+            className="space-y-4"
+          >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
               <GlassAutocomplete
                 id="home-from-stop"

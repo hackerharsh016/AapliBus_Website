@@ -4,12 +4,51 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { getAppVersionInfo } from './scripts/app-version.mjs';
+import { generateDevSeoFiles } from './scripts/seo-files.mjs';
 
 const appVersion = getAppVersionInfo();
 
-function emitVersionJsonPlugin(): Plugin {
+function emitVersionAndDevSeoPlugin(): Plugin {
   return {
-    name: 'emit-version-json',
+    name: 'emit-version-and-dev-seo',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const urlPath = req.url?.split('?')[0];
+        if (urlPath === '/sitemap.xml') {
+          const { sitemapXml } = generateDevSeoFiles(process.cwd());
+          res.statusCode = 200;
+          res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+          res.end(sitemapXml);
+          return;
+        }
+        if (urlPath === '/robots.txt') {
+          const { robotsTxt } = generateDevSeoFiles(process.cwd());
+          res.statusCode = 200;
+          res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+          res.end(robotsTxt);
+          return;
+        }
+        if (urlPath === '/version.json') {
+          res.statusCode = 200;
+          res.setHeader('Content-Type', 'application/json; charset=utf-8');
+          res.end(
+            JSON.stringify(
+              {
+                name: 'AapliBus',
+                version: appVersion.version,
+                buildId: appVersion.buildId,
+                fullVersion: appVersion.fullVersion,
+                builtAt: appVersion.builtAt,
+              },
+              null,
+              2,
+            ),
+          );
+          return;
+        }
+        next();
+      });
+    },
     generateBundle(_options, _bundle) {
       if (this.environment?.name === 'ssr') return;
       this.emitFile({
@@ -31,7 +70,7 @@ function emitVersionJsonPlugin(): Plugin {
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   define: {
     __APP_VERSION__: JSON.stringify(appVersion.version),
     __PWA_BUILD_ID__: JSON.stringify(appVersion.buildId),
@@ -40,7 +79,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    emitVersionJsonPlugin(),
+    emitVersionAndDevSeoPlugin(),
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: [
@@ -70,29 +109,30 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-        navigateFallbackDenylist: [/^\/apk\//],
-        runtimeCaching: [
-          {
-            urlPattern: /^https:\/\/fonts\.(?:googleapis|gstatic)\.com\/.*/i,
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'google-fonts-cache',
-              expiration: {
-                maxEntries: 20,
-                maxAgeSeconds: 60 * 60 * 24 * 365,
-              },
-              cacheableResponse: {
-                statuses: [0, 200],
-              },
-            },
-          },
+        navigateFallbackDenylist: [
+          /^\/apk\//,
+          /^\/data\//,
+          /^\/icons\//,
+          /\/[^/?]+\.[^/]+$/,
         ],
       },
     }),
   ],
+  build: {
+    target: 'es2020',
+    rollupOptions: isSsrBuild
+      ? undefined
+      : {
+          output: {
+            manualChunks: {
+              'react-vendor': ['react', 'react-dom', 'react-router-dom'],
+            },
+          },
+        },
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
     },
   },
-});
+}));

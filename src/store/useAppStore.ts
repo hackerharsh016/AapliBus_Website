@@ -116,7 +116,10 @@ export const useAppStore = create<AppState>((set, get) => ({
   themeMode: initialThemeMode,
   resolvedTheme: initialResolvedTheme,
   reducedBlur: loadSavedReducedBlur(),
-  isOnline: typeof navigator !== 'undefined' ? navigator.onLine : true,
+  isOnline:
+    typeof navigator !== 'undefined' && typeof navigator.onLine === 'boolean'
+      ? navigator.onLine
+      : true,
   dbReady: false,
   dbLoading: false,
   dbError: null,

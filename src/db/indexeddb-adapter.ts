@@ -5,6 +5,7 @@ import {
   buildStopSummaries,
   filterAndBuildBusSearchResults,
   normalizeTimetableJson,
+  type NormalizedDataset,
 } from './normalizer';
 import type {
   BusDepartureRecord,
@@ -63,6 +64,11 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
   private readonly datasetUrl: string;
   private readonly initialJson?: RawTimetableJson;
 
+  // In-memory read-through cache eliminates redundant 6,285-row IDB scans
+  private cachedDataset: NormalizedDataset | null = null;
+  private cachedStopSummaries: StopSummary[] | null = null;
+  private cachedDestinations: DestinationGroup[] | null = null;
+
   constructor(options?: { datasetUrl?: string; initialJson?: RawTimetableJson }) {
     this.datasetUrl = options?.datasetUrl ?? '/data/aaplibus_kmt_timetable.json';
     this.initialJson = options?.initialJson;
@@ -102,6 +108,53 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
       },
     });
     return this.db;
+  }
+
+  private clearMemoryCache(): void {
+    this.cachedDataset = null;
+    this.cachedStopSummaries = null;
+    this.cachedDestinations = null;
+  }
+
+  private async getCachedTables(): Promise<NormalizedDataset> {
+    if (this.cachedDataset) return this.cachedDataset;
+    const db = await this.getDb();
+    const [metaEntry, stops, routes, departures, notes, reconstructedRoutes] =
+      await Promise.all([
+        db.get('dataset_metadata', METADATA_KEY),
+        db.getAll('bus_stops'),
+        db.getAll('timetable_routes'),
+        db.getAll('bus_departures'),
+        db.getAll('departure_notes'),
+        db.getAll('reconstructed_routes'),
+      ]);
+
+    const fallbackMetadata: DatasetMetadataRecord = {
+      dataset_name: 'AapliBus KMT Timetable Dataset',
+      version: '1.0',
+      import_timestamp: new Date().toISOString(),
+      created_utc: '',
+      source_archive: '',
+      source_file_count: 0,
+      stop_record_count: stops.length,
+      unique_english_stop_labels: stops.length,
+      route_destination_record_count: routes.length,
+      departure_entry_count: departures.length,
+      note_entry_count: notes.length,
+      coordinates_included: false,
+      route_sequences_inferred: false,
+      important_note: '',
+    };
+
+    this.cachedDataset = {
+      metadata: metaEntry?.data ?? fallbackMetadata,
+      stops,
+      routes,
+      departures,
+      notes,
+      reconstructedRoutes,
+    };
+    return this.cachedDataset;
   }
 
   async initialize(): Promise<void> {
@@ -158,7 +211,7 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
       tx.objectStore('reconstructed_routes').clear(),
     ]);
 
-    await tx
+    void tx
       .objectStore('dataset_metadata')
       .put({ key: METADATA_KEY, data: normalized.metadata });
 
@@ -188,15 +241,32 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
     }
 
     await tx.done;
+
+    this.cachedDataset = normalized;
+    this.cachedStopSummaries = null;
+    this.cachedDestinations = null;
   }
 
   async getMetadata(): Promise<DatasetMetadataRecord | null> {
+    if (this.cachedDataset) return this.cachedDataset.metadata;
     const db = await this.getDb();
     const entry = await db.get('dataset_metadata', METADATA_KEY);
     return entry?.data ?? null;
   }
 
   async getIntegrityReport(): Promise<StorageIntegrityReport> {
+    if (this.cachedDataset) {
+      const d = this.cachedDataset;
+      return {
+        stopCount: d.stops.length,
+        routeCount: d.routes.length,
+        departureCount: d.departures.length,
+        noteCount: d.notes.length,
+        reconstructedRouteCount: d.reconstructedRoutes.length,
+        isValid: d.stops.length > 0 && d.routes.length > 0 && d.departures.length > 0,
+      };
+    }
+
     const db = await this.getDb();
     const [stopCount, routeCount, departureCount, noteCount, reconstructedRouteCount] =
       await Promise.all([
@@ -219,13 +289,10 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
   }
 
   async getAllStops(): Promise<StopSummary[]> {
-    const db = await this.getDb();
-    const [stops, routes, departures] = await Promise.all([
-      db.getAll('bus_stops'),
-      db.getAll('timetable_routes'),
-      db.getAll('bus_departures'),
-    ]);
-    return buildStopSummaries(stops, routes, departures);
+    if (this.cachedStopSummaries) return this.cachedStopSummaries;
+    const { stops, routes, departures } = await this.getCachedTables();
+    this.cachedStopSummaries = buildStopSummaries(stops, routes, departures);
+    return this.cachedStopSummaries;
   }
 
   async searchStops(query: string): Promise<StopSummary[]> {
@@ -241,28 +308,10 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
   }
 
   async getStopDetail(stopId: string): Promise<StopDetail | null> {
-    const db = await this.getDb();
-    const stop = await db.get('bus_stops', stopId);
+    const { stops, routes, departures, notes } = await this.getCachedTables();
+    const stop = stops.find((s) => s.stop_id === stopId);
     if (!stop) return null;
-
-    const routes = await db.getAllFromIndex('timetable_routes', 'by_stop_id', stopId);
-    const routeIds = routes.map((r) => r.route_id);
-
-    const [departuresArrays, notesArrays] = await Promise.all([
-      Promise.all(
-        routeIds.map((rid) => db.getAllFromIndex('bus_departures', 'by_route_id', rid)),
-      ),
-      Promise.all(
-        routeIds.map((rid) => db.getAllFromIndex('departure_notes', 'by_route_id', rid)),
-      ),
-    ]);
-
-    return buildStopDetail(
-      stop,
-      routes,
-      departuresArrays.flat(),
-      notesArrays.flat(),
-    );
+    return buildStopDetail(stop, routes, departures, notes);
   }
 
   async searchBuses(params: {
@@ -271,38 +320,29 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
     fromMinutes?: number;
     sortMode?: 'chronological' | 'source';
   }): Promise<BusSearchResult[]> {
-    const db = await this.getDb();
-    const [stops, routes, departures, notes] = await Promise.all([
-      db.getAll('bus_stops'),
-      params.stopId
-        ? db.getAllFromIndex('timetable_routes', 'by_stop_id', params.stopId)
-        : db.getAll('timetable_routes'),
-      db.getAll('bus_departures'),
-      db.getAll('departure_notes'),
-    ]);
-
+    const { stops, routes, departures, notes } = await this.getCachedTables();
     return filterAndBuildBusSearchResults(stops, routes, departures, notes, params);
   }
 
   async getAllDestinations(): Promise<DestinationGroup[]> {
-    const db = await this.getDb();
-    const [stops, routes, departures, notes] = await Promise.all([
-      db.getAll('bus_stops'),
-      db.getAll('timetable_routes'),
-      db.getAll('bus_departures'),
-      db.getAll('departure_notes'),
-    ]);
-    return buildDestinationGroups(stops, routes, departures, notes);
+    if (this.cachedDestinations) return this.cachedDestinations;
+    const { stops, routes, departures, notes } = await this.getCachedTables();
+    this.cachedDestinations = buildDestinationGroups(
+      stops,
+      routes,
+      departures,
+      notes,
+    );
+    return this.cachedDestinations;
   }
 
   async getReconstructedRoutes(
     destinationQuery?: string,
   ): Promise<ReconstructedRouteRecord[]> {
-    const db = await this.getDb();
-    const all = await db.getAll('reconstructed_routes');
+    const { reconstructedRoutes } = await this.getCachedTables();
     const q = destinationQuery?.trim().toLowerCase() ?? '';
-    if (!q) return all;
-    return all.filter(
+    if (!q) return reconstructedRoutes;
+    return reconstructedRoutes.filter(
       (r) =>
         r.destination.toLowerCase().includes(q) ||
         (r.destination_marathi?.toLowerCase().includes(q) ?? false),
@@ -347,11 +387,13 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
     }
 
     await tx.done;
+    this.clearMemoryCache();
     return updated;
   }
 
   close(): void {
     this.db?.close();
     this.db = null;
+    this.clearMemoryCache();
   }
 }

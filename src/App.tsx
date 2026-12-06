@@ -49,29 +49,62 @@ function RouteFallback() {
   );
 }
 
-function RouteSeoController() {
+function isImmediateDbRoute(pathname: string): boolean {
+  return (
+    pathname.startsWith('/find') ||
+    pathname.startsWith('/stops') ||
+    pathname.startsWith('/routes') ||
+    pathname.startsWith('/settings')
+  );
+}
+
+function AppLifecycleController() {
   const location = useLocation();
+  const initializeApp = useAppStore((s) => s.initializeApp);
+  const dbReady = useAppStore((s) => s.dbReady);
+
   const isStopDetail = /^\/stops\/.+/.test(location.pathname);
   // StopDetailPage supplies stop-specific SEO once stop metadata is loaded
   usePageSeo(isStopDetail ? '/stops' : location.pathname);
+
+  React.useEffect(() => {
+    if (dbReady) return;
+
+    if (isImmediateDbRoute(location.pathname)) {
+      void initializeApp();
+      return;
+    }
+
+    // Defer offline DB initialization on landing/static routes until after LCP & idle
+    const win = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+
+    if (typeof win.requestIdleCallback === 'function') {
+      const idleId = win.requestIdleCallback(
+        () => void initializeApp(),
+        { timeout: 1200 },
+      );
+      return () => win.cancelIdleCallback?.(idleId);
+    }
+
+    const timerId = window.setTimeout(() => void initializeApp(), 350);
+    return () => window.clearTimeout(timerId);
+  }, [location.pathname, dbReady, initializeApp]);
+
   return null;
 }
 
 export function App() {
   const {
     language,
-    dbReady,
-    dbLoading,
     dbError,
     initializeApp,
     setOnlineStatus,
     syncSystemTheme,
   } = useAppStore();
   const t = getTranslations(language);
-
-  React.useEffect(() => {
-    void initializeApp();
-  }, [initializeApp]);
 
   React.useEffect(() => {
     if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
@@ -96,7 +129,7 @@ export function App() {
 
   return (
     <BrowserRouter>
-      <RouteSeoController />
+      <AppLifecycleController />
       <AppShell>
         {dbError ? (
           <GlassCard padding="lg" className="text-center py-10 space-y-4">
@@ -111,12 +144,6 @@ export function App() {
               {t.common.retry}
             </GlassButton>
           </GlassCard>
-        ) : dbLoading && !dbReady ? (
-          <div className="space-y-4">
-            <p className="text-sm text-[var(--color-text-muted)] px-1">{t.common.loading}</p>
-            <CardSkeleton />
-            <CardSkeleton />
-          </div>
         ) : (
           <React.Suspense fallback={<RouteFallback />}>
             <Routes>
