@@ -9,6 +9,7 @@ export const translations = {
       find: 'Find a Bus',
       stops: 'Bus Stops',
       routes: 'Routes',
+      download: 'Get App',
       settings: 'Settings',
     },
     status: {
@@ -170,6 +171,46 @@ export const translations = {
       retry: 'Retry',
       notAvailable: 'N/A',
     },
+    download: {
+      title: 'Download AapliBus',
+      subtitle: 'Install the native Android app for fast, offline Kolhapur KMT bus timetables.',
+      cardTitle: 'AapliBus for Android',
+      cardDesc:
+        'Includes the complete local KMT bus schedule database so you can search stops, routes, and departure timings without internet.',
+      fileLabel: 'AapliBus.apk',
+      sizeLabel: '18.0 MB',
+      platformLabel: 'Android',
+      offlineBadge: '100% Offline',
+      downloadBtn: 'Download AapliBus APK',
+      directLinkHint: 'Direct APK download • No login or Play Store required',
+      alreadyNativeNotice: 'You are currently using the native AapliBus Android app.',
+      guideTitle: 'How to Install the APK on Android',
+      guideSubtitle: 'Follow these four quick steps after downloading.',
+      steps: [
+        {
+          title: 'Download the APK file',
+          desc: 'Tap "Download AapliBus APK" above and confirm if your browser asks to keep the file.',
+        },
+        {
+          title: 'Open AapliBus.apk',
+          desc: 'Tap "Open" from your browser notification, or open your phone’s Files / Downloads app and select AapliBus.apk.',
+        },
+        {
+          title: 'Allow unknown app installation',
+          desc: 'If Android shows a security prompt, tap Settings, turn on "Allow from this source" for your browser or file manager, then return.',
+        },
+        {
+          title: 'Tap Install and launch',
+          desc: 'Tap Install and wait a moment. Once finished, tap Open to start using AapliBus offline.',
+        },
+      ],
+      notesTitle: 'Installation Notes',
+      notesList: [
+        'Works offline after installation — all 58 stop records and 6,285 KMT timings are stored locally on your phone.',
+        'If Google Play Protect asks to scan or confirm an app from outside the Play Store, choose "Install anyway".',
+        'You can also keep using AapliBus directly in your browser or install it as a web app from your browser menu.',
+      ],
+    },
   },
   mr: {
     appName: 'आपलीबस',
@@ -179,6 +220,7 @@ export const translations = {
       find: 'बस शोधा',
       stops: 'बस थांबे',
       routes: 'मार्ग',
+      download: 'अ‍ॅप मिळवा',
       settings: 'सेटिंग्ज',
     },
     status: {
@@ -338,6 +380,46 @@ export const translations = {
       errorTitle: 'वेळापत्रक डेटा लोड करता आला नाही',
       retry: 'पुन्हा प्रयत्न करा',
       notAvailable: 'उपलब्ध नाही',
+    },
+    download: {
+      title: 'आपलीबस डाउनलोड करा',
+      subtitle: 'इंटरनेटशिवाय कोल्हापूर KMT वेळापत्रक पाहण्यासाठी Android अ‍ॅप इन्स्टॉल करा.',
+      cardTitle: 'अँड्रॉइडसाठी आपलीबस',
+      cardDesc:
+        'संपूर्ण स्थानिक KMT वेळापत्रक डेटाबेससह, इंटरनेट नसतानाही बस थांबे, मार्ग आणि सुटण्याच्या वेळा त्वरित शोधा.',
+      fileLabel: 'AapliBus.apk',
+      sizeLabel: '१८.० MB',
+      platformLabel: 'Android',
+      offlineBadge: '१००% ऑफलाइन',
+      downloadBtn: 'AapliBus APK डाउनलोड करा',
+      directLinkHint: 'थेट APK डाउनलोड • लॉगिन किंवा Play Store ची आवश्यकता नाही',
+      alreadyNativeNotice: 'तुम्ही सध्या आपलीबस Android अ‍ॅप वापरत आहात.',
+      guideTitle: 'Android वर APK इन्स्टॉल करण्याची पद्धत',
+      guideSubtitle: 'डाउनलोड केल्यानंतर खालील ४ सोप्या पायऱ्या फॉलो करा.',
+      steps: [
+        {
+          title: 'APK फाइल डाउनलोड करा',
+          desc: 'वरील "AapliBus APK डाउनलोड करा" बटणावर टॅप करा आणि ब्राउझरने विचारल्यास फाइल सेव्ह करा.',
+        },
+        {
+          title: 'AapliBus.apk उघडा',
+          desc: 'डाउनलोड पूर्ण झाल्यावर नोटिफिकेशनमधील "Open" वर टॅप करा किंवा फोनमधील Files / Downloads अ‍ॅपमधून AapliBus.apk निवडा.',
+        },
+        {
+          title: 'इन्स्टॉलेशनची परवानगी द्या',
+          desc: 'Android ने सुरक्षा सूचना दाखवल्यास Settings वर टॅप करा आणि तुमच्या ब्राउझरसाठी "Allow from this source" सुरू करून मागे या.',
+        },
+        {
+          title: 'Install वर टॅप करा आणि उघडा',
+          desc: 'Install वर टॅप करून काही सेकंद थांबा. इन्स्टॉल पूर्ण झाल्यावर Open दाबून ऑफलाइन आपलीबस वापरा.',
+        },
+      ],
+      notesTitle: 'महत्त्वाच्या सूचना',
+      notesList: [
+        'इन्स्टॉल केल्यानंतर संपूर्ण अ‍ॅप ऑफलाइन चालते — सर्व ५८ बस थांबे आणि ६,२८५ वेळा फोनवर सुरक्षित राहतात.',
+        'Google Play Protect ने बाहेरच्या अ‍ॅपबद्दल विचारल्यास "Install anyway" पर्याय निवडा.',
+        'तुम्ही आपलीबस ब्राउझरमध्येही वापरू शकता किंवा ब्राउझर मेनूमधून वेब अ‍ॅप म्हणून जोडू शकता.',
+      ],
     },
   },
 } as const;

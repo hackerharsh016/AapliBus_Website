@@ -3,6 +3,7 @@ import { NavLink, Link, useLocation } from 'react-router-dom';
 import {
   Bus,
   Compass,
+  Download,
   Home,
   MapPin,
   Settings,
@@ -23,6 +24,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     { to: '/find', label: t.nav.find, icon: Bus, end: false },
     { to: '/stops', label: t.nav.stops, icon: MapPin, end: false },
     { to: '/routes', label: t.nav.routes, icon: Compass, end: false },
+    { to: '/download', label: t.nav.download, icon: Download, end: false },
   ];
 
   return (
@@ -60,7 +62,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </Link>
           </div>
 
-          {/* Desktop 4-Item Top Navigation */}
+          {/* Desktop Top Navigation */}
           <nav
             aria-label="Primary"
             className="hidden md:flex items-center gap-1 bg-[var(--color-surface-subtle)] border border-[var(--color-border)] rounded-full p-1"
@@ -74,7 +76,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   end={item.end}
                   className={({ isActive }) =>
                     cn(
-                      'flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-sm font-medium transition-all duration-150',
+                      'flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-150 whitespace-nowrap',
                       isActive
                         ? 'bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] shadow-[0_2px_10px_rgba(78,63,224,0.12)]'
                         : 'text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-surface-hover)]',
@@ -148,7 +150,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Mobile Navigation"
         className="md:hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
       >
-        <div className="mx-auto max-w-md glass-nav rounded-[24px] p-1.5 grid grid-cols-4 gap-1">
+        <div className="mx-auto max-w-md glass-nav rounded-[24px] p-1.5 grid grid-cols-5 gap-1">
           {navItems.map((item) => {
             const Icon = item.icon;
             return (

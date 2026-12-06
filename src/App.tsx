@@ -24,6 +24,11 @@ const RoutesPage = React.lazy(() =>
 const SettingsPage = React.lazy(() =>
   import('@/pages/SettingsPage').then((m) => ({ default: m.SettingsPage })),
 );
+const DownloadAppPage = React.lazy(() =>
+  import('@/pages/DownloadAppPage').then((m) => ({
+    default: m.DownloadAppPage,
+  })),
+);
 
 function RouteFallback() {
   return (
@@ -101,6 +106,7 @@ export function App() {
               <Route path="/stops" element={<BusStopsPage />} />
               <Route path="/stops/:stopId" element={<StopDetailPage />} />
               <Route path="/routes" element={<RoutesPage />} />
+              <Route path="/download" element={<DownloadAppPage />} />
               <Route path="/settings" element={<SettingsPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
