@@ -1,0 +1,103 @@
+import * as React from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { AppShell } from '@/components/layout/AppShell';
+import { GlassButton } from '@/components/ui/GlassButton';
+import { GlassCard } from '@/components/ui/GlassCard';
+import { CardSkeleton } from '@/components/ui/Skeleton';
+import { getTranslations } from '@/i18n/translations';
+import { HomePage } from '@/pages/HomePage';
+import { useAppStore } from '@/store/useAppStore';
+
+// Lazy-load secondary screens for fast initial loading
+const FindBusPage = React.lazy(() =>
+  import('@/pages/FindBusPage').then((m) => ({ default: m.FindBusPage })),
+);
+const BusStopsPage = React.lazy(() =>
+  import('@/pages/BusStopsPage').then((m) => ({ default: m.BusStopsPage })),
+);
+const StopDetailPage = React.lazy(() =>
+  import('@/pages/StopDetailPage').then((m) => ({ default: m.StopDetailPage })),
+);
+const RoutesPage = React.lazy(() =>
+  import('@/pages/RoutesPage').then((m) => ({ default: m.RoutesPage })),
+);
+const SettingsPage = React.lazy(() =>
+  import('@/pages/SettingsPage').then((m) => ({ default: m.SettingsPage })),
+);
+
+function RouteFallback() {
+  return (
+    <div className="space-y-4">
+      <CardSkeleton />
+      <CardSkeleton />
+    </div>
+  );
+}
+
+export function App() {
+  const {
+    language,
+    dbReady,
+    dbLoading,
+    dbError,
+    initializeApp,
+    setOnlineStatus,
+  } = useAppStore();
+  const t = getTranslations(language);
+
+  React.useEffect(() => {
+    void initializeApp();
+  }, [initializeApp]);
+
+  React.useEffect(() => {
+    const onOnline = () => setOnlineStatus(true);
+    const onOffline = () => setOnlineStatus(false);
+    window.addEventListener('online', onOnline);
+    window.addEventListener('offline', onOffline);
+    return () => {
+      window.removeEventListener('online', onOnline);
+      window.removeEventListener('offline', onOffline);
+    };
+  }, [setOnlineStatus]);
+
+  return (
+    <BrowserRouter>
+      <AppShell>
+        {dbError ? (
+          <GlassCard padding="lg" className="text-center py-10 space-y-4">
+            <h1 className="text-lg font-semibold text-[#0F172A]">
+              {t.common.errorTitle}
+            </h1>
+            <p className="text-sm text-[#64748B]">{dbError}</p>
+            <GlassButton
+              variant="primary"
+              onClick={() => void initializeApp()}
+            >
+              {t.common.retry}
+            </GlassButton>
+          </GlassCard>
+        ) : dbLoading && !dbReady ? (
+          <div className="space-y-4">
+            <p className="text-sm text-[#64748B] px-1">{t.common.loading}</p>
+            <CardSkeleton />
+            <CardSkeleton />
+          </div>
+        ) : (
+          <React.Suspense fallback={<RouteFallback />}>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/find" element={<FindBusPage />} />
+              <Route path="/stops" element={<BusStopsPage />} />
+              <Route path="/stops/:stopId" element={<StopDetailPage />} />
+              <Route path="/routes" element={<RoutesPage />} />
+              <Route path="/settings" element={<SettingsPage />} />
+              <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
+          </React.Suspense>
+        )}
+      </AppShell>
+    </BrowserRouter>
+  );
+}
+
+export default App;

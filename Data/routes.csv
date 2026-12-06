@@ -1,0 +1,283 @@
+﻿route_id,stop_id,stop_name_english,stop_name_marathi,destination_english,destination_marathi,departure_count,notes_count,source_file
+1,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Kadamwadi,कदमवाडी,36,0,timetable_data (1).json
+2,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Sugarmill (Jilha Parishad Road),शुगरमिल,34,0,timetable_data (1).json
+3,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Sugarmill Phata (Settled Stand Road),शुगरमिल फाटा,18,0,timetable_data (1).json
+4,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Chinchwad,चिंचवाड,7,0,timetable_data (1).json
+5,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Nagaon,नागांव,16,0,timetable_data (1).json
+6,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Rajarampuri R.K. Nagar,राजारामपुरी आर.के.नगर,60,3,timetable_data (1).json
+7,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Kagal,कागळ,32,2,timetable_data (1).json
+8,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Ped Wadgaon (Shiroli Road),पेड वडगांव,14,2,timetable_data (1).json
+9,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Shiye,शिये,9,3,timetable_data (1).json
+10,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Shiroli Malwadi (via Shiye),शिराेली माळवाडी,18,0,timetable_data (1).json
+11,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Ped Wadgaon (K. Bawada Road),पेड वडगांव,14,0,timetable_data (1).json
+12,KMT-S0001,Bindu Chowk Bus Stop,बिंदू चौक बस थांबा,Sugarmill (Mahaveer College Road),शुगरमिल,12,0,timetable_data (1).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,के.एम.टी. डी.एस.पी. ऑफिस बस थांबा,R. K. Nagar,आर. के. नगर,44,19,timetable_data (10).json
+14,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,के.एम.टी. डी.एस.पी. ऑफिस बस थांबा,Kalamba,कळंबां,7,0,timetable_data (10).json
+15,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,के.एम.टी. डी.एस.पी. ऑफिस बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (10).json
+16,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,के.एम.टी. डी.एस.पी. ऑफिस बस थांबा,S. T. Stand - Nana Patil Nagar,एस. टी. स्टँड - नाना पाटील नगर,19,3,timetable_data (10).json
+17,KMT-S0003,K.M.T. Dr. D.Y. Patil Hospital Bus Stop (Kadamwadi),के.एम.टी. डॉ.डी.वाय.पाटील हॉस्पिटल बस थांबा (कदमवाडी),Pachgaon,पाचगांव,50,2,timetable_data (11).json
+18,KMT-S0004,Phulewadi 6th Bus Stop,फुलेवाडी ६ वा बस थांबा,Kagal via Tawade Hotel,तावडे हॉटेल मार्गे कागल,18,4,timetable_data (12).json
+19,KMT-S0004,Phulewadi 6th Bus Stop,फुलेवाडी ६ वा बस थांबा,Central S.T. Stand,सेंट्रल एस्. टी. स्टँड.,22,4,timetable_data (12).json
+20,KMT-S0004,Phulewadi 6th Bus Stop,फुलेवाडी ६ वा बस थांबा,Valivade,वळिवडे,15,4,timetable_data (12).json
+21,KMT-S0005,Ganesh Colony Bus Stop,गणेश कॉलनी बस थांबा,Ra. Kagal,रा. कागल,8,1,timetable_data (13).json
+22,KMT-S0005,Ganesh Colony Bus Stop,गणेश कॉलनी बस थांबा,Jilha Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (13).json
+23,KMT-S0005,Ganesh Colony Bus Stop,गणेश कॉलनी बस थांबा,S.T. Stand,एस. टी. स्टँड,14,2,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,गणेश कॉलनी बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",21,9,timetable_data (13).json
+25,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Kagal (Via Lalbag Hotel),कागल,14,0,timetable_data (14).json
+26,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Gandhinagar Walivade,गांधीनगर वळीवडे,24,4,timetable_data (14).json
+27,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Jatharwadi,जठारवाडी,29,2,timetable_data (14).json
+28,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Rukdi Mangaon,रुकडी माणगांव,22,0,timetable_data (14).json
+29,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Rukdi,रुकडी,20,0,timetable_data (14).json
+30,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,"Kanerimath Kogil (Via Rajarani Murti, Shivaji Park)",कणेरीमठ कोगील,16,0,timetable_data (14).json
+31,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Bahireswar,बहिरेश्वर,14,1,timetable_data (14).json
+32,KMT-S0006,Gangaivesh Bus Stop,गंगावेश बस थांबा,Shiroli Dumala (Up to Shiroli),शिरोळी दुमाला,17,0,timetable_data (14).json
+33,KMT-S0007,Shinde Angan Bus Stop,शिंदे अंगण बस थांबा,Kadamwadi,कदमवाडी,44,5,timetable_data (15).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,जगताप नगर बस थांबा,Kadamwadi,कदमवाडी,50,5,timetable_data (16).json
+35,KMT-S0009,Kalamba Jail Bus Stop,कळंबा जेल बस थांबा,Ra. Kagal,रा. कागल,8,1,timetable_data (17).json
+36,KMT-S0009,Kalamba Jail Bus Stop,कळंबा जेल बस थांबा,Zilla Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (17).json
+37,KMT-S0009,Kalamba Jail Bus Stop,कळंबा जेल बस थांबा,S.T. Stand,एस. टी. स्टँड,14,2,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,कळंबा जेल बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",21,5,timetable_data (17).json
+39,KMT-S0010,Kalamba Bus Stop,कळंबा बस थांबा,Ra. Kagal,रा. कागल,8,1,timetable_data (18).json
+40,KMT-S0010,Kalamba Bus Stop,कळंबा बस थांबा,Jilha Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (18).json
+41,KMT-S0010,Kalamba Bus Stop,कळंबा बस थांबा,S. T. Stand,एस. टी. स्टँड,14,1,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,कळंबा बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",21,7,timetable_data (18).json
+43,KMT-S0011,Kalamba Sai Mandir Bus Stop,कळंबा साई मंदिर बस थांबा,Ra. Kagal,रा. कागल,8,0,timetable_data (19).json
+44,KMT-S0011,Kalamba Sai Mandir Bus Stop,कळंबा साई मंदिर बस थांबा,Jilha Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,0,timetable_data (19).json
+45,KMT-S0011,Kalamba Sai Mandir Bus Stop,कळंबा साई मंदिर बस थांबा,S. T. Stand,एस. टी. स्टँड,14,0,timetable_data (19).json
+46,KMT-S0011,Kalamba Sai Mandir Bus Stop,कळंबा साई मंदिर बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",21,0,timetable_data (19).json
+47,KMT-S0012,Kadamwadi,कदमावाडी,Kadamwadi,कदमावाडी,51,0,timetable_data (2).json
+48,KMT-S0013,Sugarmill,शुगरामील,Sugarmill (Jilha Parishad Marg),शुगरामील (जिल्हा परिषद मार्ग),51,0,timetable_data (2).json
+49,KMT-S0014,Sugarmill Fata,शुगरामील फाटा,Sugarmill Fata (Central Stand Marg),शुगरामील फाटा (सेंट्रल स्टँड मार्ग),19,0,timetable_data (2).json
+50,KMT-S0015,Kagal,कागळ,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)","कागळ (राजारामापुरी, शिवाजी विद्यापीठ मार्ग)",18,15,timetable_data (2).json
+51,KMT-S0016,Pethwadgaon,पेठवडगांव,Pethwadgaon (K. Bawda Marg),पेठवडगांव (क.बावडा मार्ग),15,0,timetable_data (2).json
+52,KMT-S0016,Pethwadgaon,पेठवडगांव,Pethwadgaon (Shiroli Marg),पेठवडगांव (शिरोळी मार्ग),19,2,timetable_data (2).json
+53,KMT-S0017,Mudshingi,मुडशिंगी,Mudshingi,मुडशिंगी,7,0,timetable_data (2).json
+54,KMT-S0018,Sugarmill,शुगरामील,Sugarmill (Mahavir College Marg),शुगरामील (महावीर कॉलेज मार्ग),7,0,timetable_data (2).json
+55,KMT-S0019,Gandhinagar-Chinchwad,गांधीनगर-चिंचवड,Gandhinagar-Chinchwad,गांधीनगर-चिंचवड,4,0,timetable_data (2).json
+56,KMT-S0020,Kanerkar Nagar Bus Thamba,कणेरकर नगर बस थांबा,"Bavda, Peth Vadgaon","बावडा, पेठ वडगाव",18,2,timetable_data (20).json
+57,KMT-S0020,Kanerkar Nagar Bus Thamba,कणेरकर नगर बस थांबा,Central S.T. Stand.,सेंट्रल एस्. टी. स्टँड.,21,4,timetable_data (20).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,के.एम.टी. लाईन बझार बस थांबा,R. K. Nagar,आर. के. नगर,38,19,timetable_data (21).json
+59,KMT-S0021,KMT Line Bazar Bus Stop,के.एम.टी. लाईन बझार बस थांबा,Kalamba,कळंबां,7,0,timetable_data (21).json
+60,KMT-S0021,KMT Line Bazar Bus Stop,के.एम.टी. लाईन बझार बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (21).json
+61,KMT-S0021,KMT Line Bazar Bus Stop,के.एम.टी. लाईन बझार बस थांबा,S. T. Stand - Nana Patil Nagar,एस्. टी. स्टँड - नाना पाटील नगर,19,4,timetable_data (21).json
+62,KMT-S0022,Mahadev Mandir Bus Stop,महादेव मंदिर बस थांबा,Mudshingi,मुडशिंगी,7,0,timetable_data (22).json
+63,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Kadamwadi,कदमवाडी,42,0,timetable_data (23).json
+64,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Sugarmill Fata,शुगरमिल फाटा,19,0,timetable_data (23).json
+65,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Pet Wadgaon (Via Shiroli),पेट वडगाव (शिरोली मार्गे),30,0,timetable_data (23).json
+66,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Pet Wadgaon (Via Shirali MIDC),पेट वडगाव (शिराळी MIDC मार्गे),1,0,timetable_data (23).json
+67,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Pet Wadgaon (Ashokrao Mane College baathab),पेट वडगाव (अशोकराव माने कॉलेज बाठाब),1,0,timetable_data (23).json
+68,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Pet Wadgaon (Up to Shire Fata MIDC),पेट वडगाव (शिरे फाट्या पर्यंत MIDC),1,0,timetable_data (23).json
+69,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Gandhinagar Walivade,गांधीनगर वळीवडे,29,0,timetable_data (23).json
+70,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Rukudi,रुकुडी,19,0,timetable_data (23).json
+71,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Pet Wadgaon (Via Bawada),पेट वडगाव (बावडा मार्गे),20,0,timetable_data (23).json
+72,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Kagal (Via Tawade Hotel),कागळ (तावडें हॉटेल मार्गे),21,0,timetable_data (23).json
+73,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Rukudi Mangaon,रुकुडी माणगाव,17,0,timetable_data (23).json
+74,KMT-S0023,Maharana Pratap Chowk Bus Stop,महाराणा प्रताप चौक बस थांबा,Gandhinagar Chinchwad,गांधीनगर चिंचवाड,18,0,timetable_data (23).json
+75,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगांव",21,1,timetable_data (24).json
+76,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Rukadi,रुकडी,9,0,timetable_data (24).json
+77,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,"Rukadi, Mangaon","रुकडी, माणगाव",11,0,timetable_data (24).json
+78,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,"Shiroli, Malwadi","शिरोली, माळवाडी",16,1,timetable_data (24).json
+79,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Nagaon,नागांव,15,0,timetable_data (24).json
+80,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Kagal,कागल,17,0,timetable_data (24).json
+81,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Walivade,वळीवडे,16,0,timetable_data (24).json
+82,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Chinchwad,चिंचवाड,10,0,timetable_data (24).json
+83,KMT-S0024,K.M.T. Market Yard Bus Stop,के.एम.टी. मार्केट यार्ड बस थांबा,Shiye,शिये,7,2,timetable_data (24).json
+84,KMT-S0025,Market Yard,मार्केट यार्ड,Kalamba,कळंबा,20,0,timetable_data (25).json
+85,KMT-S0025,Market Yard,मार्केट यार्ड,Kandalgaon,कंदलगाव,24,0,timetable_data (25).json
+86,KMT-S0025,Market Yard,मार्केट यार्ड,Hanmantwadi,हनमंतवाडी,16,0,timetable_data (25).json
+87,KMT-S0025,Market Yard,मार्केट यार्ड,Lakshatirth Vasahat,लक्षतीर्थ वसा.,23,0,timetable_data (25).json
+88,KMT-S0025,Market Yard,मार्केट यार्ड,Bondre Nagar,बोंद्रे नगर,19,0,timetable_data (25).json
+89,KMT-S0025,Market Yard,मार्केट यार्ड,Surve Nagar,सुर्वे नगर,4,0,timetable_data (25).json
+90,KMT-S0025,Market Yard,मार्केट यार्ड,Jivaba Nana Jadhav Park,जीवाबा नाना जाधव पार्क,6,0,timetable_data (25).json
+91,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,"Jilha Parishad, Sugar Mill","जिल्हा परिषद, शुगऱ मिल",18,0,timetable_data (26).json
+92,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,S.T. Stand Marge Bavda,एस.टी. स्टँड मार्गे बावडा,14,0,timetable_data (26).json
+93,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,Hanmantwadi,हणमंतवाडी,15,0,timetable_data (26).json
+94,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,Lakshatirth Vasa.,लक्षतिर्थ वसा.,16,0,timetable_data (26).json
+95,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,Bondre Nagar,बोंद्रे नगर,18,0,timetable_data (26).json
+96,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,Surve Nagar,सुर्वे नगर,4,0,timetable_data (26).json
+97,KMT-S0026,Morewadi Naka Bus Stop,मोरेवाडी नाका बस थांबा,Jivaba Nana Jadhav Park,जीवाबा नाना जाधव पार्क,5,0,timetable_data (26).json
+98,KMT-S0027,Kagal,रा. कागल,Kagal,रा. कागल,8,0,timetable_data (27).json
+99,KMT-S0028,S.T. Stand,एस. टी. स्टँड,S.T. Stand,एस. टी. स्टँड,14,0,timetable_data (27).json
+100,KMT-S0029,Kadamwadi,कदमवाडी,Kadamwadi,कदमवाडी,50,5,timetable_data (27).json
+101,KMT-S0030,Zilla Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,Zilla Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (27).json
+102,KMT-S0031,Peth Wadgaon,पेठ वडगाव,Peth Wadgaon,पेठ वडगाव,21,4,timetable_data (27).json
+103,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Kadamwadi,कदमवाडी,36,0,timetable_data (28).json
+104,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Sugarmill (Zilla Parishad Marg),शुकरमिल (जिल्हा परिषद मार्ग),31,0,timetable_data (28).json
+105,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Sugarmill (Central Stand Marg),शुकरमिल (सेंट्रल स्टँड मार्ग),25,0,timetable_data (28).json
+106,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Sugarmill Phata (Mahaveer College Marg),शुकरमिल फाटा (महावीर कॉलेज मार्ग),5,0,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)","कागल् (राजारामपुरी, शिवाजी विद्यापीठ मार्ग)",18,9,timetable_data (28).json
+108,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Gandhinagar-Chirwad,गांधीनगर-चिरवाड,4,0,timetable_data (28).json
+109,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Pethwadgaon (K. Bawda Marg),पेठवडगांव (क.बावडा मार्ग),17,0,timetable_data (28).json
+110,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Pethwadgaon (Shiroli Marg),पेठवडगांव (शिरोळी मार्ग),18,2,timetable_data (28).json
+111,KMT-S0032,Padmaraje High School Bus Stop,पदमाराजे हायस्कूल बस थांबा,Mudshingi,मुडशिंगी,17,0,timetable_data (28).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,के.एम.टी. पाचगाव - शांतीनगर बस थांबा,Kadamwadi,कदमवाडी,50,5,timetable_data (29).json
+113,KMT-S0034,Bondre Nagar Bus Stop,बोंद्रे नगर बस थांबा,Tawade Hotel via Kagal,तावडे हॉटेल मार्गे कागल,17,2,timetable_data (3).json
+114,KMT-S0034,Bondre Nagar Bus Stop,बोंद्रे नगर बस थांबा,Central S.T. Stand,सेंट्रल एस. टी. स्टँड,21,2,timetable_data (3).json
+115,KMT-S0035,KMT Pandurang Hotel Bus Stop,के.एम.टी. पांडुरंग हॉटेल बस थांबा,"Bawada, Peth Vadgaon","बावडा, पेठ वडगाव",18,1,timetable_data (30).json
+116,KMT-S0035,KMT Pandurang Hotel Bus Stop,के.एम.टी. पांडुरंग हॉटेल बस थांबा,"Haldi, Bachani, Central S.T. Stand","हळदी, बाचणी, सेंट्रल एस.टी.स्टँड.",5,0,timetable_data (30).json
+117,KMT-S0035,KMT Pandurang Hotel Bus Stop,के.एम.टी. पांडुरंग हॉटेल बस थांबा,Central S.T. Stand,सेंट्रल एस.टी. स्टँड.,21,2,timetable_data (30).json
+118,KMT-S0035,KMT Pandurang Hotel Bus Stop,के.एम.टी. पांडुरंग हॉटेल बस थांबा,Mudshingi,मुडशिंगी,7,0,timetable_data (30).json
+119,KMT-S0035,KMT Pandurang Hotel Bus Stop,के.एम.टी. पांडुरंग हॉटेल बस थांबा,Ra. Kagal,रा. कागळ,7,0,timetable_data (30).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,के.एम.टी. पाण्याच्या हौद बस थांबा,R. K. Nagar,आर. के. नगर,45,21,timetable_data (31).json
+121,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,के.एम.टी. पाण्याच्या हौद बस थांबा,Kalamba,कळंबा,7,0,timetable_data (31).json
+122,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,के.एम.टी. पाण्याच्या हौद बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (31).json
+123,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,के.एम.टी. पाण्याच्या हौद बस थांबा,S. T. Stand - Nana Patil Nagar,एस. टी. स्टँड - नाना पाटील नगर,19,3,timetable_data (31).json
+124,KMT-S0037,Post Office Bus Stop,पोस्ट ऑफिस बस थांबा,R. K. Nagar,आर. के. नगर,42,21,timetable_data (32).json
+125,KMT-S0037,Post Office Bus Stop,पोस्ट ऑफिस बस थांबा,Kalambo,कळंबो,7,0,timetable_data (32).json
+126,KMT-S0037,Post Office Bus Stop,पोस्ट ऑफिस बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (32).json
+127,KMT-S0037,Post Office Bus Stop,पोस्ट ऑफिस बस थांबा,S. T. Stand - Nana Patil Nagar,एस. टी. स्टँड - नाना पाटील नगर,19,3,timetable_data (32).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",24,8,timetable_data (33).json
+129,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Central S.T. Stand.,सेंट्रल एस.टी. स्टँड.,25,1,timetable_data (33).json
+130,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Kalamba-S.T. Stand.,कळंबा-एस.टी. स्टँड.,13,2,timetable_data (33).json
+131,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Sugarmill,शुगरमिल,37,0,timetable_data (33).json
+132,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Mudhshingi,मुडशिंगी,9,0,timetable_data (33).json
+133,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Shiye,शिये,6,0,timetable_data (33).json
+134,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,R. Kagal,रा. कागळ,15,0,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,के.एम.टी. रेसकोर्स नाका बस थांबा,Kadamwadi,कदमवाडी,50,6,timetable_data (33).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,के.एम.टी. रायगड कॉलनी बस थांबा,Kadamwadi,कदमवाडी,50,5,timetable_data (34).json
+137,KMT-S0040,Railway Gate Bus Stop,रेल्वे फाटक बस थांबा,"Rajarampuri (R.K. Nagar, Jara Nagar)","राजारामपूरी (आर.के.नगर, जरा नगर)",62,6,timetable_data (35).json
+138,KMT-S0040,Railway Gate Bus Stop,रेल्वे फाटक बस थांबा,Shivaji Vidyapeeth,शिवाजी विद्यापीठ,36,0,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,रेल्वे फाटक बस थांबा,Kagal (Via Shivaji Vidyapeeth),कागल (शिवाजी विद्यापीठ मार्गे),35,5,timetable_data (35).json
+140,KMT-S0040,Railway Gate Bus Stop,रेल्वे फाटक बस थांबा,Kanerimath,कणेरीमठ,13,2,timetable_data (35).json
+141,KMT-S0040,Railway Gate Bus Stop,रेल्वे फाटक बस थांबा,Mudshingi,मुडशिंगी,13,0,timetable_data (35).json
+142,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Pachgaon,पाचगाव,33,0,timetable_data (36).json
+143,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Kalamba,कळंबा,35,0,timetable_data (36).json
+144,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Vadkashiwale,वडकाशिवाले,9,3,timetable_data (36).json
+145,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Yevati Chuye,येवती चुये,12,0,timetable_data (36).json
+146,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Salokhe Nagar,साळोखे नगर,14,0,timetable_data (36).json
+147,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Jarag Nagar,जरग नगर,13,0,timetable_data (36).json
+148,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,R K Nagar,आर के नगर,14,0,timetable_data (36).json
+149,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Jivamana Park,जिवामाना पार्क,12,0,timetable_data (36).json
+150,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Surve Nagar,सुर्वे नगर,15,0,timetable_data (36).json
+151,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Gangavesh Bondre Nagar,गंगावेश बोंद्रे नगर,34,0,timetable_data (36).json
+152,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Kranti Nana Patil Nagar,क्रां. नाना पाटील नगर,15,2,timetable_data (36).json
+153,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,"Appe Nagar, Kranti Nana Patil Nagar, Bondre Nagar","आप्पे नगर, क्रां. नाना पाटील नगर, बोंद्रे नगर",14,0,timetable_data (36).json
+154,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Hanumanwadi,हनुमानवाडी,14,0,timetable_data (36).json
+155,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Haldi Bachani,हळदी बाचणी,12,0,timetable_data (36).json
+156,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Lakshatirth Vasahat,लक्षतिर्थ वसाहत,12,1,timetable_data (36).json
+157,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Kendgaon,केंदगांव,38,0,timetable_data (36).json
+158,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Phulewadi Bondre Nagar,फुलेवाडी बोंद्रे नगर,15,0,timetable_data (36).json
+159,KMT-S0041,Railway Station Bus Stop,रेल्वे स्टेशन बस थांबा,Jatharwadi,जठारवाडी,13,1,timetable_data (36).json
+160,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Kadamwadi,कदमवाडी,27,0,timetable_data (37).json
+161,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Pethwadgaon (Shiroli Marge),पेठवडगाव (शिरोली मार्गे),19,1,timetable_data (37).json
+162,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Shiroli Malwadi,शिरोली माळवाडी,21,2,timetable_data (37).json
+163,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,K. Bawada Marge Pethwadgaon,क. बावडा मार्गे पेठवडगाव,18,0,timetable_data (37).json
+164,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Shumarmil Fata,शूमरमिल फाटा,22,0,timetable_data (37).json
+165,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Kagal (Tawade Hotel Marge),कागल (तावडें हॉटेल मार्गे),23,0,timetable_data (37).json
+166,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Nagaon,नागाव,19,0,timetable_data (37).json
+167,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Gandhinagar Valivade,गांधीनगर वळीवडे,20,0,timetable_data (37).json
+168,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Gandhinagar Chinchwad,गांधीनगर चिंचवाड,19,0,timetable_data (37).json
+169,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Shiye,शिये,18,2,timetable_data (37).json
+170,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Rukadi,रुकडी,17,0,timetable_data (37).json
+171,KMT-S0042,K.M.T. Railway Station Bus Stop,के.एम.टी. रेल्वे स्टेशन बस थांबा,Rukadi Mangaon,रुकडी माणगाव,16,0,timetable_data (37).json
+172,KMT-S0043,Rajopadhye Nagar,राजोपाध्ये नगर,Mudshingi,मुडशिंगी,7,0,timetable_data (38).json
+173,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,के.एम.टी. संभाजीनगर रिक्षा स्टॉप बस थांबा,Ra. Kagal,रा. कागल,8,0,timetable_data (39).json
+174,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,के.एम.टी. संभाजीनगर रिक्षा स्टॉप बस थांबा,S.T. Stand,एस. टी. स्टँड,14,0,timetable_data (39).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,के.एम.टी. संभाजीनगर रिक्षा स्टॉप बस थांबा,Kadamwadi,कदमवाडी,50,5,timetable_data (39).json
+176,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,के.एम.टी. संभाजीनगर रिक्षा स्टॉप बस थांबा,Jilha Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,के.एम.टी. संभाजीनगर रिक्षा स्टॉप बस थांबा,Peth Vadgaon,पेठ वडगाव,21,6,timetable_data (39).json
+178,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Pachgaon,पाचगाव,49,2,timetable_data (4).json
+179,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Kalamba,कळंबा,32,2,timetable_data (4).json
+180,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Vadakshivale,वडकशिवाले,20,4,timetable_data (4).json
+181,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Yevati Chuye,येवती चुये,4,2,timetable_data (4).json
+182,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Salokhe Nagar,साळोखे नगर,1,2,timetable_data (4).json
+183,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Jara Nagar,जरा नगर,32,2,timetable_data (4).json
+184,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,RK Nagar,आर के नगर,29,2,timetable_data (4).json
+185,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Jivabana Park,जीवबाना पार्क,8,2,timetable_data (4).json
+186,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Surve Nagar,सुर्वे नगर,4,2,timetable_data (4).json
+187,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Gangavesh Bodre Nagar,गंगावेश बोड्रे नगर,29,2,timetable_data (4).json
+188,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,K. Nana Patil Nagar,क्रों.नाना पाटील नगर,29,2,timetable_data (4).json
+189,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,K. Nana Patil Nagar (via 2 Number School),क्रों नाना पाटील नगर (2 नंबर शाळा मार्गे),31,2,timetable_data (4).json
+190,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,"Apte Nagar, K. Nana Patil Nagar, Bodre Nagar","आपटे नगर, क्रों. नाना पाटील नगर, बोड्रे नगर",20,2,timetable_data (4).json
+191,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Hanumanwadi,हनुमानवाडी,20,2,timetable_data (4).json
+192,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Haldi Bachani,हळदी बाचणी,12,2,timetable_data (4).json
+193,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Lakshmurti Vasahat,लक्ष्मूर्ति वसाहत,18,2,timetable_data (4).json
+194,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Kendalgaon,केंदळगाव,30,2,timetable_data (4).json
+195,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Fulewadi Bodre Nagar,फुलेवाडी बोड्रे नगर,25,2,timetable_data (4).json
+196,KMT-S0045,K.M.T. Central Stand Bus Stop,के.एम.टी. सेंट्रल स्टँड बस थांबा,Jotarwadi,जोतरवाडी,20,3,timetable_data (4).json
+197,KMT-S0046,KMT Sane Guruji Bus Stop,के.एम.टी. साने गुरुजी बस थांबा,"Bawada, Peth Vadgaon","बावडा, पेठ वडगाव",18,1,timetable_data (40).json
+198,KMT-S0046,KMT Sane Guruji Bus Stop,के.एम.टी. साने गुरुजी बस थांबा,"Haldi, Bachani Central S.T. Stand","हळदी, बाचणी सेंट्रल एस.टी. स्टँड",5,0,timetable_data (40).json
+199,KMT-S0046,KMT Sane Guruji Bus Stop,के.एम.टी. साने गुरुजी बस थांबा,Central S.T. Stand,सेंट्रल एस. टी. स्टँड.,22,2,timetable_data (40).json
+200,KMT-S0046,KMT Sane Guruji Bus Stop,के.एम.टी. साने गुरुजी बस थांबा,Mudshingi,मुडशिंगी,7,0,timetable_data (40).json
+201,KMT-S0046,KMT Sane Guruji Bus Stop,के.एम.टी. साने गुरुजी बस थांबा,Ra. Kagal,रा. कागल,7,0,timetable_data (40).json
+202,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Kadamwadi,कदमवाडी,51,0,timetable_data (41).json
+203,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Rajarampuri R K. Nagar,राजारामपुरी आर के. नगर,82,1,timetable_data (41).json
+204,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Sugarmill (Zilla Parishad route),शुगरमिल (जिल्हा परिषद मार्ग),64,0,timetable_data (41).json
+205,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Petvadgaon (via Shiroli),पेटवडगांव (शिरोली मार्गे),42,2,timetable_data (41).json
+206,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Sugarmill Fata (via Central Stand),शुगरमिल फाटा (सेंट्रल स्टँड मार्गे),56,0,timetable_data (41).json
+207,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Petvadgaon (via Bavda),पेटवडगांव (बावडा मार्गे),44,0,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Kagal (via Rajarampuri),कागल (राजारामपुरी मार्गे),57,7,timetable_data (41).json
+209,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Sugarmill (via Mahavir College),शुगरमिल (महावीर कॉलेज मार्गे),27,0,timetable_data (41).json
+210,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Gandhinagar-Chinchwad,गांधीनगर-चिंचवड,20,0,timetable_data (41).json
+211,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,के.एम.टी. श्री. शाहू मैदान नि. केंद्र बस थांबा,Mudshingi,मुडशिंगी,18,0,timetable_data (41).json
+212,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Kadamwadi,कदमावाडी,43,0,timetable_data (42).json
+213,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Sugar Mill (Zilla Parishad Marg),शुगरमिल (जिल्हा परिषद मार्ग),41,0,timetable_data (42).json
+214,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Sugar Mill Fata (Settle Stand Marg),शुगरमिल फाटा (सेटल स्टँड मार्ग),25,0,timetable_data (42).json
+215,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Chinchwad,चिंचवाड,7,0,timetable_data (42).json
+216,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Nagaon,नागांव,14,0,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Rajaramapuri R.K. Nagar,राजारामापुरी आर.के.नगर,118,8,timetable_data (42).json
+218,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,"Kagal (Rajaramapuri, Shivaji Vidyapeeth)","कागल (राजारामपुरी, शिवाजी विद्यापीठ)",34,2,timetable_data (42).json
+219,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Pet Vadgaon (Shiroli Marge),पेट वडगांव (शिरोली मार्गे),36,4,timetable_data (42).json
+220,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Shiye (Malwadi Marg),शिये (मालवाडी मार्ग),7,0,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Shiroli Malwadi,शिरोली मालवाडी,26,6,timetable_data (42).json
+222,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Pet Vadgaon (K. Bawada Marge),पेट वडगांव (क. बावडामार्गे),25,0,timetable_data (42).json
+223,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,के.एम.टी. छ. शिवाजी महाराज चौक बस थांबा,Sugar Mill (Mahavir College Marg),शुगरमिल (महावीर कॉलेज मार्ग),45,0,timetable_data (42).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,के.एम.टी. शुगर मिल बस थांबा,R. K. Nagar,आर. के. नगर,41,16,timetable_data (43).json
+225,KMT-S0049,K.M.T. Sugar Mill Bus Stop,के.एम.टी. शुगर मिल बस थांबा,Kalamba,कळंबा,7,0,timetable_data (43).json
+226,KMT-S0049,K.M.T. Sugar Mill Bus Stop,के.एम.टी. शुगर मिल बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (43).json
+227,KMT-S0050,Tapovan Bus Stop,तपोवन बस थांबा,Ra. Kagal,रा. कागल,8,1,timetable_data (44).json
+228,KMT-S0050,Tapovan Bus Stop,तपोवन बस थांबा,Zilha Parishad Sugar Mill,जिल्हा परिषद शुगर मिल,8,2,timetable_data (44).json
+229,KMT-S0050,Tapovan Bus Stop,तपोवन बस थांबा,S.T. Stand,एस. टी. स्टँड,14,1,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,तपोवन बस थांबा,"Shiroli, Peth Vadgaon","शिरोली, पेठ वडगाव",21,6,timetable_data (44).json
+231,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,"Shiroli, Peth Wadgaon","शिरोली, पेठ वडगांव",20,2,timetable_data (45).json
+232,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Rukadi,रुकडी,9,0,timetable_data (45).json
+233,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,"Rukadi, Mangaon","रुकडी, माणगाव",9,0,timetable_data (45).json
+234,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,"Shiroli, Malwadi","शिरोली, माळवाडी",17,1,timetable_data (45).json
+235,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Shiye,शिये,5,2,timetable_data (45).json
+236,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Nagaon,नागाँव,15,0,timetable_data (45).json
+237,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Kagal,कागल,14,0,timetable_data (45).json
+238,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Valivade,वळीवडे,14,0,timetable_data (45).json
+239,KMT-S0051,Tawade Hotel Bus Stop,तावडे हॉटेल बस थांबा,Chinchwad,चिंचवड,9,0,timetable_data (45).json
+240,KMT-S0052,K.M.T. Vivekanand College Bus Stop,के.एम.टी. विवेकानंद कॉलेज बस थांबा,Jarg Nagar - R. K. Nagar,जरग नगर - आर. के. नगर,28,2,timetable_data (46).json
+241,KMT-S0052,K.M.T. Vivekanand College Bus Stop,के.एम.टी. विवेकानंद कॉलेज बस थांबा,Kalamba,कळंबा,7,0,timetable_data (46).json
+242,KMT-S0052,K.M.T. Vivekanand College Bus Stop,के.एम.टी. विवेकानंद कॉलेज बस थांबा,Vidyapeeth,विद्यापीठ,7,0,timetable_data (46).json
+243,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Pachgaon,पाचगांव,55,0,timetable_data (5).json
+244,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Kalamba,कळंबा,44,0,timetable_data (5).json
+245,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Jawahar R. K. Nagar,जवाहर आर. के. नगर,45,0,timetable_data (5).json
+246,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Kra. Nana Patil (2 Number School),क्रा. नाना पाटील (२ नंबर शाळा),43,0,timetable_data (5).json
+247,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Jivbanana Jadhav Park,जिबबानाना जाधव पार्क,13,0,timetable_data (5).json
+248,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Kendalgav,केंदळगाव,44,0,timetable_data (5).json
+249,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Vadkashivale (Bachani),वडकशिवाले (बाचणी),40,0,timetable_data (5).json
+250,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Shivaji Vidyapeeth,शिवाजी विद्यापीठ,29,0,timetable_data (5).json
+251,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,"Kra. Nana Patil, Bondre Nagar","क्रा.नाना पाटील, बोंद्रे नगर",31,0,timetable_data (5).json
+252,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Rajopadhye Nagar,राजोपाध्ये नगर,45,0,timetable_data (5).json
+253,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,"Yevati, Chuye","येवती, चुये",15,0,timetable_data (5).json
+254,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Surve Nagar,सुर्वे नगर,14,0,timetable_data (5).json
+255,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Kagal,कागल,23,1,timetable_data (5).json
+256,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Konerimal,कोनेरीमळ,23,0,timetable_data (5).json
+257,KMT-S0053,K.M.T. Commerce College Bus Stop,के.एम.टी. कॉमर्स कॉलेज बस थांबा,Mudshingi,मुडशिंगी,14,0,timetable_data (5).json
+258,KMT-S0054,Datt Colony Nagar Bus Stop,दत्त कॉलनी नगर बस थांबा,"Bawada, Peth Vadgaon","बावडा, पेठ वडगाव",17,0,timetable_data (6).json
+259,KMT-S0054,Datt Colony Nagar Bus Stop,दत्त कॉलनी नगर बस थांबा,Central S.T. Stand,सेंट्रल एस्. टी. स्टँड.,21,2,timetable_data (6).json
+260,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Pachgaon,पाचगाव,66,0,timetable_data (7).json
+261,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Kalamba,कळंबा,54,0,timetable_data (7).json
+262,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Jarag Nagar R.K. Nagar,जराग नगर आर.के. नगर,60,0,timetable_data (7).json
+263,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Kranti Nana Patil Bodre Nagar,क्रां.नाना पाटील बोद्रे नगर,74,0,timetable_data (7).json
+264,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Apte Nagar,आपटे नगर,68,0,timetable_data (7).json
+265,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Jivbanana Park,जिवबानाना पार्क,76,0,timetable_data (7).json
+266,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Salokhe Nagar,साळोखे नगर,88,0,timetable_data (7).json
+267,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Rajopadhye Nagar,राजोपाध्ये नगर,18,0,timetable_data (7).json
+268,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Surve Nagar,सुर्वे नगर,17,0,timetable_data (7).json
+269,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Kranti Nana Patil Nagar (via 8 Number School),क्रां.नाना पाटील नगर (८ नंबर शाळा मार्गे),82,0,timetable_data (7).json
+270,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Kalamba Ithlevadi Baburdi,कळंबा इथलेवाले बाबुर्दी,14,0,timetable_data (7).json
+271,KMT-S0055,K.M.T. Deval Club (Chh. Shri. Shahu Maidan) Bus Stop,के.एम.टी. देवल क्लब (छ.श्री.शाहू मैदान) बस थांबा,Yevati Khurd (via Kalamba),येवती खुर्द (कळंबा मार्गे),10,0,timetable_data (7).json
+272,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,"Bawada, Peth Wadgaon","बावडा, पेठ वडगाव",18,1,timetable_data (8).json
+273,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,"Haldi, Bachani, Central S.T. Stand.","हळदी, बाचणी, सेंट्रल एस.टी. स्टँड.",5,0,timetable_data (8).json
+274,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,Central S.T. Stand.,सेंट्रल एस.टी. स्टँड.,20,2,timetable_data (8).json
+275,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,Mudshingi,मुडशिंगी,7,0,timetable_data (8).json
+276,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,Ra. Kagal,रा. कागल,7,0,timetable_data (8).json
+277,KMT-S0056,Devkar Panand Bus Stop,देवकर पानंद बस थांबा,Shiye,शिये,4,0,timetable_data (8).json
+278,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,के.एम.टी. धैर्यप्रसाद हॉल बस थांबा,R.K. Nagar - S.T. Stand,आर. के. नगर – एस.टी.स्टँड,17,4,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,के.एम.टी. धैर्यप्रसाद हॉल बस थांबा,S.T. Stand - Nana Patil Nagar,एस. टी. स्टँड – नाना पाटील नगर,19,5,timetable_data (9).json
+280,KMT-S0058,Apte Nagar,आपटे नगर,"Bawda, Peth Vadgaon","बावडा, पेठ वडगाव",18,1,timetable_data.json
+281,KMT-S0058,Apte Nagar,आपटे नगर,Central S.T. Stand,सेंट्रल एस. टी. स्टँड.,22,2,timetable_data.json
+282,KMT-S0058,Apte Nagar,आपटे नगर,"Haldi, Bachani Central S.T. Stand","हळदी, बाचणी सेंट्रल एस.टी. स्टँड.",5,0,timetable_data.json

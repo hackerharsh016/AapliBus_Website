@@ -1,0 +1,37 @@
+{
+  "dataset_name": "AapliBus KMT Timetable Dataset",
+  "created_utc": "2026-12-06T10:19:44Z",
+  "source_archive": "timetable_data.zip",
+  "source_file_count": 47,
+  "stop_record_count": 58,
+  "unique_english_stop_labels": 55,
+  "route_destination_record_count": 282,
+  "departure_entry_count": 6285,
+  "note_entry_count": 415,
+  "coordinates_included": false,
+  "route_sequences_inferred": false,
+  "important_note": "This package preserves source stop-to-destination timetable records. It does not claim that destination labels or matching times establish verified intermediate stop sequences.",
+  "unsorted_timing_route_count": 56,
+  "routes_with_repeated_timing_values_count": 37,
+  "duplicate_english_stop_labels": [
+    {
+      "stop_name_english": "Kadamwadi",
+      "record_count": 2
+    },
+    {
+      "stop_name_english": "Sugarmill",
+      "record_count": 2
+    },
+    {
+      "stop_name_english": "Kagal",
+      "record_count": 2
+    }
+  ],
+  "data_handling": [
+    "Original timing order is preserved in JSON and by original_sequence in SQLite.",
+    "Repeated timing values are preserved; they were not silently removed.",
+    "Stop records with repeated English names were not merged because identity/coordinates are not available.",
+    "Latitude and longitude are NULL because the uploaded archive does not contain coordinates.",
+    "No intermediate route sequence was inferred or invented."
+  ]
+}

@@ -1,0 +1,416 @@
+﻿route_id,stop_id,stop_name_english,destination_english,note_sequence,time,note_english,note_marathi,source_file
+6,KMT-S0001,Bindu Chowk Bus Stop,Rajarampuri R.K. Nagar,1,06:20,Pimpalwadi via Shishtyakade,पिंपळवाडी शिष्ट्याकडे आहे,timetable_data (1).json
+6,KMT-S0001,Bindu Chowk Bus Stop,Rajarampuri R.K. Nagar,2,07:20,Pimpalwadi via Shishtyakade,पिंपळवाडी शिष्ट्याकडे आहे,timetable_data (1).json
+6,KMT-S0001,Bindu Chowk Bus Stop,Rajarampuri R.K. Nagar,3,09:50,Pimpalwadi via Shishtyakade,पिंपळवाडी शिष्ट्याकडे आहे,timetable_data (1).json
+7,KMT-S0001,Bindu Chowk Bus Stop,Kagal,1,08:10,Rajarampuri for coaching students,राजारामपुरी शिकवणी विद्यार्थी,timetable_data (1).json
+7,KMT-S0001,Bindu Chowk Bus Stop,Kagal,2,09:00,Rajarampuri for coaching students,राजारामपुरी शिकवणी विद्यार्थी,timetable_data (1).json
+8,KMT-S0001,Bindu Chowk Bus Stop,Ped Wadgaon (Shiroli Road),1,08:30,via MIDC,एमआयडीसी मार्गे,timetable_data (1).json
+8,KMT-S0001,Bindu Chowk Bus Stop,Ped Wadgaon (Shiroli Road),2,09:30,via MIDC,एमआयडीसी मार्गे,timetable_data (1).json
+9,KMT-S0001,Bindu Chowk Bus Stop,Shiye,1,09:20,Malwadi,माळवाडी,timetable_data (1).json
+9,KMT-S0001,Bindu Chowk Bus Stop,Shiye,2,14:30,Malwadi,माळवाडी,timetable_data (1).json
+9,KMT-S0001,Bindu Chowk Bus Stop,Shiye,3,18:30,Malwadi,माळवाडी,timetable_data (1).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,1,07:00,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,2,08:00,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,3,09:00,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,4,10:00,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,5,11:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,6,11:30,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,7,12:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,8,13:00,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,9,13:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,10,14:10,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,11,14:40,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,12,16:10,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,13,16:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,14,00:00,"Marathi '०' in timetable, implying no service or placeholder","Marathi '०' in timetable, implying no service or placeholder",timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,15,17:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,16,17:50,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,17,19:30,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,18,21:00,up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (10).json
+13,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,R. K. Nagar,19,21:20,up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (10).json
+16,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,S. T. Stand - Nana Patil Nagar,1,12:20,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+16,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,S. T. Stand - Nana Patil Nagar,2,19:10,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (10).json
+16,KMT-S0002,K.M.T. D.S.P. Office Bus Stop,S. T. Stand - Nana Patil Nagar,3,20:30,up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (10).json
+17,KMT-S0003,K.M.T. Dr. D.Y. Patil Hospital Bus Stop (Kadamwadi),Pachgaon,1,17:45,Up to Shahu Maidan,शाहू मैदान पर्यंत,timetable_data (11).json
+17,KMT-S0003,K.M.T. Dr. D.Y. Patil Hospital Bus Stop (Kadamwadi),Pachgaon,2,21:50,Up to Chh. Shivaji Maharaj Chowk,छ.शिवाजी महाराज चौक पर्यंत,timetable_data (11).json
+18,KMT-S0004,Phulewadi 6th Bus Stop,Kagal via Tawade Hotel,1,10:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+18,KMT-S0004,Phulewadi 6th Bus Stop,Kagal via Tawade Hotel,2,11:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+18,KMT-S0004,Phulewadi 6th Bus Stop,Kagal via Tawade Hotel,3,19:40,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+18,KMT-S0004,Phulewadi 6th Bus Stop,Kagal via Tawade Hotel,4,21:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+19,KMT-S0004,Phulewadi 6th Bus Stop,Central S.T. Stand,1,12:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+19,KMT-S0004,Phulewadi 6th Bus Stop,Central S.T. Stand,2,12:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+19,KMT-S0004,Phulewadi 6th Bus Stop,Central S.T. Stand,3,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+19,KMT-S0004,Phulewadi 6th Bus Stop,Central S.T. Stand,4,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+20,KMT-S0004,Phulewadi 6th Bus Stop,Valivade,1,08:15,Chinchwad,चिंचवड,timetable_data (12).json
+20,KMT-S0004,Phulewadi 6th Bus Stop,Valivade,2,11:50,Chinchwad,चिंचवड,timetable_data (12).json
+20,KMT-S0004,Phulewadi 6th Bus Stop,Valivade,3,13:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (12).json
+20,KMT-S0004,Phulewadi 6th Bus Stop,Valivade,4,18:50,Chinchwad,चिंचवड,timetable_data (12).json
+21,KMT-S0005,Ganesh Colony Bus Stop,Ra. Kagal,1,19:55,Special service,विशेष सेवा,timetable_data (13).json
+22,KMT-S0005,Ganesh Colony Bus Stop,Jilha Parishad Sugar Mill,1,20:55,Special service,विशेष सेवा,timetable_data (13).json
+22,KMT-S0005,Ganesh Colony Bus Stop,Jilha Parishad Sugar Mill,2,20:55,Special service,विशेष सेवा,timetable_data (13).json
+23,KMT-S0005,Ganesh Colony Bus Stop,S.T. Stand,1,13:55,Special service,विशेष सेवा,timetable_data (13).json
+23,KMT-S0005,Ganesh Colony Bus Stop,S.T. Stand,2,20:55,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",1,07:35,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",2,12:50,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",3,14:10,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",4,15:00,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",5,15:50,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",6,20:50,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",7,20:55,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",8,21:40,Special service,विशेष सेवा,timetable_data (13).json
+24,KMT-S0005,Ganesh Colony Bus Stop,"Shiroli, Peth Vadgaon",9,22:55,Special service,विशेष सेवा,timetable_data (13).json
+26,KMT-S0006,Gangaivesh Bus Stop,Gandhinagar Walivade,1,07:45,Nivale 14:00,निवळे १४:००,timetable_data (14).json
+26,KMT-S0006,Gangaivesh Bus Stop,Gandhinagar Walivade,2,08:00,Chinchwad 14:40,चिंचवाड १४:४०,timetable_data (14).json
+26,KMT-S0006,Gangaivesh Bus Stop,Gandhinagar Walivade,3,09:00,Bhuye 15:15,भुये १५:१५,timetable_data (14).json
+26,KMT-S0006,Gangaivesh Bus Stop,Gandhinagar Walivade,4,10:50,Chinchwad 17:00,चिंचवाड १७:००,timetable_data (14).json
+27,KMT-S0006,Gangaivesh Bus Stop,Jatharwadi,1,06:25,Nivale 14:00,निवळे १४:००,timetable_data (14).json
+27,KMT-S0006,Gangaivesh Bus Stop,Jatharwadi,2,08:30,Bhuye 15:15,भुये १५:१५,timetable_data (14).json
+31,KMT-S0006,Gangaivesh Bus Stop,Bahireswar,1,07:30,Kone,कोने,timetable_data (14).json
+33,KMT-S0007,Shinde Angan Bus Stop,Kadamwadi,1,08:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (15).json
+33,KMT-S0007,Shinde Angan Bus Stop,Kadamwadi,2,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (15).json
+33,KMT-S0007,Shinde Angan Bus Stop,Kadamwadi,3,21:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (15).json
+33,KMT-S0007,Shinde Angan Bus Stop,Kadamwadi,4,21:50,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (15).json
+33,KMT-S0007,Shinde Angan Bus Stop,Kadamwadi,5,22:05,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (15).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,Kadamwadi,1,08:25,Upto Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (16).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,Kadamwadi,2,20:50,Upto Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (16).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,Kadamwadi,3,21:25,Upto Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (16).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,Kadamwadi,4,21:45,Upto Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (16).json
+34,KMT-S0008,Jagtap Nagar Bus Stop,Kadamwadi,5,22:00,Upto Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (16).json
+35,KMT-S0009,Kalamba Jail Bus Stop,Ra. Kagal,1,19:50,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+36,KMT-S0009,Kalamba Jail Bus Stop,Zilla Parishad Sugar Mill,1,20:10,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+36,KMT-S0009,Kalamba Jail Bus Stop,Zilla Parishad Sugar Mill,2,20:50,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+37,KMT-S0009,Kalamba Jail Bus Stop,S.T. Stand,1,13:50,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+37,KMT-S0009,Kalamba Jail Bus Stop,S.T. Stand,2,20:50,The time '20:90' is a printing error and should be '20:50'; Orange square indicates special service.,वेळ '२०:९०' हा छापखाण्यातील चूक असून तो '२०:५०' असा असावा; केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,"Shiroli, Peth Vadgaon",1,07:30,Green square indicates special service.,हिरव्या रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,"Shiroli, Peth Vadgaon",2,14:05,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,"Shiroli, Peth Vadgaon",3,20:10,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,"Shiroli, Peth Vadgaon",4,21:35,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+38,KMT-S0009,Kalamba Jail Bus Stop,"Shiroli, Peth Vadgaon",5,22:10,Orange square indicates special service.,केशरी रंगाचा चौकोन विशेष सेवा दर्शवतो.,timetable_data (17).json
+39,KMT-S0010,Kalamba Bus Stop,Ra. Kagal,1,18:45,Special trip,,timetable_data (18).json
+40,KMT-S0010,Kalamba Bus Stop,Jilha Parishad Sugar Mill,1,20:05,Special trip,,timetable_data (18).json
+40,KMT-S0010,Kalamba Bus Stop,Jilha Parishad Sugar Mill,2,20:45,Special trip,,timetable_data (18).json
+41,KMT-S0010,Kalamba Bus Stop,S. T. Stand,1,13:45,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",1,07:25,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",2,08:50,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",3,12:40,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",4,14:00,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",5,14:50,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",6,20:05,Special trip,,timetable_data (18).json
+42,KMT-S0010,Kalamba Bus Stop,"Shiroli, Peth Vadgaon",7,22:05,Special trip,,timetable_data (18).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",1,07:55,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",2,10:35,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",3,16:05,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",4,08:50,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",5,11:50,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",6,17:10,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",7,09:50,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",8,11:05,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",9,16:35,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",10,08:30,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",11,09:45,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",12,17:40,Panchtarankit MIDC Marg,पंचतारांकित MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",13,08:55,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",14,12:55,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+50,KMT-S0015,Kagal,"Kagal (Rajarampuri, Shivaji Vidyapeeth Marg)",15,19:40,Gokul Shirgaon MIDC Marg,गोकूळ शिरगाव MIDC मार्ग,timetable_data (2).json
+52,KMT-S0016,Pethwadgaon,Pethwadgaon (Shiroli Marg),1,08:20,Shirgaon MIDC Marg,शिरोळी MIDC मार्ग,timetable_data (2).json
+52,KMT-S0016,Pethwadgaon,Pethwadgaon (Shiroli Marg),2,08:25,Ashokrao Mane College Wathar,अशोकाव माने कॉलेज वाठार,timetable_data (2).json
+56,KMT-S0020,Kanerkar Nagar Bus Thamba,"Bavda, Peth Vadgaon",1,09:25,Via Bavda to Peth Vadgaon,बावडा मार्गे पेठ वडगाव,timetable_data (20).json
+56,KMT-S0020,Kanerkar Nagar Bus Thamba,"Bavda, Peth Vadgaon",2,19:05,Via Bavda to Peth Vadgaon,बावडा मार्गे पेठ वडगाव,timetable_data (20).json
+57,KMT-S0020,Kanerkar Nagar Bus Thamba,Central S.T. Stand.,1,13:10,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (20).json
+57,KMT-S0020,Kanerkar Nagar Bus Thamba,Central S.T. Stand.,2,13:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (20).json
+57,KMT-S0020,Kanerkar Nagar Bus Thamba,Central S.T. Stand.,3,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (20).json
+57,KMT-S0020,Kanerkar Nagar Bus Thamba,Central S.T. Stand.,4,20:10,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (20).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,1,07:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,2,08:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,3,09:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,4,10:35,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,5,10:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,6,11:45,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,7,12:45,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,8,14:05,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,9,14:25,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,10,15:45,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,11,16:25,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,12,17:05,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,13,17:45,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,14,18:45,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,15,19:25,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,16,19:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,17,20:35,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,18,21:15,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+58,KMT-S0021,KMT Line Bazar Bus Stop,R. K. Nagar,19,21:50,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (21).json
+61,KMT-S0021,KMT Line Bazar Bus Stop,S. T. Stand - Nana Patil Nagar,1,12:55,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+61,KMT-S0021,KMT Line Bazar Bus Stop,S. T. Stand - Nana Patil Nagar,2,15:20,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+61,KMT-S0021,KMT Line Bazar Bus Stop,S. T. Stand - Nana Patil Nagar,3,19:05,via S. T. Stand,एस्. टी. स्टँड मार्गें,timetable_data (21).json
+61,KMT-S0021,KMT Line Bazar Bus Stop,S. T. Stand - Nana Patil Nagar,4,20:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (21).json
+75,KMT-S0024,K.M.T. Market Yard Bus Stop,"Shiroli, Peth Vadgaon",1,08:50,M.I.D.C.,एम.आय.डी.सी.,timetable_data (24).json
+78,KMT-S0024,K.M.T. Market Yard Bus Stop,"Shiroli, Malwadi",1,20:35,Shiye,शिये,timetable_data (24).json
+83,KMT-S0024,K.M.T. Market Yard Bus Stop,Shiye,1,09:40,Malwadi Route,माळवाडी मार्ग,timetable_data (24).json
+83,KMT-S0024,K.M.T. Market Yard Bus Stop,Shiye,2,20:50,Malwadi Route,माळवाडी मार्ग,timetable_data (24).json
+100,KMT-S0029,Kadamwadi,Kadamwadi,1,20:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (27).json
+100,KMT-S0029,Kadamwadi,Kadamwadi,2,21:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (27).json
+100,KMT-S0029,Kadamwadi,Kadamwadi,3,08:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (27).json
+100,KMT-S0029,Kadamwadi,Kadamwadi,4,21:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (27).json
+100,KMT-S0029,Kadamwadi,Kadamwadi,5,21:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (27).json
+101,KMT-S0030,Zilla Parishad Sugar Mill,Zilla Parishad Sugar Mill,1,20:20,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (27).json
+101,KMT-S0030,Zilla Parishad Sugar Mill,Zilla Parishad Sugar Mill,2,21:00,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (27).json
+102,KMT-S0031,Peth Wadgaon,Peth Wadgaon,1,07:40,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (27).json
+102,KMT-S0031,Peth Wadgaon,Peth Wadgaon,2,12:55,Via Bawada to Peth Wadgaon,बावडामार्गे पेठ वडगाव,timetable_data (27).json
+102,KMT-S0031,Peth Wadgaon,Peth Wadgaon,3,21:45,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (27).json
+102,KMT-S0031,Peth Wadgaon,Peth Wadgaon,4,22:20,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (27).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",1,08:45,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",2,09:55,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",3,11:45,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",4,12:55,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",5,14:35,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",6,16:35,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",7,18:35,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",8,20:35,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+107,KMT-S0032,Padmaraje High School Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth Marg)",9,22:35,Miraj MIDC Marg,मिरज MIDC मार्ग,timetable_data (28).json
+110,KMT-S0032,Padmaraje High School Bus Stop,Pethwadgaon (Shiroli Marg),1,08:45,N.B.C Marg,N.B.C मार्ग,timetable_data (28).json
+110,KMT-S0032,Padmaraje High School Bus Stop,Pethwadgaon (Shiroli Marg),2,09:40,Ashokrao Mane College Baher,अशोकराव माने कॉलेज बाहेर,timetable_data (28).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,Kadamwadi,1,08:20,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (29).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,Kadamwadi,2,20:45,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (29).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,Kadamwadi,3,21:20,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (29).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,Kadamwadi,4,21:40,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (29).json
+112,KMT-S0033,KMT Pachgaon - Shantinagar Bus Stop,Kadamwadi,5,21:55,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (29).json
+113,KMT-S0034,Bondre Nagar Bus Stop,Tawade Hotel via Kagal,1,10:20,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (3).json
+113,KMT-S0034,Bondre Nagar Bus Stop,Tawade Hotel via Kagal,2,11:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (3).json
+114,KMT-S0034,Bondre Nagar Bus Stop,Central S.T. Stand,1,20:10,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (3).json
+114,KMT-S0034,Bondre Nagar Bus Stop,Central S.T. Stand,2,20:40,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (3).json
+115,KMT-S0035,KMT Pandurang Hotel Bus Stop,"Bawada, Peth Vadgaon",1,11:15,Via Bawada to Peth Vadgaon,बावडा मार्गे पेठ वडगाव,timetable_data (30).json
+117,KMT-S0035,KMT Pandurang Hotel Bus Stop,Central S.T. Stand,1,20:00,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (30).json
+117,KMT-S0035,KMT Pandurang Hotel Bus Stop,Central S.T. Stand,2,20:15,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (30).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,1,06:55,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,2,07:15,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,3,07:55,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,4,08:55,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,5,10:55,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,6,11:25,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,7,12:15,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,8,12:55,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,9,13:15,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,10,13:45,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,11,14:15,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,12,14:35,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,13,15:05,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,14,15:45,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,15,16:25,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,16,17:25,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,17,17:45,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,18,18:25,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,19,19:35,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,20,21:15,up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (31).json
+120,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,R. K. Nagar,21,21:50,up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (31).json
+123,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,S. T. Stand - Nana Patil Nagar,1,12:15,via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (31).json
+123,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,S. T. Stand - Nana Patil Nagar,2,19:05,up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (31).json
+123,KMT-S0036,K.M.T. Panyacha Haud Bus Stop,S. T. Stand - Nana Patil Nagar,3,20:25,up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (31).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,1,08:00,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,2,09:00,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,3,09:40,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,4,10:00,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,5,11:00,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,6,11:30,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,7,12:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,8,13:00,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,9,13:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,10,13:50,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,11,14:10,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,12,14:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,13,14:40,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,14,15:10,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,15,15:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,16,17:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,17,17:50,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,18,19:10,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,19,19:30,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,20,21:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (32).json
+124,KMT-S0037,Post Office Bus Stop,R. K. Nagar,21,21:20,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (32).json
+127,KMT-S0037,Post Office Bus Stop,S. T. Stand - Nana Patil Nagar,1,12:20,Via S.T. Stand,एस. टी. स्टँड मार्गे,timetable_data (32).json
+127,KMT-S0037,Post Office Bus Stop,S. T. Stand - Nana Patil Nagar,2,19:10,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (32).json
+127,KMT-S0037,Post Office Bus Stop,S. T. Stand - Nana Patil Nagar,3,20:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (32).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",1,08:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",2,09:50,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",3,17:05,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",4,20:20,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",5,21:05,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",6,21:55,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",7,22:20,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+128,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,"Shiroli, Peth Vadgaon",8,22:50,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+129,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Central S.T. Stand.,1,14:05,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (33).json
+130,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kalamba-S.T. Stand.,1,07:05,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (33).json
+130,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kalamba-S.T. Stand.,2,14:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,1,20:24,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,2,21:00,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,3,21:35,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,4,21:55,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,5,21:55,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+135,KMT-S0038,K.M.T. Racecourse Naka Bus Stop,Kadamwadi,6,22:10,"Via Bawada, to Peth Vadgaon",बाबडा मार्गे पेठ वडगाव,timetable_data (33).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,Kadamwadi,1,08:25,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (34).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,Kadamwadi,2,20:50,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (34).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,Kadamwadi,3,21:25,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (34).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,Kadamwadi,4,21:45,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (34).json
+136,KMT-S0039,K.M.T. Raigad Colony Bus Stop,Kadamwadi,5,22:00,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (34).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",1,09:30,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",2,10:50,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",3,11:50,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",4,12:20,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",5,12:50,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+137,KMT-S0040,Railway Gate Bus Stop,"Rajarampuri (R.K. Nagar, Jara Nagar)",6,21:25,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,Kagal (Via Shivaji Vidyapeeth),1,09:50,Gokul,गॊकुळ,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,Kagal (Via Shivaji Vidyapeeth),2,19:20,MIDC,MIDC,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,Kagal (Via Shivaji Vidyapeeth),3,13:40,PMIDC,PMIDC,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,Kagal (Via Shivaji Vidyapeeth),4,19:20,PMIDC,PMIDC,timetable_data (35).json
+139,KMT-S0040,Railway Gate Bus Stop,Kagal (Via Shivaji Vidyapeeth),5,19:40,PMIDC,PMIDC,timetable_data (35).json
+140,KMT-S0040,Railway Gate Bus Stop,Kanerimath,1,08:45,Kogil,कॊगील,timetable_data (35).json
+140,KMT-S0040,Railway Gate Bus Stop,Kanerimath,2,16:45,Kogil,कॊगील,timetable_data (35).json
+144,KMT-S0041,Railway Station Bus Stop,Vadkashiwale,1,,via Kalamba,कळंबा मार्गे,timetable_data (36).json
+144,KMT-S0041,Railway Station Bus Stop,Vadkashiwale,2,09:35,Private,खाजगी,timetable_data (36).json
+144,KMT-S0041,Railway Station Bus Stop,Vadkashiwale,3,16:50,Private,खाजगी,timetable_data (36).json
+152,KMT-S0041,Railway Station Bus Stop,Kranti Nana Patil Nagar,1,,via 8 No. School,८ नंबर शाळा मार्गे,timetable_data (36).json
+152,KMT-S0041,Railway Station Bus Stop,Kranti Nana Patil Nagar,2,,"These buses will run via Bindu Chowk, Shahu Maidan.","ह्या बसेस बिंदू चौक, शाहू मैदान मार्गे धावतील",timetable_data (36).json
+156,KMT-S0041,Railway Station Bus Stop,Lakshatirth Vasahat,1,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","ह्या बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील",timetable_data (36).json
+159,KMT-S0041,Railway Station Bus Stop,Jatharwadi,1,,via Gangavesh-Vadnage East,गंगावेश-वडणगे पुर्वे मार्गे,timetable_data (36).json
+161,KMT-S0042,K.M.T. Railway Station Bus Stop,Pethwadgaon (Shiroli Marge),1,10:45,via Shiroli MDC,शिरोली MDC मार्गे,timetable_data (37).json
+162,KMT-S0042,K.M.T. Railway Station Bus Stop,Shiroli Malwadi,1,18:20,Malwadi,माळवाडी,timetable_data (37).json
+162,KMT-S0042,K.M.T. Railway Station Bus Stop,Shiroli Malwadi,2,18:55,Shiye,शिये,timetable_data (37).json
+169,KMT-S0042,K.M.T. Railway Station Bus Stop,Shiye,1,20:40,Malwadi,माळवाडी,timetable_data (37).json
+169,KMT-S0042,K.M.T. Railway Station Bus Stop,Shiye,2,20:40,Shiroli,शिरोली,timetable_data (37).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Kadamwadi,1,20:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Kadamwadi,2,21:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Kadamwadi,3,08:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Kadamwadi,4,21:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+175,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Kadamwadi,5,21:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+176,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Jilha Parishad Sugar Mill,1,20:20,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+176,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Jilha Parishad Sugar Mill,2,21:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,1,07:40,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,2,12:55,Peth Vadgaon via Bawda,बावडा मार्गे पेठ वडगाव,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,3,15:05,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,4,20:20,Shiroli M.I.D.C.,शिरोली एम. आय. डी. सी.,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,5,21:45,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+177,KMT-S0044,KMT Sambhajinagar Rickshaw Stop Bus Stop,Peth Vadgaon,6,22:20,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (39).json
+178,KMT-S0045,K.M.T. Central Stand Bus Stop,Pachgaon,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+178,KMT-S0045,K.M.T. Central Stand Bus Stop,Pachgaon,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+179,KMT-S0045,K.M.T. Central Stand Bus Stop,Kalamba,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+179,KMT-S0045,K.M.T. Central Stand Bus Stop,Kalamba,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+180,KMT-S0045,K.M.T. Central Stand Bus Stop,Vadakshivale,1,09:55,via Kalamba,कळंबा मार्गे,timetable_data (4).json
+180,KMT-S0045,K.M.T. Central Stand Bus Stop,Vadakshivale,2,14:30,via Bachani,बाचणी,timetable_data (4).json
+180,KMT-S0045,K.M.T. Central Stand Bus Stop,Vadakshivale,3,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+180,KMT-S0045,K.M.T. Central Stand Bus Stop,Vadakshivale,4,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+181,KMT-S0045,K.M.T. Central Stand Bus Stop,Yevati Chuye,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+181,KMT-S0045,K.M.T. Central Stand Bus Stop,Yevati Chuye,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+182,KMT-S0045,K.M.T. Central Stand Bus Stop,Salokhe Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+182,KMT-S0045,K.M.T. Central Stand Bus Stop,Salokhe Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+183,KMT-S0045,K.M.T. Central Stand Bus Stop,Jara Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+183,KMT-S0045,K.M.T. Central Stand Bus Stop,Jara Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+184,KMT-S0045,K.M.T. Central Stand Bus Stop,RK Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+184,KMT-S0045,K.M.T. Central Stand Bus Stop,RK Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+185,KMT-S0045,K.M.T. Central Stand Bus Stop,Jivabana Park,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+185,KMT-S0045,K.M.T. Central Stand Bus Stop,Jivabana Park,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+186,KMT-S0045,K.M.T. Central Stand Bus Stop,Surve Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+186,KMT-S0045,K.M.T. Central Stand Bus Stop,Surve Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+187,KMT-S0045,K.M.T. Central Stand Bus Stop,Gangavesh Bodre Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+187,KMT-S0045,K.M.T. Central Stand Bus Stop,Gangavesh Bodre Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+188,KMT-S0045,K.M.T. Central Stand Bus Stop,K. Nana Patil Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+188,KMT-S0045,K.M.T. Central Stand Bus Stop,K. Nana Patil Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+189,KMT-S0045,K.M.T. Central Stand Bus Stop,K. Nana Patil Nagar (via 2 Number School),1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+189,KMT-S0045,K.M.T. Central Stand Bus Stop,K. Nana Patil Nagar (via 2 Number School),2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+190,KMT-S0045,K.M.T. Central Stand Bus Stop,"Apte Nagar, K. Nana Patil Nagar, Bodre Nagar",1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+190,KMT-S0045,K.M.T. Central Stand Bus Stop,"Apte Nagar, K. Nana Patil Nagar, Bodre Nagar",2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+191,KMT-S0045,K.M.T. Central Stand Bus Stop,Hanumanwadi,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+191,KMT-S0045,K.M.T. Central Stand Bus Stop,Hanumanwadi,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+192,KMT-S0045,K.M.T. Central Stand Bus Stop,Haldi Bachani,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+192,KMT-S0045,K.M.T. Central Stand Bus Stop,Haldi Bachani,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+193,KMT-S0045,K.M.T. Central Stand Bus Stop,Lakshmurti Vasahat,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+193,KMT-S0045,K.M.T. Central Stand Bus Stop,Lakshmurti Vasahat,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+194,KMT-S0045,K.M.T. Central Stand Bus Stop,Kendalgaon,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+194,KMT-S0045,K.M.T. Central Stand Bus Stop,Kendalgaon,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+195,KMT-S0045,K.M.T. Central Stand Bus Stop,Fulewadi Bodre Nagar,1,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+195,KMT-S0045,K.M.T. Central Stand Bus Stop,Fulewadi Bodre Nagar,2,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+196,KMT-S0045,K.M.T. Central Stand Bus Stop,Jotarwadi,1,,via Gangavesh-Ichalkaranji Pune Road,गंगावेश-इचलकंजी पूणे मार्गे,timetable_data (4).json
+196,KMT-S0045,K.M.T. Central Stand Bus Stop,Jotarwadi,2,,"These buses will run via Bindu Chowk, Shahu Maharaj Chowk, Gangavesh.","हा बसेस बिंदू चौक, शाहू महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+196,KMT-S0045,K.M.T. Central Stand Bus Stop,Jotarwadi,3,,"These buses will run via Chh. Shivaji Maharaj Chowk, Gangavesh.","हा बसेस छ. शिवाजी महाराज चौक, गंगावेश मार्गे धावतील.",timetable_data (4).json
+197,KMT-S0046,KMT Sane Guruji Bus Stop,"Bawada, Peth Vadgaon",1,19:15,Via Bawada to Peth Vadgaon,बावडा मार्गे पेठ वडगाव,timetable_data (40).json
+199,KMT-S0046,KMT Sane Guruji Bus Stop,Central S.T. Stand,1,20:20,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (40).json
+199,KMT-S0046,KMT Sane Guruji Bus Stop,Central S.T. Stand,2,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (40).json
+203,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Rajarampuri R K. Nagar,1,09:20,via Shivaji University,शिवाजी विद्यापीठ मार्गे,timetable_data (41).json
+205,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Petvadgaon (via Shiroli),1,09:00,via M.I.D.C.,M.I.D.C. मार्गे,timetable_data (41).json
+205,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Petvadgaon (via Shiroli),2,09:40,"does not enter colony, goes from outside",कॉलनीत न जाता बाहेरून,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),1,08:40,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),2,09:55,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),3,22:00,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),4,22:10,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),5,22:40,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),6,23:10,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+208,KMT-S0047,KMT Shri Shahu Maidan Ni. Kendra Bus Stop,Kagal (via Rajarampuri),7,05:40,via Vivekananda College,विवेकानंद कॉलेज मार्गे,timetable_data (41).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,1,07:50,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,2,09:00,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,3,08:10,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,4,09:40,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,5,13:20,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,6,14:40,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,7,16:00,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+217,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Rajaramapuri R.K. Nagar,8,17:40,Via Shivaji Vidyapeeth,शिवाजी विद्यापीठ मार्गे,timetable_data (42).json
+218,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth)",1,09:20,Via Lokseva Vidyalaya MIDC,लोकसेवा विद्यालय MIDC मार्गे,timetable_data (42).json
+218,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,"Kagal (Rajaramapuri, Shivaji Vidyapeeth)",2,18:00,Via Lokseva Vidyalaya MIDC,लोकसेवा विद्यालय MIDC मार्गे,timetable_data (42).json
+219,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Pet Vadgaon (Shiroli Marge),1,18:30,Via Petvadgaon MIDC,पेटवडगाव MIDC मार्गे,timetable_data (42).json
+219,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Pet Vadgaon (Shiroli Marge),2,20:50,Via Petvadgaon MIDC,पेटवडगाव MIDC मार्गे,timetable_data (42).json
+219,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Pet Vadgaon (Shiroli Marge),3,21:40,Via Petvadgaon MIDC,पेटवडगाव MIDC मार्गे,timetable_data (42).json
+219,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Pet Vadgaon (Shiroli Marge),4,22:30,Via Petvadgaon MIDC,पेटवडगाव MIDC मार्गे,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,1,06:40,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,2,07:45,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,3,09:00,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,4,09:55,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,5,10:00,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+221,KMT-S0048,K.M.T. Chh. Shivaji Maharaj Chowk Bus Stop,Shiroli Malwadi,6,11:00,Via Shiroli Malwadi to Shiye,शिरोली मालवाडी मार्गे शिये,timetable_data (42).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,1,06:50,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,2,07:50,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,3,08:50,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,4,09:50,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,5,10:40,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,6,11:00,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,7,12:10,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,8,12:50,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,9,13:10,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,10,14:40,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,11,16:00,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,12,17:20,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,13,18:40,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,14,19:30,Via S. T. Stand,एस. टी. स्टँड मार्गे,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,15,21:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (43).json
+224,KMT-S0049,K.M.T. Sugar Mill Bus Stop,R. K. Nagar,16,21:45,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (43).json
+227,KMT-S0050,Tapovan Bus Stop,Ra. Kagal,1,19:55,Marked trip,,timetable_data (44).json
+228,KMT-S0050,Tapovan Bus Stop,Zilha Parishad Sugar Mill,1,20:15,Marked trip,,timetable_data (44).json
+228,KMT-S0050,Tapovan Bus Stop,Zilha Parishad Sugar Mill,2,20:55,Marked trip,,timetable_data (44).json
+229,KMT-S0050,Tapovan Bus Stop,S.T. Stand,1,13:55,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",1,07:35,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",2,12:50,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",3,15:00,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",4,20:55,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",5,21:40,Marked trip,,timetable_data (44).json
+230,KMT-S0050,Tapovan Bus Stop,"Shiroli, Peth Vadgaon",6,22:55,Marked trip,,timetable_data (44).json
+231,KMT-S0051,Tawade Hotel Bus Stop,"Shiroli, Peth Wadgaon",1,08:55,M.I.D.C.,एम.आय.डी.सी.,timetable_data (45).json
+231,KMT-S0051,Tawade Hotel Bus Stop,"Shiroli, Peth Wadgaon",2,16:55,M.I.D.C.,एम.आय.डी.सी.,timetable_data (45).json
+234,KMT-S0051,Tawade Hotel Bus Stop,"Shiroli, Malwadi",1,20:40,Malwadi Marg,माळवाडी मार्ग,timetable_data (45).json
+235,KMT-S0051,Tawade Hotel Bus Stop,Shiye,1,11:45,Shiye,शिये,timetable_data (45).json
+235,KMT-S0051,Tawade Hotel Bus Stop,Shiye,2,20:55,Shiye,शिये,timetable_data (45).json
+240,KMT-S0052,K.M.T. Vivekanand College Bus Stop,Jarg Nagar - R. K. Nagar,1,21:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (46).json
+240,KMT-S0052,K.M.T. Vivekanand College Bus Stop,Jarg Nagar - R. K. Nagar,2,22:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (46).json
+255,KMT-S0053,K.M.T. Commerce College Bus Stop,Kagal,1,All timings,"(Murumal, from Shiroli Phata village)","(मुरुमाळ, शिरोली फाट्यावरून गाव)",timetable_data (5).json
+259,KMT-S0054,Datt Colony Nagar Bus Stop,Central S.T. Stand,1,20:05,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (6).json
+259,KMT-S0054,Datt Colony Nagar Bus Stop,Central S.T. Stand,2,20:10,Up to Chhatrapati Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (6).json
+272,KMT-S0056,Devkar Panand Bus Stop,"Bawada, Peth Wadgaon",1,19:15,"Via Bawada, Peth Wadgaon",बावडा मार्गे पेठ वडगाव,timetable_data (8).json
+274,KMT-S0056,Devkar Panand Bus Stop,Central S.T. Stand.,1,13:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (8).json
+274,KMT-S0056,Devkar Panand Bus Stop,Central S.T. Stand.,2,13:40,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (8).json
+278,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,R.K. Nagar - S.T. Stand,1,16:25,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+278,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,R.K. Nagar - S.T. Stand,2,17:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+278,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,R.K. Nagar - S.T. Stand,3,21:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+278,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,R.K. Nagar - S.T. Stand,4,22:00,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,S.T. Stand - Nana Patil Nagar,1,08:45,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,S.T. Stand - Nana Patil Nagar,2,13:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,S.T. Stand - Nana Patil Nagar,3,15:30,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,S.T. Stand - Nana Patil Nagar,4,19:15,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+279,KMT-S0057,K.M.T. Dhairyaprasad Hall Bus Stop,S.T. Stand - Nana Patil Nagar,5,20:35,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data (9).json
+280,KMT-S0058,Apte Nagar,"Bawda, Peth Vadgaon",1,19:05,Via Bawda to Peth Vadgaon,बावडा मार्गे पेठ वडगाव,timetable_data.json
+281,KMT-S0058,Apte Nagar,Central S.T. Stand,1,20:50,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data.json
+281,KMT-S0058,Apte Nagar,Central S.T. Stand,2,20:55,Up to Chh. Shivaji Maharaj Chowk,छ. शिवाजी महाराज चौक पर्यंत,timetable_data.json
