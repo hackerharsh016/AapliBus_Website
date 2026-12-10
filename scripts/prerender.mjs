@@ -3,6 +3,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { build } from 'vite';
+import {
+  buildRobotsTxt,
+  buildSitemapXml,
+  getCoreSitemapRoutes,
+  getSiteUrl,
+} from './seo-files.mjs';
 
 const ROOT_DIR = process.cwd();
 const DIST_DIR = path.resolve(ROOT_DIR, 'dist');
@@ -13,10 +19,7 @@ const DATASET_PATH = path.resolve(
   'aaplibus_kmt_timetable.json',
 );
 
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://aaplibus.in').replace(
-  /\/+$/,
-  '',
-);
+const SITE_URL = getSiteUrl();
 
 function escapeHtml(str) {
   return String(str)
@@ -55,11 +58,16 @@ function injectHeadAndRoot(templateHtml, renderedHtml, seo) {
   );
 
   const extraHeadTags = [
-    `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`,
     `<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`,
     `<meta name="twitter:title" content="${escapeHtml(seo.title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(seo.description)}" />`,
   ];
+
+  if (seo.robots !== 'noindex, nofollow') {
+    extraHeadTags.unshift(
+      `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`,
+    );
+  }
 
   if (seo.structuredData) {
     extraHeadTags.push(
@@ -74,34 +82,6 @@ function injectHeadAndRoot(templateHtml, renderedHtml, seo) {
   );
 
   return html;
-}
-
-function buildSitemapXml(urls, lastMod) {
-  const entries = urls
-    .map(
-      ({ path: routePath, priority, changefreq }) => `  <url>
-    <loc>${escapeHtml(`${SITE_URL}${routePath}`)}</loc>
-    <lastmod>${lastMod}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-  </url>`,
-    )
-    .join('\n');
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries}
-</urlset>
-`;
-}
-
-function buildRobotsTxt() {
-  return `User-agent: *
-Allow: /
-Disallow: /settings
-
-Sitemap: ${SITE_URL}/sitemap.xml
-`;
 }
 
 function syncServiceWorkerIndexRevision(distDir) {
@@ -149,24 +129,16 @@ async function main() {
 
     const ssgData = buildSsgDataset(rawJson);
 
-    const coreRoutes = [
-      { path: '/', priority: '1.0', changefreq: 'weekly' },
-      { path: '/find', priority: '0.9', changefreq: 'weekly' },
-      { path: '/stops', priority: '0.9', changefreq: 'weekly' },
-      { path: '/routes', priority: '0.8', changefreq: 'weekly' },
-      { path: '/download', priority: '0.8', changefreq: 'monthly' },
-      { path: '/privacy', priority: '0.4', changefreq: 'yearly' },
-      { path: '/terms', priority: '0.4', changefreq: 'yearly' },
-    ];
+    const coreRoutes = getCoreSitemapRoutes();
 
     const stopRoutes = ssgData.stops.map((stop) => ({
-      path: `/stops/${stop.stop_id}`,
+      path: `/stops/${stop.stop_id.toLowerCase()}/`,
       priority: '0.7',
       changefreq: 'monthly',
     }));
 
     const allIndexableRoutes = [...coreRoutes, ...stopRoutes];
-    const renderOnlyRoutes = ['/settings'];
+    const renderOnlyRoutes = ['/settings/'];
 
     // Pre-render all indexable + utility routes
     for (const routePath of [
@@ -179,7 +151,7 @@ async function main() {
       if (routePath === '/') {
         fs.writeFileSync(path.join(DIST_DIR, 'index.html'), finalHtml, 'utf-8');
       } else {
-        const routeDir = path.join(DIST_DIR, routePath.replace(/^\/+/, ''));
+        const routeDir = path.join(DIST_DIR, routePath.replace(/^\/+|\/+$/g, ''));
         fs.mkdirSync(routeDir, { recursive: true });
         fs.writeFileSync(path.join(routeDir, 'index.html'), finalHtml, 'utf-8');
       }

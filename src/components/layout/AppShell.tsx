@@ -21,10 +21,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const navItems = [
     { to: '/', label: t.nav.home, icon: Home, end: true },
-    { to: '/find', label: t.nav.find, icon: Bus, end: false },
-    { to: '/stops', label: t.nav.stops, icon: MapPin, end: false },
-    { to: '/routes', label: t.nav.routes, icon: Compass, end: false },
-    { to: '/download', label: t.nav.download, icon: Download, end: false },
+    { to: '/find/', label: t.nav.find, icon: Bus, end: false },
+    { to: '/stops/', label: t.nav.stops, icon: MapPin, end: false },
+    { to: '/routes/', label: t.nav.routes, icon: Compass, end: false },
+    { to: '/download/', label: t.nav.download, icon: Download, end: false },
   ];
 
   return (
@@ -119,11 +119,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </button>
 
             <Link
-              to="/settings"
+              to="/settings/"
               aria-label={t.nav.settings}
               className={cn(
                 'h-9 w-9 rounded-full inline-flex items-center justify-center border transition-colors',
-                location.pathname === '/settings'
+                location.pathname.replace(/\/+$/, '') === '/settings'
                   ? 'bg-[#4E3FE0] border-[#4E3FE0] text-white shadow-[0_4px_12px_rgba(78,63,224,0.22)]'
                   : 'bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border-[var(--color-border)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)]',
               )}
@@ -151,19 +151,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <span>{t.footer.tagline}</span>
           <div className="flex items-center gap-4">
             <Link
-              to="/privacy"
+              to="/privacy/"
               className="hover:text-[var(--color-primary-text)] transition-colors"
             >
               {t.footer.privacy}
             </Link>
             <Link
-              to="/terms"
+              to="/terms/"
               className="hover:text-[var(--color-primary-text)] transition-colors"
             >
               {t.footer.terms}
             </Link>
             <Link
-              to="/download"
+              to="/download/"
               className="hover:text-[var(--color-primary-text)] transition-colors"
             >
               {t.footer.getApp}

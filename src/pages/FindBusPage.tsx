@@ -56,7 +56,8 @@ export function FindBusPage() {
   // Sync boarding input label when stops load and stopId is in URL
   React.useEffect(() => {
     if (!selectedStopId || stops.length === 0) return;
-    const found = stops.find((s) => s.stop_id === selectedStopId);
+    const targetId = selectedStopId.toLowerCase();
+    const found = stops.find((s) => s.stop_id.toLowerCase() === targetId);
     if (found) {
       const { primary } = pickLocalized(
         language,
@@ -81,9 +82,10 @@ export function FindBusPage() {
   );
 
   const destinationOptions: AutocompleteOption[] = React.useMemo(() => {
+    const targetId = selectedStopId.toLowerCase();
     const relevant = selectedStopId
       ? destinations.filter((d) =>
-          d.stops.some((s) => s.stop.stop_id === selectedStopId),
+          d.stops.some((s) => s.stop.stop_id.toLowerCase() === targetId),
         )
       : destinations;
     const list = relevant.length > 0 ? relevant : destinations;
@@ -387,7 +389,7 @@ export function FindBusPage() {
                   <div className="space-y-1.5 min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 text-[var(--color-text-main)]">
                       <Link
-                        to={`/stops/${item.stop.stop_id}`}
+                        to={`/stops/${item.stop.stop_id.toLowerCase()}/`}
                         className="font-medium text-sm sm:text-base hover:text-[var(--color-primary-text)] transition-colors"
                       >
                         {stopLoc.primary}

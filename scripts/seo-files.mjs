@@ -19,19 +19,19 @@ export function escapeXml(str) {
 export function getCoreSitemapRoutes() {
   return [
     { path: '/', priority: '1.0', changefreq: 'weekly' },
-    { path: '/find', priority: '0.9', changefreq: 'weekly' },
-    { path: '/stops', priority: '0.9', changefreq: 'weekly' },
-    { path: '/routes', priority: '0.8', changefreq: 'weekly' },
-    { path: '/download', priority: '0.8', changefreq: 'monthly' },
-    { path: '/privacy', priority: '0.4', changefreq: 'yearly' },
-    { path: '/terms', priority: '0.4', changefreq: 'yearly' },
+    { path: '/find/', priority: '0.9', changefreq: 'weekly' },
+    { path: '/stops/', priority: '0.9', changefreq: 'weekly' },
+    { path: '/routes/', priority: '0.8', changefreq: 'weekly' },
+    { path: '/download/', priority: '0.8', changefreq: 'monthly' },
+    { path: '/privacy/', priority: '0.4', changefreq: 'yearly' },
+    { path: '/terms/', priority: '0.4', changefreq: 'yearly' },
   ];
 }
 
 export function getStopSitemapRoutesFromDataset(datasetPath) {
   const rawJson = JSON.parse(fs.readFileSync(datasetPath, 'utf-8'));
   return (rawJson.bus_stops || []).map((stop) => ({
-    path: `/stops/${stop.stop_id}`,
+    path: `/stops/${stop.stop_id.toLowerCase()}/`,
     priority: '0.7',
     changefreq: 'monthly',
   }));

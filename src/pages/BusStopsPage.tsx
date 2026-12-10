@@ -208,7 +208,7 @@ export function BusStopsPage() {
                     </span>
                   </div>
 
-                  <Link to={`/stops/${stop.stop_id}`}>
+                  <Link to={`/stops/${stop.stop_id.toLowerCase()}/`}>
                     <GlassButton variant="pill" size="sm">
                       <span>{t.stops.viewDetails}</span>
                       <ArrowRight className="h-3.5 w-3.5" />

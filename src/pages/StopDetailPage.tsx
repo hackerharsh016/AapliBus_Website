@@ -8,16 +8,16 @@ import {
   Search,
   X,
 } from 'lucide-react';
-import { GlassButton } from '@/components/ui/GlassButton';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { CardSkeleton } from '@/components/ui/Skeleton';
 import { StatusBadge } from '@/components/ui/StatusBadge';
-import { useSsgData } from '@/context/SsgDataContext';
+import { getSsgStopDetail, useSsgData } from '@/context/SsgDataContext';
 import { getTimetableRepository } from '@/db/repository';
 import type { StopDetail } from '@/db/types';
 import { getTranslations } from '@/i18n/translations';
 import { usePageSeo } from '@/lib/seo';
 import { cn, formatTime12h, pickLocalized } from '@/lib/utils';
+import { NotFoundPage } from '@/pages/NotFoundPage';
 import { useAppStore } from '@/store/useAppStore';
 
 export function StopDetailPage() {
@@ -26,8 +26,10 @@ export function StopDetailPage() {
   const ssgData = useSsgData();
   const t = getTranslations(language);
 
-  const preloadedDetail =
-    stopId && ssgData ? (ssgData.stopDetailsById[stopId] ?? null) : null;
+  const preloadedDetail = React.useMemo(
+    () => getSsgStopDetail(ssgData, stopId),
+    [ssgData, stopId],
+  );
 
   const [detail, setDetail] = React.useState<StopDetail | null>(preloadedDetail);
   const [loading, setLoading] = React.useState(!preloadedDetail);
@@ -47,7 +49,12 @@ export function StopDetailPage() {
     };
   }, [detail]);
 
-  usePageSeo(stopId ? `/stops/${stopId}` : '/stops', stopSeoContext);
+  const isNotFound = !loading && !detail;
+  usePageSeo(
+    isNotFound ? '/404' : stopId ? `/stops/${stopId}/` : '/stops/',
+    stopSeoContext,
+    { enabled: !loading },
+  );
 
   React.useEffect(() => {
     if (preloadedDetail) {
@@ -93,19 +100,7 @@ export function StopDetailPage() {
   }
 
   if (!detail) {
-    return (
-      <GlassCard padding="lg" className="text-center py-10 space-y-4">
-        <p className="text-base font-medium text-[var(--color-text-main)]">
-          {t.stops.emptySearch}
-        </p>
-        <Link to="/stops">
-          <GlassButton variant="secondary" size="sm">
-            <ArrowLeft className="h-4 w-4" />
-            <span>{t.stops.backToStops}</span>
-          </GlassButton>
-        </Link>
-      </GlassCard>
-    );
+    return <NotFoundPage />;
   }
 
   const stopLoc = pickLocalized(
@@ -118,7 +113,7 @@ export function StopDetailPage() {
     <div className="space-y-5">
       <div>
         <Link
-          to="/stops"
+          to="/stops/"
           className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--color-text-muted)] hover:text-[var(--color-primary-text)] transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />

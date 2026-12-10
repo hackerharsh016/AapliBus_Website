@@ -309,7 +309,8 @@ export class IndexedDBAdapter implements TimetableStorageAdapter {
 
   async getStopDetail(stopId: string): Promise<StopDetail | null> {
     const { stops, routes, departures, notes } = await this.getCachedTables();
-    const stop = stops.find((s) => s.stop_id === stopId);
+    const targetId = stopId.trim().toLowerCase();
+    const stop = stops.find((s) => s.stop_id.toLowerCase() === targetId);
     if (!stop) return null;
     return buildStopDetail(stop, routes, departures, notes);
   }

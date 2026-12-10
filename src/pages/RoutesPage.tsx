@@ -263,7 +263,7 @@ export function RoutesPage() {
                       return (
                         <Link
                           key={`${group.key}-${entry.stop.stop_id}-${entry.route.route_id}`}
-                          to={`/stops/${entry.stop.stop_id}`}
+                          to={`/stops/${entry.stop.stop_id.toLowerCase()}/`}
                           className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--color-surface-subtle)] hover:bg-[var(--color-surface-hover)] border border-[var(--color-border)] text-xs text-[var(--color-text-main)] transition-colors"
                         >
                           <MapPin className="h-3 w-3 text-[#0CB8F2]" />
@@ -285,7 +285,7 @@ export function RoutesPage() {
 
                 <div className="flex items-center justify-between gap-2 pt-2 border-t border-[var(--color-border)]">
                   <Link
-                    to={`/find?dest=${encodeURIComponent(group.destination_english)}`}
+                    to={`/find/?dest=${encodeURIComponent(group.destination_english)}`}
                     className="text-xs font-medium text-[var(--color-primary-text)] hover:underline"
                   >
                     {t.nav.find} →

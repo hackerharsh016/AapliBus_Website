@@ -34,13 +34,13 @@ export function NotFoundPage() {
               <span>{t.notFound.homeBtn}</span>
             </GlassButton>
           </Link>
-          <Link to="/find">
+          <Link to="/find/">
             <GlassButton variant="secondary">
               <Bus className="h-4 w-4" />
               <span>{t.notFound.findBtn}</span>
             </GlassButton>
           </Link>
-          <Link to="/stops">
+          <Link to="/stops/">
             <GlassButton variant="secondary">
               <MapPin className="h-4 w-4" />
               <span>{t.notFound.stopsBtn}</span>

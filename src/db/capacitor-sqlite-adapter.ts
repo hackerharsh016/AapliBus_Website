@@ -323,8 +323,8 @@ export class CapacitorSqliteAdapter implements TimetableStorageAdapter {
   async getStopDetail(stopId: string): Promise<StopDetail | null> {
     const db = await this.getDb();
     const stopRes = await db.query(
-      'SELECT * FROM bus_stops WHERE stop_id = ? LIMIT 1',
-      [stopId],
+      'SELECT * FROM bus_stops WHERE LOWER(stop_id) = LOWER(?) LIMIT 1',
+      [stopId.trim()],
     );
     const stop = stopRes.values?.[0] as BusStopRecord | undefined;
     if (!stop) return null;
@@ -332,15 +332,15 @@ export class CapacitorSqliteAdapter implements TimetableStorageAdapter {
     const [routesRes, depsRes, notesRes] = await Promise.all([
       db.query(
         'SELECT * FROM timetable_routes WHERE stop_id = ? ORDER BY source_order',
-        [stopId],
+        [stop.stop_id],
       ),
       db.query(
         'SELECT d.* FROM bus_departures d JOIN timetable_routes r ON r.route_id = d.route_id WHERE r.stop_id = ? ORDER BY d.departure_id',
-        [stopId],
+        [stop.stop_id],
       ),
       db.query(
         'SELECT n.* FROM departure_notes n JOIN timetable_routes r ON r.route_id = n.route_id WHERE r.stop_id = ? ORDER BY n.note_id',
-        [stopId],
+        [stop.stop_id],
       ),
     ]);
 

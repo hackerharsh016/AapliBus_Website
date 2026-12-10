@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { IndexedDBAdapter } from '@/db/indexeddb-adapter';
 import { normalizeTimetableJson } from '@/db/normalizer';
 import type { RawTimetableJson } from '@/db/types';
+import { buildSsgDataset, renderRoute } from '@/entry-server';
 import { calculateDistanceKm, formatTime12h } from '@/lib/utils';
 import { getRouteSeoMetadata } from '@/lib/seo';
 import { findNearbyStopsWithCoordinates } from '@/services/location-service';
@@ -76,6 +77,22 @@ describe('IndexedDB Offline Storage Adapter', () => {
     expect(enStops.length).toBeGreaterThan(0);
     expect(enStops[0]?.stop_id).toBe('KMT-S0001');
 
+    // Case-insensitive stop detail lookup (prevents Soft 404 on lowercased URLs)
+    const lowerStop = await adapter.getStopDetail('kmt-s0009');
+    expect(lowerStop).not.toBeNull();
+    expect(lowerStop?.stop.stop_id).toBe('KMT-S0009');
+    expect(lowerStop?.stop.stop_name_english).toBe('Kalamba Jail Bus Stop');
+    expect(lowerStop?.routes).toHaveLength(4);
+    expect(await adapter.getStopDetail('kmt-s9999')).toBeNull();
+
+    // Case-insensitive stopId in bus search
+    const lowerCaseSearch = await adapter.searchBuses({
+      stopId: 'kmt-s0001',
+      destinationQuery: 'Kadamwadi',
+      sortMode: 'chronological',
+    });
+    expect(lowerCaseSearch).toHaveLength(36);
+
     const mrStops = await adapter.searchStops('बिंदू चौक');
     expect(mrStops.length).toBeGreaterThan(0);
     expect(mrStops[0]?.stop_id).toBe('KMT-S0001');
@@ -145,14 +162,21 @@ describe('SEO Metadata & Routing Rules', () => {
 
     const privacy = getRouteSeoMetadata('/privacy');
     expect(privacy.robots).toBe('index, follow');
+    expect(privacy.canonicalPath).toBe('/privacy/');
     expect(privacy.title).toContain('Privacy Policy');
 
     const terms = getRouteSeoMetadata('/terms');
     expect(terms.robots).toBe('index, follow');
+    expect(terms.canonicalPath).toBe('/terms/');
     expect(terms.title).toContain('Terms');
+
+    const find = getRouteSeoMetadata('/find');
+    expect(find.robots).toBe('index, follow');
+    expect(find.canonicalPath).toBe('/find/');
 
     const settings = getRouteSeoMetadata('/settings');
     expect(settings.robots).toBe('noindex, follow');
+    expect(settings.canonicalPath).toBe('/settings/');
 
     const notFound = getRouteSeoMetadata('/some-unknown-route');
     expect(notFound.robots).toBe('noindex, nofollow');
@@ -172,8 +196,23 @@ describe('SEO Metadata & Routing Rules', () => {
       routeCount: 20,
       departureCount: 412,
     });
+    expect(stopSeo.canonicalPath).toBe('/stops/kmt-s0001/');
     expect(stopSeo.title).toContain('Bindu Chowk Bus Stop');
     expect(stopSeo.title).toContain('बिंदू चौक बस थांबा');
     expect(stopSeo.structuredData?.['@type']).toBe('BusStop');
+    expect(stopSeo.structuredData?.url).toBe('https://aaplibus.in/stops/kmt-s0001/');
+  });
+
+  it('pre-renders lowercased stop URLs with full content and flags unknown stops as noindex', () => {
+    const ssgData = buildSsgDataset(rawJson);
+
+    const rendered = renderRoute('/stops/kmt-s0009/', ssgData);
+    expect(rendered.seo.robots).toBe('index, follow');
+    expect(rendered.seo.canonicalPath).toBe('/stops/kmt-s0009/');
+    expect(rendered.html).toContain('Kalamba Jail Bus Stop');
+
+    const missing = renderRoute('/stops/kmt-s9999/', ssgData);
+    expect(missing.seo.robots).toBe('noindex, nofollow');
+    expect(missing.seo.title).toContain('404');
   });
 });

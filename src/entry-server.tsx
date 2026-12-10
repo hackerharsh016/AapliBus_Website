@@ -3,6 +3,7 @@ import { Route, Routes } from 'react-router-dom';
 import { StaticRouter } from 'react-router-dom/server';
 import { AppShell } from '@/components/layout/AppShell';
 import {
+  getSsgStopDetail,
   SsgDataContext,
   type SsgPreloadedData,
 } from '@/context/SsgDataContext';
@@ -57,10 +58,12 @@ export function renderRoute(
   html: string;
   seo: ReturnType<typeof getRouteSeoMetadata>;
 } {
+  const cleanUrl = url === '/' ? '/' : url.replace(/\/+$/, '');
   let stopContext: StopSeoContext | null = null;
-  if (url.startsWith('/stops/')) {
-    const stopId = decodeURIComponent(url.slice('/stops/'.length));
-    const detail = ssgData.stopDetailsById[stopId];
+  let seoUrl = url;
+  if (cleanUrl.toLowerCase().startsWith('/stops/')) {
+    const stopId = decodeURIComponent(cleanUrl.slice('/stops/'.length));
+    const detail = getSsgStopDetail(ssgData, stopId);
     if (detail) {
       const departureCount = detail.routes.reduce(
         (sum, r) => sum + r.departures.length,
@@ -71,10 +74,12 @@ export function renderRoute(
         routeCount: detail.routes.length,
         departureCount,
       };
+    } else {
+      seoUrl = '/404';
     }
   }
 
-  const seo = getRouteSeoMetadata(url, stopContext);
+  const seo = getRouteSeoMetadata(seoUrl, stopContext);
 
   const html = renderToString(
     <SsgDataContext.Provider value={ssgData}>

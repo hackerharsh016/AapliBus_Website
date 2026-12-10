@@ -98,7 +98,8 @@ export function HomePage() {
     const params = new URLSearchParams();
     if (fromStopId) params.set('stopId', fromStopId);
     if (toInput.trim()) params.set('dest', toInput.trim());
-    navigate(`/find?${params.toString()}`);
+    const qs = params.toString();
+    navigate(qs ? `/find/?${qs}` : '/find/');
   };
 
   const handleCheckNearby = async () => {
@@ -184,7 +185,7 @@ export function HomePage() {
       {/* Quick Actions */}
       <section aria-label={t.home.quickActionsTitle}>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <Link to="/find" className="block group">
+          <Link to="/find/" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
                 <div className="h-11 w-11 rounded-2xl bg-[var(--color-indigo-soft)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
@@ -203,7 +204,7 @@ export function HomePage() {
             </GlassCard>
           </Link>
 
-          <Link to="/stops" className="block group">
+          <Link to="/stops/" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
                 <div className="h-11 w-11 rounded-2xl bg-[var(--color-cyan-soft)] border border-[#0CB8F2]/25 text-[var(--color-text-main)] flex items-center justify-center shrink-0">
@@ -222,7 +223,7 @@ export function HomePage() {
             </GlassCard>
           </Link>
 
-          <Link to="/routes" className="block group">
+          <Link to="/routes/" className="block group">
             <GlassCard variant="interactive" padding="md" className="h-full">
               <div className="flex items-center gap-3.5">
                 <div className="h-11 w-11 rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] text-[var(--color-primary-text)] flex items-center justify-center shrink-0">
@@ -283,7 +284,7 @@ export function HomePage() {
                   {t.home.nearbyNoCoordsDesc}
                 </p>
               </div>
-              <Link to="/stops" className="inline-block">
+              <Link to="/stops/" className="inline-block">
                 <GlassButton variant="secondary" size="sm">
                   <Search className="h-3.5 w-3.5" />
                   <span>{t.home.nearbyManualSearchBtn}</span>
@@ -295,7 +296,7 @@ export function HomePage() {
               <p className="text-sm text-[var(--color-text-muted)]">
                 {t.home.nearbyPermissionDenied}
               </p>
-              <Link to="/stops" className="inline-block">
+              <Link to="/stops/" className="inline-block">
                 <GlassButton variant="secondary" size="sm">
                   <Search className="h-3.5 w-3.5" />
                   <span>{t.home.nearbyManualSearchBtn}</span>
@@ -305,7 +306,7 @@ export function HomePage() {
           ) : locationPermission === 'unavailable' ? (
             <div className="rounded-2xl bg-[var(--color-surface-subtle)] border border-[var(--color-border)] p-4 space-y-3">
               <p className="text-sm text-[var(--color-text-muted)]">{t.home.nearbyUnavailable}</p>
-              <Link to="/stops" className="inline-block">
+              <Link to="/stops/" className="inline-block">
                 <GlassButton variant="secondary" size="sm">
                   <Search className="h-3.5 w-3.5" />
                   <span>{t.home.nearbyManualSearchBtn}</span>
@@ -334,7 +335,7 @@ export function HomePage() {
                       </span>
                     </div>
                   </div>
-                  <Link to={`/stops/${stop.stop_id}`}>
+                  <Link to={`/stops/${stop.stop_id.toLowerCase()}/`}>
                     <GlassButton variant="pill" size="sm">
                       {t.home.viewTimetable}
                     </GlassButton>

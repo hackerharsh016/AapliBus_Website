@@ -199,9 +199,10 @@ export function filterAndBuildBusSearchResults(
 ): BusSearchResult[] {
   const stopMap = new Map(stops.map((s) => [s.stop_id, s]));
   const destQ = params.destinationQuery?.trim().toLowerCase() ?? '';
+  const targetStopId = params.stopId?.trim().toLowerCase() ?? '';
 
   const matchingRoutes = routes.filter((route) => {
-    if (params.stopId && route.stop_id !== params.stopId) return false;
+    if (targetStopId && route.stop_id.toLowerCase() !== targetStopId) return false;
     if (destQ) {
       const enMatch = route.destination_english.toLowerCase().includes(destQ);
       const mrMatch = route.destination_marathi.toLowerCase().includes(destQ);

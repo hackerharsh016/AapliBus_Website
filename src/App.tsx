@@ -63,9 +63,9 @@ function AppLifecycleController() {
   const initializeApp = useAppStore((s) => s.initializeApp);
   const dbReady = useAppStore((s) => s.dbReady);
 
-  const isStopDetail = /^\/stops\/.+/.test(location.pathname);
+  const isStopDetail = /^\/stops\/.+/i.test(location.pathname);
   // StopDetailPage supplies stop-specific SEO once stop metadata is loaded
-  usePageSeo(isStopDetail ? '/stops' : location.pathname);
+  usePageSeo(location.pathname, null, { enabled: !isStopDetail });
 
   React.useEffect(() => {
     if (dbReady) return;
